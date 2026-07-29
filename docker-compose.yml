@@ -1,0 +1,58 @@
+# Erwin (erwin.heterodata.org) — FastAPI/gunicorn.
+#
+# ROUTING: the container is reached over the external `homelab_default` docker
+# network by whatever reverse proxy or tunnel fronts it. No host ports are
+# published.
+#
+# DATA PATH: set ERWIN_DATA_DIR in a local `.env` so ONE compose file works
+# everywhere. See `.env.example`. Do not fork this file per-host. There is
+# deliberately NO hardcoded default: a machine-specific absolute path baked into
+# a committed file is both a privacy leak and a silent-failure trap, and `:?`
+# makes an unset value fail the `up` LOUDLY instead of quietly mounting nothing
+# (which is how an earlier revision served an empty catalog on HTTP 200).
+#
+# TELEMETRY: first-party usage counting. See app/telemetry.py.
+services:
+  erwin-web:
+    mem_limit: 1g
+    mem_reservation: 256m
+    cpus: "1.0"
+    pids_limit: 256
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: erwin-web:local
+    container_name: erwin-web
+    restart: unless-stopped
+    environment:
+      - ERWIN_WEB_PKG=/data/Erwin_Web_v1.0.0
+      # First-party usage DB. app/telemetry.py wires the vendored
+      # carson_telemetry.ASGIMiddleware and tags real traffic service="erwin",
+      # our own probes service="erwin-synthetic". Do not rename these vars.
+      - CARSON_TELEMETRY_DB=/var/lib/carson/telemetry.db
+      - CARSON_TELEMETRY_SALT_DIR=/var/lib/carson
+    volumes:
+      # mount the published data package (read-only) as the real data source.
+      # ${ERWIN_DATA_DIR:?...} — required; see the header note. No default.
+      - ${ERWIN_DATA_DIR:?set ERWIN_DATA_DIR in a local .env (see .env.example)}:/data/Erwin_Web_v1.0.0:ro
+      # Per-site telemetry volume. WRITABLE (the app writes telemetry.db + the
+      # daily salt here). Compose names it <project>_erwin_telemetry.
+      - erwin_telemetry:/var/lib/carson
+    expose:
+      - "8000"
+    networks:
+      - homelab_default
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/healthz')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+networks:
+  homelab_default:
+    external: true
+
+volumes:
+  # Owned by THIS stack (not external). Any aggregator that reads it read-only
+  # must be started after this stack, since the volume must already exist.
+  erwin_telemetry:

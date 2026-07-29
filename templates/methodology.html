@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Methodology — Erwin{% endblock %}
+{% block content %}
+<section class="ark-section">
+  <h1>Methodology</h1>
+  <p class="ark-lede">Per-source Data Provenance Records (DPRs): sources, construction, units, limits, and last-updated. Every series traces to a published source.</p>
+
+  <h2>Sources</h2>
+  <ul class="ark-list">
+    <li><strong>SIPRI</strong> — Military Expenditure (174 countries, 1949–2025), Arms Industry Top-100, Arms Transfers. <em>sipri.org</em></li>
+    <li><strong>NATO</strong> — Defence Expenditure of NATO Countries (2014–2025), Tables 2/3. <em>nato.int</em></li>
+    <li><strong>BEA</strong> — NIPA defense aggregates (→2026Q1) + GDP-by-Industry 3364OT profit components. <em>apps.bea.gov</em></li>
+    <li><strong>BLS</strong> — Defense employment (CES, →2025). <em>bls.gov</em></li>
+    <li><strong>FRED</strong> — US defense series. <em>fred.stlouisfed.org</em></li>
+    <li><strong>USAspending / DOD / WDI / HSUS</strong> — contracts, budget, world indicators, historical.</li>
+  </ul>
+
+  <h2>Construction notes</h2>
+  <ul class="ark-list">
+    <li><strong>D300 profit share</strong> = Gross Operating Surplus / Value Added (BEA 3364OT), a <em>formula</em> series — components extended, ratio recomputed (never spliced).</li>
+    <li><strong>NATO vs SIPRI</strong> — NATO's definition is broader (incl. pensions); expect NATO ≥ SIPRI.</li>
+    <li><strong>Excluded series</strong> — one series, <strong>D297</strong>, is withheld from publication: a legacy year-2000-only extract, superseded by the BEA API series (D020–D024). Everything else in the registry is published.</li>
+    <li><strong>Series without a download</strong> — <strong>XS035</strong> (cost of major US wars) is cross-sectional rather than a time series, so it appears in the catalogue and the data dictionary but has no per-series CSV/Parquet file. That is why the download count is one lower than the published count.</li>
+    <li><strong>Restored after review</strong> — XS033 and XS034 (historical federal defense and veterans' outlays, HSUS series Ea636–643) were briefly quarantined for a data-quality fault in July 2026 and were <em>restored</em> after a clean re-extraction that validates against known benchmarks (1865 = 88.9% and 1945 = 81.9% of federal outlays; 1970 reconciles with OMB budget function 050). They are published.</li>
+  </ul>
+  <p class="ark-fineprint">Last refreshed: BEA/BLS 2026-07-26 (live API); SIPRI 2025; NATO 2025e; DOD FY2027. Per-series Data Provenance Records ship with the project archive.</p>
+</section>
+{% endblock %}

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Erwin — Defense Economics{% endblock %}</title>
+  <meta name="description" content="Military spending as an endogenous feature of capitalism — US defense spending, cross-country military expenditure (SIPRI), NATO burden-sharing, the arms industry, and defense employment.">
+  {# Arcanum Site Kit v1 — vendored, no CDN (D3) #}
+  <link rel="stylesheet" href="/static/_shared/arcanum.css">
+  <link rel="stylesheet" href="/static/_shared/theme.css">
+  <link rel="icon" href="/static/_shared/favicon.svg" type="image/svg+xml">
+  {% block head %}{% endblock %}
+</head>
+<body>
+  {% include "_shared/header.html" %}
+  <main id="ark-main" class="ark-main">
+    {% block content %}{% endblock %}
+  </main>
+  {% include "_shared/footer.html" %}
+  <script src="/static/_shared/arcanum-chrome.js"></script>
+</body>
+</html>

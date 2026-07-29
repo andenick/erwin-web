@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.git/
+*.bak
+_ask_snapshot/

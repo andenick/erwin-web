@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}About — Erwin{% endblock %}
+{% block content %}
+<section class="ark-section">
+  <h1>About Erwin</h1>
+  <p class="ark-lede">Erwin is a defense-economics dataset. Named after <strong>Erwin Rommel</strong> (1891–1944), the "Desert Fox," and <strong>Erwin Smith</strong> of <em>Attack on Titan</em> — both commanders who understood that strategy is resource allocation under constraint.</p>
+
+  <h2>The thesis</h2>
+  <p>Military spending — the single largest category of US discretionary federal spending (~$886B official / ~$1.4T including related programs) — is treated not as an exogenous policy variable but as an <em>endogenous feature of capitalism</em>: military Keynesianism, the permanent arms economy thesis (Kidron), and the military-industrial complex (Melman, Galbraith). Every analysis includes the institutional and political dimensions — who benefits, what power structures are reproduced, and how defense spending interacts with accumulation.</p>
+
+  <h2>In scope</h2>
+  <ul class="ark-list">
+    <li>US federal defense spending (composition, geography, contractors)</li>
+    <li>Cross-country military expenditure (SIPRI) and NATO burden-sharing</li>
+    <li>The arms industry and arms trade</li>
+    <li>Defense employment and veterans' economics</li>
+    <li>Defense-adjacent manufacturing profit rates</li>
+  </ul>
+  <h2>Out of scope</h2>
+  <ul class="ark-list">
+    <li>Tactical / operational military analysis</li>
+    <li>Foreign-policy or strategic-studies commentary</li>
+  </ul>
+
+  <p class="ark-fineprint">An <a href="{{ hub_url }}">Arcanum Research</a> project, built on the Anu Framework. Architect: <a href="{{ author_url }}">nickanderson.us</a>. Educational/research dataset; cite per CITATION.cff.</p>
+</section>
+{% endblock %}

@@ -1,0 +1,14 @@
+# Each upper bound is the next major ABOVE the version actually installed and
+# working in the running container. A freeze, not an upgrade — no floor is raised.
+# Unbounded floors are what detonate on the next rebuild.
+fastapi>=0.110,<1.0                 # installed 0.141.0
+uvicorn[standard]>=0.29,<1.0        # installed 0.52.0
+gunicorn>=22.0,<27                  # installed 26.0.0
+jinja2>=3.1,<4                      # installed 3.1.6
+pandas>=2.0,<4                      # installed 3.0.5   (already past the 2.x floor)
+pyarrow>=15.0,<26                   # installed 25.0.0
+# carson-telemetry is VENDORED (not on PyPI) — the Dockerfile strips this line and
+# pip-installs the local copy from vendor/carson-telemetry (see Dockerfile).
+# That vendor tree is a first-party package and is not distributed in this
+# repository; see the README.
+carson-telemetry[fastapi]==1.0.0
