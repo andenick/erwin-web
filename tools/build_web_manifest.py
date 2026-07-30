@@ -221,6 +221,15 @@ def build(pkg: Path, with_bundle: bool) -> dict:
             ", ".join(s["sid"] for s in series if s["kind"] == "no_file") or "none",
             counts["series_chartable"], counts["series_time_series"],
             counts["series_cross_section"]))
+    # Name the excluded series. This tool reads the PUBLISH-FILTERED registry, so it
+    # cannot discover them itself; generate_web_package.py records them in
+    # counts.excluded_sids. Withholding the names is the weaker claim: two of them
+    # (XS012/XS013) were published and charted until 2026-07-30.
+    if counts.get("excluded_sids"):
+        man["excluded_note"] += (
+            " The publish:false series are %s — see their triage.reason in the "
+            "internal registry for why each is withheld."
+            % ", ".join(counts["excluded_sids"]))
 
     # --- companions the honest-bundle rule requires -----------------------------
     (pkg / "TERMS.md").write_text(TERMS, encoding="utf-8")

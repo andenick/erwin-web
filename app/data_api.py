@@ -97,7 +97,9 @@ def _rows() -> list[dict[str, Any]]:
     if dd is None:
         return []
     keep = ["sid", "display_name", "category", "subcategory", "units", "frequency",
-            "start_year", "end_year", "observations", "source", "content_type"]
+            "start_year", "end_year", "observations", "source", "content_type",
+            # names WHICH column a wide file's series is about — see _payload_cached
+            "source_series_id"]
     have = [c for c in keep if c in dd.columns]
     out = []
     for rec in dd[have].to_dict("records"):
@@ -164,6 +166,7 @@ def _meta_for(sid: str) -> dict[str, Any] | None:
         "start": s("start_year", None),
         "end": s("end_year", None),
         "observations": s("observations", None),
+        "source_series_id": str(s("source_series_id")),
     }
 
 
@@ -214,6 +217,17 @@ def _payload_cached(sid: str, measure: str | None, mtime: float) -> dict:
         p["header_note"] = header_note
         p["columns"] = spec.get("columns", [])
         return p
+
+    # A wide file offers several measure columns and the series is NAMED for one of
+    # them. Default to that one. Before 2026-07-30 the default was whichever column
+    # sorted first, so XS011 "Total Revenue" opened on arms_revenue and XS010 and
+    # XS011 drew the identical chart — a visitor had no way to know the title and the
+    # line disagreed. Only honoured when it really names a column in this file, and
+    # an explicit ?measure= still wins.
+    if measure is None:
+        named = (meta.get("source_series_id") or "").strip()
+        if named and named in (spec.get("measures") or []):
+            measure = named
 
     built = shapes.build_traces(df, spec, measure=measure)
     if not built["traces"]:

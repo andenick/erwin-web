@@ -1,8 +1,9 @@
 {
   "_comment": "Canonical Heterodata ecosystem manifest. Single source for the header ecosystem switcher, the heterodata.org hub cards, and the cross-site link graph. Each site may carry a `cdf` block (data/code/outputs targets + site_repo + citation + llms_txt) consumed by ark-triad.js to render the Research Triad and Action Footer; `cdf: null` means the site intentionally has no triad. Sites are listed hub-first, then alphabetically by title; each lists its subpages for the switcher dropdown. A page path may be an absolute URL. Sites fetch their own vendored copy of this file, so a change here takes effect per-site at that site's next redeploy.",
-  "version": "3.0",
+  "_exclusions": "nycvisualizer is deliberately NOT a sites[] member and must not be added — standing user directive, 2026-07-24, reaffirmed 2026-07-30 (D-22). It has a public repo and a live deploy, so it will keep looking like an omission; it is not.",
+  "version": "3.1",
   "kit_version": "2.0",
-  "updated": "2026-07-29",
+  "updated": "2026-07-30",
   "brand": {
     "lead": "Heterodata",
     "tagline": "An Arcanum Research project"
@@ -11,7 +12,7 @@
     "hub": {
       "name": "Heterodata",
       "url": "https://heterodata.org",
-      "role": "Research hub \u2014 front door to the data tools"
+      "role": "Research hub — front door to the data tools"
     },
     "author": {
       "name": "nickanderson.us",
@@ -181,7 +182,7 @@
       "url": "https://freenic.org",
       "accent": "#64748b",
       "status": "live",
-      "tagline": "Bank-level U.S. financial-data explorer \u2014 failures, FRED series, and active institutions; full 67-file, 13.9 GiB parquet release at data.freenic.org.",
+      "tagline": "Bank-level U.S. financial-data explorer — failures, FRED series, and active institutions; full 67-file, 13.9 GiB parquet release at data.freenic.org.",
       "pages": [
         {
           "label": "Explore",
@@ -240,7 +241,7 @@
       "url": "https://gerhard.heterodata.org",
       "accent": "#15803d",
       "status": "live",
-      "tagline": "The history and present of American public finance \u2014 taxation, spending, and debt over time.",
+      "tagline": "The history and present of American public finance — taxation, spending, and debt over time.",
       "pages": [
         {
           "label": "Explore",
@@ -273,7 +274,7 @@
       "cdf": {
         "provisional": false,
         "data": {
-          "href": "/#about",
+          "href": "?view=Data+%26+About",
           "kind": "page",
           "size": null,
           "formats": [
@@ -291,13 +292,13 @@
           "license": "MIT"
         },
         "outputs": {
-          "href": "/#explore",
+          "href": "?view=Explore",
           "label": "Explore the dashboard"
         },
         "site_repo": "https://files.heterodata.org/hmda-dashboard-source/hmda-dashboard-source.zip",
         "citation": "Anderson, N. (2026). HMDA Explore. https://hmdaexplore.com.",
         "llms_txt": false,
-        "llms_txt_note": "Bare Streamlit behind the Cloudflare tunnel; enableStaticServing serves only /app/static/*, not root /llms.txt \u2014 documented CDF exception (site_docs/hmda.md)."
+        "llms_txt_note": "Bare Streamlit behind the Cloudflare tunnel; enableStaticServing serves only /app/static/*, not root /llms.txt — documented CDF exception (site_docs/hmda.md)."
       },
       "title": "HMDA Explore",
       "display": "hmdaexplore.com",
@@ -334,7 +335,7 @@
       "status": "live",
       "affiliated": true,
       "external_owner": true,
-      "tagline": "Westchester County sidewalk-coverage web-map \u2014 pedestrian infrastructure, tract by tract.",
+      "tagline": "Westchester County sidewalk-coverage web-map — pedestrian infrastructure, tract by tract.",
       "pages": [
         {
           "label": "Map",
@@ -379,7 +380,7 @@
       "accent": "#991b1b",
       "status": "live",
       "roadmap": true,
-      "tagline": "The two Leonids \u2014 Yurovsky's gold-backed chervonets that tamed early-Soviet hyperinflation, and Kantorovich's linear programming and shadow pricing for allocating scarce resources: rational quantitative economic design inside a volatile system.",
+      "tagline": "The two Leonids — Yurovsky's gold-backed chervonets that tamed early-Soviet hyperinflation, and Kantorovich's linear programming and shadow pricing for allocating scarce resources: rational quantitative economic design inside a volatile system.",
       "pages": [
         {
           "label": "Explore",
@@ -444,7 +445,7 @@
       "url": "https://leontief.heterodata.org",
       "accent": "#4f46e5",
       "status": "live",
-      "tagline": "Input-output matrix explorer \u2014 compute and inspect the Leontief inverse across sectors.",
+      "tagline": "Input-output matrix explorer — compute and inspect the Leontief inverse across sectors.",
       "pages": [
         {
           "label": "Tables",
@@ -507,7 +508,7 @@
       "url": "https://lewis.heterodata.org",
       "accent": "#dc2626",
       "status": "live",
-      "tagline": "International Economics Analysis Platform \u2014 balance-of-payments and cross-border value transfer across 220 economies, with trade profiles for 214 countries.",
+      "tagline": "International Economics Analysis Platform — balance-of-payments and cross-border value transfer across 220 economies, with trade profiles for 214 countries.",
       "pages": [
         {
           "label": "Explore",
@@ -575,7 +576,7 @@
       "url": "https://methodex.fyi",
       "accent": "#7c4dff",
       "status": "live",
-      "tagline": "A public-domain economic-methodology layer \u2014 also an MCP API at mcp.methodex.fyi.",
+      "tagline": "A public-domain economic-methodology layer — also an MCP API at mcp.methodex.fyi.",
       "pages": [
         {
           "label": "Explore",
@@ -717,7 +718,7 @@
         }
       ],
       "status": "live",
-      "tagline": "Race, stratification and economic disparities in the United States across six measurable dimensions \u2014 wealth, income, employment, poverty, housing, and criminal justice \u2014 reconstructed from authoritative public sources.",
+      "tagline": "Race, stratification and economic disparities in the United States across six measurable dimensions — wealth, income, employment, poverty, housing, and criminal justice — reconstructed from authoritative public sources.",
       "title": "DuBois",
       "url": "https://race.heterodata.org"
     },
@@ -820,30 +821,30 @@
       "url": "https://shaikh.heterodata.org",
       "accent": "#0d9488",
       "status": "live",
-      "tagline": "Anu-Viz data hub \u2014 RSCD & RMWND economic time series with interactive charts, downloads, and full provenance.",
+      "tagline": "Anu-Viz data hub — RSCD & RMWND economic time series with interactive charts, downloads, and full provenance.",
       "pages": [
         {
-          "label": "RSCD \u2014 Explore",
+          "label": "RSCD — Explore",
           "path": "/rscd/explore"
         },
         {
-          "label": "RSCD \u2014 Data",
+          "label": "RSCD — Data",
           "path": "/rscd/download"
         },
         {
-          "label": "RSCD \u2014 Code",
+          "label": "RSCD — Code",
           "path": "/rscd/code"
         },
         {
-          "label": "RSCD \u2014 About",
+          "label": "RSCD — About",
           "path": "/rscd/about"
         },
         {
-          "label": "RMWND \u2014 Explore",
+          "label": "RMWND — Explore",
           "path": "/rmwnd/explore"
         },
         {
-          "label": "RMWND \u2014 Data",
+          "label": "RMWND — Data",
           "path": "/rmwnd/download"
         }
       ]
@@ -855,7 +856,7 @@
       "url": "https://erwin.heterodata.org",
       "accent": "#4b5320",
       "status": "live",
-      "tagline": "Military spending as an endogenous feature of capitalism \u2014 US defense spending, cross-country military expenditure (SIPRI), NATO burden-sharing, the arms industry, and defense employment.",
+      "tagline": "Military spending as an endogenous feature of capitalism — US defense spending, cross-country military expenditure (SIPRI), NATO burden-sharing, the arms industry, and defense employment.",
       "cdf": {
         "data": {
           "href": "/downloads/data.zip",
@@ -865,9 +866,9 @@
             "parquet",
             "zip"
           ],
-          "size": "15.7 MB",
-          "size_bytes": 15724695,
-          "note": "330 published series; 329 as per-series CSV + Parquet, plus a full data dictionary and a provenance record. One zip.",
+          "size": "15.5 MB",
+          "size_bytes": 15537057,
+          "note": "328 published series; 327 as per-series CSV + Parquet, plus a full data dictionary and a provenance record. One zip.",
           "dictionary": "/downloads/data_dictionary.csv",
           "bundle_manifest": "/downloads/BUNDLE_MANIFEST.csv",
           "page": "/data"
@@ -887,7 +888,7 @@
         "site_repo": "https://github.com/andenick/erwin-web",
         "citation": "Anderson, N. (2026). Erwin - Defense Economics. https://erwin.heterodata.org.",
         "llms_txt": true,
-        "_href_note": "2026-07-29: data.href pointed back at the real bulk bundle route /downloads/data.zip. Earlier that day it had been demoted to the /data page because /downloads/data.zip had NO route handler in the app and returned 404. app/downloads.py now serves it from the mounted package and the route was VERIFIED BY REQUEST (200, 15724695 bytes) - not by reading this manifest. `size` and `size_bytes` are the bundle's EXACT on-disk size, equal to the TOTAL row of bundles/data/BUNDLE_MANIFEST.csv; check_cdf.py check (e) compares any on-page data-cdf-size against that row, and a typed size label that drifts is the methodex defect. Re-run tools/build_bundle.py then tools/build_web_manifest.py --with-bundle and update these two numbers together whenever the data changes."
+        "_href_note": "2026-07-29: data.href pointed back at the real bulk bundle route /downloads/data.zip. Earlier that day it had been demoted to the /data page because /downloads/data.zip had NO route handler in the app and returned 404. app/downloads.py now serves it from the mounted package and the route was VERIFIED BY REQUEST (200, 15724695 bytes) - not by reading this manifest. `size` and `size_bytes` are the bundle's EXACT on-disk size, equal to the TOTAL row of bundles/data/BUNDLE_MANIFEST.csv; check_cdf.py check (e) compares any on-page data-cdf-size against that row, and a typed size label that drifts is the methodex defect. Re-run tools/build_bundle.py then tools/build_web_manifest.py --with-bundle and update these two numbers together whenever the data changes. 2026-07-30: the three upstream data defects were fixed at source (D276-D280 units millions_usd not billions_usd and renamed to the whole BEA table they actually contain; SIPRI Top-100 arms_revenue re-extracted from the correct year-matched column; XS012/XS013 quarantined because the SIPRI source publishes no profit or employment column in any year). Published series 330 -> 328, per-series downloads 329 -> 327, bundle 15,724,695 -> 15,537,057 bytes / 664 -> 660 members. Size and note above updated together; VERIFIED BY REQUEST against the rebuilt deployment, not by reading this manifest."
       },
       "pages": [
         {
@@ -897,6 +898,79 @@
         {
           "label": "Data",
           "path": "/data"
+        },
+        {
+          "label": "Code",
+          "path": "/code"
+        },
+        {
+          "label": "Methodology",
+          "path": "/methodology"
+        },
+        {
+          "label": "About",
+          "path": "/about"
+        }
+      ]
+    },
+    {
+      "key": "volcker",
+      "title": "Volcker",
+      "display": "volcker.org",
+      "url": "https://volcker.org",
+      "accent": "#b8860b",
+      "status": "live",
+      "tagline": "A comparative empirical test of 11 theories of banking against 161 years of US banking data, run through Anwar Shaikh's real-competition framework.",
+      "cdf": {
+        "provisional": true,
+        "data": {
+          "href": "/api/download/bulk/volcker_data.zip",
+          "kind": "bundle",
+          "formats": [
+            "csv",
+            "png",
+            "zip"
+          ],
+          "size": "364.7 KB",
+          "size_bytes": 364653,
+          "note": "A compact derived-artifact showcase, not the research corpus: the Study 12 series dictionary, Study 13 dimension coverage, classifier F1 and feature importance, plus four figures. The harmonised US panels, the international panel, the manuscript chapters and the extracted document knowledge base are deliberately NOT shipped.",
+          "page": "/data"
+        },
+        "code": {
+          "href": "/api/code/repro_bundle.zip",
+          "kind": "bundle",
+          "langs": [
+            "python"
+          ],
+          "license": "MIT"
+        },
+        "outputs": {
+          "href": "/studies",
+          "label": "The 11 studies"
+        },
+        "site_repo": null,
+        "citation": "Anderson, N. (2026). Volcker - Comparative Empirical Testing of Theories of Banking. https://volcker.org.",
+        "llms_txt": false,
+        "llms_txt_note": "No /llms.txt route exists; VERIFIED 404 on 2026-07-30 both in-container and at https://volcker.org/llms.txt. Do not flip this to true until the route is actually served.",
+        "_href_note": "2026-07-30 (D-23): entry added on ratification. Every field here was VERIFIED BY REQUEST against the running volcker-web container, not read off a document. The two bundle routes returned 200 at 364653 and 391037 bytes exactly; `size` is human_size(364653) in check_cdf.py's DECIMAL (1000-based) convention = 364.7 KB — the binary 356.1 KB would fail check (e). `provisional: true` because volcker ships NO Research Triad: ark-triad.js is not vendored in app/static/_shared/, there is no triad partial, and footer.html carries no [data-cdf-*] hooks — so this cdf block is currently declarative only and reveals nothing on the site until a triad is wired. Note site_docs/volcker.md records the volcker CDF REDESIGN as Part 2, gated on E-4 (keep-and-redesign / keep-frozen / retire); this manifest entry is the ratified D-23 step and does not pre-empt that decision. site_repo is null: repo_registry.json v4.6 carries volcker-dissertation and volcker-rotation-package, both PRIVATE, and there is no volcker tree under PublicRepos/.",
+        "_pages_note": "Volcker's real nav is 8 items; the landing 'Overview' -> / is omitted here because this field feeds the switcher's SUBpage dropdown and the site's own switcher link already points at /. 'Resources' is volcker-only vocabulary (every other site uses Explore/Data/Code/Methodology/About) and is listed as the nav really labels it. /study/12 and /study/13 are live routes but are NOT in the nav, so they are not listed."
+      },
+      "pages": [
+        {
+          "label": "Studies",
+          "path": "/studies"
+        },
+        {
+          "label": "Explore",
+          "path": "/explorer"
+        },
+        {
+          "label": "Data",
+          "path": "/data"
+        },
+        {
+          "label": "Resources",
+          "path": "/resources"
         },
         {
           "label": "Code",

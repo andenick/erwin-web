@@ -7,7 +7,7 @@ defense-adjacent manufacturing profit rates.
 
 The site treats military spending not as an exogenous policy variable but as an
 endogenous feature of the economy — the military-Keynesianism and permanent-arms-economy
-literature. It publishes 330 data series in 17 categories, every one of which traces
+literature. It publishes 328 data series in 17 categories, every one of which traces
 to a named published source. Nothing on the site is synthetic, estimated or interpolated
 by the project.
 
@@ -26,8 +26,8 @@ The site does not embed its data. At runtime it reads a **published data package
 |---|---|
 | `series_registry.json` | the published series registry — provenance and construction per series |
 | `data_dictionary.csv` | every series: name, units, frequency, coverage, source |
-| `chopped/` | one CSV per time series (329 files) |
-| `chopped_parquet/` | the same data as Parquet (329 files) |
+| `chopped/` | one CSV per time series (327 files) |
+| `chopped_parquet/` | the same data as Parquet (327 files) |
 | `WEB_MANIFEST.json` | counts, category breakdown and one record per series (shape, row count, download paths, whether it can be charted) — read by the templates and the API |
 | `PROVENANCE.csv` | one row per series: publisher, construction, rows in the file, and what shape it is |
 | `TERMS.md` | terms of use; each upstream publisher keeps its own |
@@ -42,14 +42,14 @@ USAspending, US Department of Defense budget documents, the World Bank WDI, and
 Historical Statistics of the United States.
 
 **One honest caveat about downloads:** the data package is **not distributed in
-this repository** (66 MB, 663 files). It is built by the Anu Framework publish step
-and shipped alongside the container. If you want it and cannot find it published,
-open an issue.
+this repository** (82.9 MB, 663 files, including the 15.5 MB bulk zip). It is built by
+the Anu Framework publish step and shipped alongside the container. If you want it and
+cannot find it published, open an issue.
 
 Downloads themselves are wired and served by `app/downloads.py`: every series as
 CSV and Parquet at `/downloads/series/<id>.csv|.parquet`, the whole dataset as one
-15,724,695-byte zip at `/downloads/data.zip`, and the dictionary, provenance record,
-terms and citation file beside them. The `/data` page lists all 329 per-series links
+15,537,057-byte zip at `/downloads/data.zip`, and the dictionary, provenance record,
+terms and citation file beside them. The `/data` page lists all 327 per-series links
 without needing JavaScript. **JSON is not offered as a data format** — the series
 registry is reachable as *metadata* under `/metadata/`, which is a description of
 the data, not the data.
@@ -130,7 +130,7 @@ service label so they cannot inflate the real usage count.
 | `/downloads/series/{sid}.parquet` | One series as Parquet |
 | `/downloads/data.zip` | The whole dataset, one file |
 | `/downloads/BUNDLE_MANIFEST.csv` | Per-member bytes + SHA-256, and the bundle `TOTAL` |
-| `/downloads/data_dictionary.csv` | All 330 published series |
+| `/downloads/data_dictionary.csv` | All 328 published series |
 | `/downloads/PROVENANCE.csv`, `/downloads/TERMS.md`, `/downloads/CITATION.cff` | Provenance, terms, citation |
 | `/metadata/series_registry.json`, `/metadata/WEB_MANIFEST.json` | Metadata, explicitly not a data offering |
 

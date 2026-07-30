@@ -105,11 +105,29 @@ def run(cl, res: Result, pkg: Path | None) -> None:
             "%d CSV links, %d Parquet links" % (dl_csv, dl_pq))
 
     # ---- 2. catalogue ---------------------------------------------------------
+    # Expected counts come from the PACKAGE'S OWN MANIFEST, never from numbers typed
+    # into this file. They used to be hardcoded `== 330` / `== 17`, which is the exact
+    # drift the README warns about: the 2026-07-30 upstream data fix quarantined
+    # XS012/XS013 (no profit/employment column exists in the SIPRI source), so the
+    # honest count became 328 and a hardcoded gate would have failed a CORRECT package.
+    # Served must equal the manifest; the manifest is checked against the files on disk
+    # by the generator's two-way assertion.
+    st, body, hdr = cl.get("/metadata/WEB_MANIFEST.json")
+    if st != 200:
+        res.add("manifest readable", False, "/metadata/WEB_MANIFEST.json -> %d" % st)
+        return
+    mc = json.loads(body)["counts"]
+    exp_n, exp_c = int(mc["series_published"]), len(mc["by_category"])
+    res.add("manifest counts", exp_n > 0 and exp_c > 0,
+            "expects %d series / %d categories / %d csv / %d parquet"
+            % (exp_n, exp_c, mc["chopped_csv"], mc["chopped_parquet"]))
+
     st, body, _ = cl.get("/api/series-list")
     cat = json.loads(body)
-    res.add("/api/series-list", st == 200 and cat["count"] == 330 and cat["categories"] == 17,
-            "%d series, %d categories, %d chartable"
-            % (cat["count"], cat["categories"], cat["chartable"]))
+    res.add("/api/series-list", st == 200 and cat["count"] == exp_n
+            and cat["categories"] == exp_c,
+            "%d series, %d categories, %d chartable (manifest: %d/%d)"
+            % (cat["count"], cat["categories"], cat["chartable"], exp_n, exp_c))
     sids = [s["sid"] for c in cat["by_category"].values() for s in c]
 
     # ---- 3. the full sweep ----------------------------------------------------
@@ -127,7 +145,7 @@ def run(cl, res: Result, pkg: Path | None) -> None:
             declared.append(sid)
             if not d.get("reason"):
                 fails.append("%s->200 but no stated reason" % sid)
-    res.add("330-series sweep, non-5xx", not fails,
+    res.add("full series sweep, non-5xx", not fails and len(sids) == exp_n,
             "%d/%d ok; %d chartable, %d honestly not-chartable (%s); %d real points; "
             "failures: %s" % (len(sids) - len(fails), len(sids), chartable,
                               len(declared), ",".join(declared) or "none", points,

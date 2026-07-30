@@ -123,16 +123,62 @@ def test_an_unknown_sid_is_the_only_404(client):
     assert client.get("/api/series/nonsense", headers=SYN).status_code == 404
 
 
+#: XS012/XS013 were in the "now charts" set until 2026-07-30, when the upstream data
+#: review found that the SIPRI Top-100 source publishes NO profit and NO employment
+#: column in any of its 23 sheets. They had been serving the arms_revenue column of a
+#: shared file under "Profit" and "Employment" titles. They are now publish:false, so
+#: they are correctly outside the catalogue and 404 like any unpublished sid.
+QUARANTINED_2026_07_30 = ("XS012", "XS013")
+
+
 def test_previously_failing_series_now_chart(client):
     """The 20 that returned 500: D276-D280, D288-D296, XS010-XS015."""
     failing = (["D%d" % n for n in range(276, 281)]
                + ["D%d" % n for n in range(288, 297)]
                + ["XS0%d" % n for n in range(10, 16)])
     for sid in failing:
+        if sid in QUARANTINED_2026_07_30:
+            continue
         d = client.get("/api/series/%s" % sid, headers=SYN).json()
         assert d["chartable"], "%s still not chartable: %s" % (sid, d.get("reason"))
         assert d["traces"], sid
         assert any(v is not None for t in d["traces"] for v in t["y"]), sid
+
+
+def test_quarantined_series_are_not_served(client):
+    """A series whose measure does not exist in its source must not be in the
+    catalogue at all — not charted, not listed, not downloadable."""
+    listed = {s["sid"] for c in client.get("/api/series-list", headers=SYN).json()
+              ["by_category"].values() for s in c}
+    for sid in QUARANTINED_2026_07_30:
+        assert sid not in listed, "%s is still in the catalogue" % sid
+        assert client.get("/api/series/%s" % sid, headers=SYN).status_code == 404
+        assert client.get("/downloads/series/%s.csv" % sid, headers=SYN).status_code == 404
+        assert client.get("/downloads/series/%s.parquet" % sid,
+                          headers=SYN).status_code == 404
+
+
+def test_a_wide_series_charts_the_measure_it_is_named_for(client):
+    """XS010 and XS011 read the same file. They must not draw the same line.
+
+    Until 2026-07-30 both opened on arms_revenue, so "Total Revenue" showed arms
+    revenue and the title contradicted the chart with nothing on screen to say so.
+    """
+    a = client.get("/api/series/XS010", headers=SYN).json()
+    b = client.get("/api/series/XS011", headers=SYN).json()
+    assert a["measure"] == "arms_revenue", a["measure"]
+    assert b["measure"] == "total_revenue", b["measure"]
+    assert a["traces"][0]["y"][:5] != b["traces"][0]["y"][:5]
+
+
+def test_sipri_company_arms_revenue_is_a_level_not_a_share(client):
+    """The 2002 column held 0.004-1.0 (a share of total revenue) while every other
+    year held 41,100-class levels: the loader had picked the '% of total revenues'
+    column. Every year must now be on one scale."""
+    d = client.get("/api/series/XS010", headers=SYN).json()
+    ys = [v for t in d["traces"] for v in t["y"] if v is not None]
+    assert min(ys) > 1.0, "sub-1.0 values present, a share leaked into a level: %s" % (
+        sorted(ys)[:5],)
 
 
 # ---------------------------------------------------------------- /explore -
