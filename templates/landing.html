@@ -1,18 +1,25 @@
 {% extends "base.html" %}
 {% block title %}Erwin — Defense Economics · erwin.heterodata.org{% endblock %}
 {% block content %}
-<section class="ark-hero">
+<section class="ark-wrap ark-hero">
   <h1>Erwin — Defense Economics</h1>
   <p class="ark-lede">Military spending is the most direct expression of state power in the economy. Erwin treats it as an <em>endogenous feature of capitalism</em> — military Keynesianism, the permanent arms economy, and the military-industrial complex — across {{ meta.counts.series_published }} published series.</p>
 </section>
 
-<section class="ark-cards">
-  <a class="ark-card" href="/explore"><h3>Explore →</h3><p>{{ meta.counts.series_published }} series across {{ meta.counts.by_category|length }} categories — US defense spending, SIPRI cross-country, NATO burden-sharing, arms industry, profit rates.</p></a>
-  <a class="ark-card" href="/data"><h3>Data →</h3><p>CSV + Parquet for every published series, with a full data dictionary. Sources: SIPRI, NATO, BEA, BLS, FRED, USAspending, DOD, WDI, HSUS.</p></a>
+{# Research Triad, server-rendered from this site's own ecosystem `cdf` block.
+   The kit also ships partials/triad.html, but that one is JS-hydrated and is
+   therefore invisible both to check_cdf.py --mode tree and to a visitor with no
+   JavaScript. Use this adapter. Placed above the fold: a visitor who wants the
+   data and the code and nothing else is a first-class user. #}
+{% include "_shared/adapters/jinja_triad.html.j2" %}
+
+<section class="ark-wrap ark-grid">
+  <a class="ark-card" href="/explore"><h3>Explore →</h3><p>{{ meta.counts.series_chartable or meta.counts.series_published }} chartable series across {{ meta.counts.categories or meta.counts.by_category|length }} categories — US defense spending, SIPRI cross-country, NATO burden-sharing, arms industry, profit rates. A chart is already drawn when you arrive.</p></a>
+  <a class="ark-card" href="/data"><h3>Data →</h3><p>{{ meta.counts.chopped_csv }} series as CSV and Parquet, downloadable one at a time or as one {{ "{:,}".format((meta.bundles.data.manifest_total_bytes or meta.bundles.data.bytes) if meta.bundles and meta.bundles.data else 0) }}-byte zip, with the full data dictionary. Sources: SIPRI, NATO, BEA, BLS, FRED, USAspending, DOD, WDI, HSUS.</p></a>
   <a class="ark-card" href="/methodology"><h3>Methodology →</h3><p>Per-source Data Provenance Records — construction, units, limits, and last-updated for every series.</p></a>
 </section>
 
-<section class="ark-note">
+<section class="ark-wrap ark-note">
   <h2>What's here</h2>
   <p>Erwin spans US federal defense spending (1929–2026Q1), cross-country military expenditure (SIPRI, 174 countries, 1949–2025), NATO burden-sharing (2014–2025), the top-100 arms companies, defense-adjacent manufacturing profit rates, and veterans' benefits. Named after Erwin Rommel and Erwin Smith — commanders who understood that strategy is resource allocation under constraint.</p>
   <p class="ark-fineprint">An <a href="{{ hub_url }}">Arcanum Research</a> project · Anu Framework v12.2. Educational/research dataset — every value traces to a published source; no synthetic or estimated data.</p>

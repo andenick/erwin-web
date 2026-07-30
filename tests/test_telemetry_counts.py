@@ -66,13 +66,21 @@ async def hit(path: str, ua: bytes | None, extra: list | None = None) -> None:
 
 
 async def drive() -> None:
-    # 3 REAL requests — ordinary browser user-agent on ordinary routes.
+    # 4 REAL requests.
     for p in ("/", "/explore", "/api/series-list"):
-        await hit(p, BROWSER_UA)
-    # 5 SYNTHETIC requests, one per classification path.
+        await hit(p, BROWSER_UA)                          # ordinary browser traffic
+    # An UNDECLARED curl against the public API is REAL USAGE, not monitoring.
+    # `curl/` and `wget/` were removed from the UA markers on purpose: the site
+    # ships llms.txt and stable bundle URLs precisely to invite programmatic
+    # consumers, and sniffing them as synthetic would erase that audience
+    # invisibly. A first-party smoke must DECLARE itself with the header instead
+    # (see the last hit below) — declaration beats sniffing because it cannot
+    # silently reclassify a stranger's traffic. This case asserts that contract;
+    # it previously asserted the opposite and contradicted app/telemetry.py.
+    await hit("/api/series-list", b"curl/8.5.0")
+    # 4 SYNTHETIC requests, one per classification path.
     await hit("/healthz", b"Python-urllib/3.12")          # compose healthcheck (UA + path)
     await hit("/healthz", BROWSER_UA)                     # probe path beats a browser UA
-    await hit("/api/series-list", b"curl/8.5.0")          # scripted smoke
     await hit("/", b"Uptime-Kuma/1.23.0")                 # uptime monitor
     await hit("/api/series/D300", BROWSER_UA,             # declared by header
               [(b"x-erwin-synthetic", b"1")])
@@ -109,8 +117,8 @@ def check(label: str, got, want) -> None:
 
 
 print(f"per-service counts: {counts}\ntotal rows: {total}\n\nASSERTIONS")
-check("service='erwin' (REAL usage) rows", counts.get("erwin"), 3)
-check("service='erwin-synthetic' rows", counts.get("erwin-synthetic"), 5)
+check("service='erwin' (REAL usage) rows", counts.get("erwin"), 4)
+check("service='erwin-synthetic' rows", counts.get("erwin-synthetic"), 4)
 check("total usage_events rows (lifespan not recorded)", total, 8)
 check("exactly two service labels", sorted(counts), ["erwin", "erwin-synthetic"])
 check("usage_events schema", cols,

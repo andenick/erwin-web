@@ -5,64 +5,210 @@
   <script src="/static/_shared/ark-plotly.js"></script>
 {% endblock %}
 {% block content %}
-<section class="ark-section">
-  <h1>Explore</h1>
-  <p class="ark-lede">{{ meta.counts.series_published }} published series across {{ meta.counts.by_category|length }} categories. Pick a series to chart it — every value is real, traced to a published source.</p>
+{#- ============================================================================
+    /explore rendered a BLANK 520px void at every width, with plots=0, because the
+    chart was drawn only in the series <select>'s onchange handler. Nothing drew on
+    load, so the site's flagship page looked broken and no chart existed anywhere on
+    the site by default. That was the worst finding of the 2026-07-29 estate review.
 
-  <div class="ark-explore-controls">
-    <label for="ark-cat">Category</label>
-    <select id="ark-cat"><option value="">Loading…</option></select>
-    <label for="ark-series">Series</label>
-    <select id="ark-series" disabled><option value="">—</option></select>
+    Fixes here:
+      * `default_sid` comes from app/package.py, checked against the manifest, and
+        is charted immediately on load (D5: a default chart is mandatory).
+      * The series <select> is populated from the catalog with the default already
+        selected, so the control agrees with what is on screen.
+      * A series that cannot be charted now shows its STATED REASON plus its
+        download links, instead of the API returning 500 and the page showing
+        nothing (20 of 330 series did exactly that).
+      * Per-series CSV + Parquet download links sit directly under the chart —
+        before this the site had no data links at all.
+      * Legend below the plot, Download CSV top-right: Universal Graph Contract,
+        handled by ArkPlotly when present.
+============================================================================= -#}
+<section class="ark-wrap ark-section">
+  <h1>Explore</h1>
+  <p class="ark-lede">{{ meta.counts.series_published }} published series across {{ meta.counts.categories or meta.counts.by_category|length }} categories, {{ "{:,}".format(meta.counts.observations_total | default(0) | int) }} observations in total. Every value is real and traces to a published source.</p>
+
+  {# Each label stays with its own control, so a long series name wraps the PAIR
+     rather than orphaning the next label on the line above it. #}
+  <div class="ark-explore-controls" style="display:flex;flex-wrap:wrap;gap:.75rem 1.25rem;align-items:flex-end;margin:1rem 0;">
+    <span style="display:flex;flex-direction:column;gap:.25rem;">
+      <label for="ark-cat">Category</label>
+      <select id="ark-cat"><option value="">Loading…</option></select>
+    </span>
+    <span style="display:flex;flex-direction:column;gap:.25rem;max-width:100%;">
+      <label for="ark-series">Series</label>
+      <select id="ark-series" style="max-width:min(100%,44rem);"><option value="">—</option></select>
+    </span>
+    <span id="ark-measure-wrap" style="display:none;flex-direction:column;gap:.25rem;">
+      <label for="ark-measure" id="ark-measure-label">Measure</label>
+      <select id="ark-measure"></select>
+    </span>
   </div>
 
   <div id="ark-series-meta" class="ark-fineprint"></div>
-  <div id="ark-chart" style="width:100%;height:520px;"></div>
+  <div id="ark-chart" style="width:100%;min-height:520px;"></div>
+  <div id="ark-not-chartable" class="ark-note" hidden></div>
   <div id="ark-cap-note" class="ark-fineprint"></div>
+  <p id="ark-series-dl" class="ark-fineprint"></p>
 
-  <noscript><p>The interactive explorer needs JavaScript. All series are downloadable from <a href="/data">Data</a> as CSV + Parquet.</p></noscript>
+  <p class="ark-fineprint">Every series here is also downloadable one at a time, or
+  all at once, from <a href="/data">Data</a>.</p>
+
+  <noscript>
+    <p class="ark-note">The interactive explorer needs JavaScript. All
+    {{ meta.counts.chopped_csv }} per-series files are downloadable as CSV and
+    Parquet from <a href="/data">Data</a>, which lists every series with its own
+    links and needs no JavaScript, and the whole dataset is one file at
+    <a href="/downloads/data.zip">/downloads/data.zip</a>.</p>
+  </noscript>
 </section>
 
 <script>
 (async function () {
-  const catSel = document.getElementById('ark-cat');
-  const serSel = document.getElementById('ark-series');
-  const meta = document.getElementById('ark-series-meta');
-  const cap = document.getElementById('ark-cap-note');
-  let catalog = {};
+  const catSel  = document.getElementById('ark-cat');
+  const serSel  = document.getElementById('ark-series');
+  const meaSel  = document.getElementById('ark-measure');
+  const meaWrap = document.getElementById('ark-measure-wrap');
+  const metaEl  = document.getElementById('ark-series-meta');
+  const capEl   = document.getElementById('ark-cap-note');
+  const dlEl    = document.getElementById('ark-series-dl');
+  const chartEl = document.getElementById('ark-chart');
+  const ncEl    = document.getElementById('ark-not-chartable');
+  const DEFAULT_SID = {{ (default_sid or '') | tojson }};
+  const N_CSV = {{ meta.counts.chopped_csv | default(0) | int }};
+  let catalog = {}, index = {};
+
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g,
+    c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+  function fillSeries(cat, selectSid) {
+    const list = catalog[cat] || [];
+    serSel.innerHTML = '<option value="">— choose series —</option>' + list.map(s =>
+      `<option value="${esc(s.sid)}"${s.sid === selectSid ? ' selected' : ''}>` +
+      `${esc(s.title)}${s.start ? ' (' + esc(s.start) + (s.end ? '–' + esc(s.end) : '') + ')' : ''}` +
+      `${s.chartable ? '' : ' — not chartable'}</option>`).join('');
+  }
 
   try {
     const r = await fetch('/api/series-list');
     const j = await r.json();
     catalog = j.by_category || {};
+    for (const cat of Object.keys(catalog))
+      for (const s of catalog[cat]) index[s.sid] = {...s, category: cat};
     catSel.innerHTML = '<option value="">— choose category —</option>' +
-      Object.keys(catalog).sort().map(c => `<option value="${c}">${c.replace(/_/g,' ')} (${catalog[c].length})</option>`).join('');
-  } catch (e) { catSel.innerHTML = '<option value="">catalog unavailable</option>'; return; }
+      Object.keys(catalog).sort().map(c =>
+        `<option value="${esc(c)}">${esc(c.replace(/_/g,' '))} (${catalog[c].length})</option>`).join('');
+  } catch (e) {
+    catSel.innerHTML = '<option value="">catalog unavailable</option>';
+    metaEl.textContent = 'The series catalog could not be loaded.';
+    return;
+  }
 
-  catSel.onchange = () => {
-    const list = catalog[catSel.value] || [];
-    serSel.disabled = !list.length;
-    serSel.innerHTML = '<option value="">— choose series —</option>' +
-      list.map(s => `<option value="${s.sid}">${s.title} (${s.start}${s.end?'–'+s.end:''})</option>`).join('');
-  };
-
-  serSel.onchange = async () => {
-    const sid = serSel.value; if (!sid) return;
-    meta.textContent = 'Loading…'; cap.textContent = '';
+  async function draw(sid, measure) {
+    if (!sid) return;
+    metaEl.textContent = 'Loading ' + sid + '…';
+    capEl.textContent = ''; ncEl.hidden = true; dlEl.innerHTML = '';
+    let d;
     try {
-      const r = await fetch('/api/series/' + encodeURIComponent(sid));
-      if (!r.ok) { meta.textContent = 'No data for ' + sid; return; }
-      const d = await r.json();
-      meta.innerHTML = `<strong>${d.title}</strong> — ${d.category.replace(/_/g,' ')} · ${d.unit} · ${d.n_points} points`;
-      cap.textContent = d.capped_note || '';
-      const traces = d.traces.map(t => ({...t, type:'scatter', mode:'lines+markers'}));
-      if (window.ArkPlotly && ArkPlotly.plot) {
-        ArkPlotly.plot('ark-chart', traces, {xaxis:{title:d.x_label}, yaxis:{title:d.y_label}});
-      } else {
-        Plotly.newPlot('ark-chart', traces, {xaxis:{title:d.x_label}, yaxis:{title:d.y_label}, margin:{l:60,r:20,t:16,b:44}, showlegend:traces.length>1}, {responsive:true, displaylogo:false});
-      }
-    } catch (e) { meta.textContent = 'Error loading ' + sid; }
+      const url = '/api/series/' + encodeURIComponent(sid) +
+                  (measure ? '?measure=' + encodeURIComponent(measure) : '');
+      const r = await fetch(url);
+      if (!r.ok) { metaEl.textContent = 'No such series: ' + sid; return; }
+      d = await r.json();
+    } catch (e) { metaEl.textContent = 'Could not load ' + sid + '.'; return; }
+
+    metaEl.innerHTML = `<strong>${esc(d.title)}</strong> — ` +
+      `${esc((d.category||'').replace(/_/g,' '))}${d.unit ? ' · ' + esc(d.unit) : ''}` +
+      `${d.frequency ? ' · ' + esc(d.frequency) : ''} · ${d.n_points} rows` +
+      `${d.source ? ' · source: ' + esc(d.source) : ''}`;
+
+    const dl = d.downloads || {};
+    dlEl.innerHTML = 'Download this series: ' +
+      (dl.csv ? `<a href="${esc(dl.csv)}">CSV</a>` : '<span>no CSV</span>') +
+      (dl.parquet ? ` · <a href="${esc(dl.parquet)}">Parquet</a>` : '') +
+      ` · <a href="/downloads/data_dictionary.csv">data dictionary</a>` +
+      ` · <a href="/downloads/data.zip">all ${N_CSV} series (.zip)</a>`;
+
+    // Measure picker: only for wide files that really offer more than one.
+    const cols = d.measure_cols || [];
+    if (cols.length > 1) {
+      meaSel.innerHTML = cols.map((c,i) =>
+        `<option value="${esc(c)}"${c === d.measure ? ' selected' : ''}>${esc(d.measures[i] || c)}</option>`).join('');
+      meaWrap.style.display = 'flex';
+    } else { meaWrap.style.display = 'none'; }
+
+    if (!d.chartable) {
+      // HTTP 200 with a stated reason — never a 500, and never a blank frame.
+      if (window.Plotly) Plotly.purge(chartEl);
+      chartEl.innerHTML = ''; chartEl.style.minHeight = '0';
+      ncEl.innerHTML = `<h3>Not shown as a chart</h3><p>${esc(d.reason || 'This series cannot be charted.')}</p>`;
+      ncEl.hidden = false;
+      return;
+    }
+
+    const isBar = d.chart_kind === 'bar';
+    // A cross-section is a HORIZONTAL bar chart, so its height is a function of how
+    // many bars there are. Forcing 20 bars of 40-character prose labels into a
+    // fixed 520px box makes automargin eat the plot area and spill the labels
+    // hundreds of pixels outside the container.
+    chartEl.style.minHeight = isBar
+      ? Math.max(520, 34 * (d.bar_count || d.traces[0].y.length) + 150) + 'px'
+      : '520px';
+    const traces = d.traces.map(t => isBar
+      ? {...t, type: 'bar'}
+      : {...t, type: 'scatter', mode: (t.x.length > 120 ? 'lines' : 'lines+markers')});
+    const layout = {
+      // A chart title makes the PNG and the CSV export self-describing; ArkPlotly
+      // wraps and rescales it so it cannot overflow its box at any width.
+      title: {text: d.title},
+      xaxis: {title: d.x_label, automargin: true},
+      yaxis: {title: d.y_label, automargin: true},
+    };
+    if (isBar) {
+      layout.yaxis.type = 'category';
+      layout.yaxis.automargin = true;
+      layout.yaxis.title = '';           // the bars ARE the categories; a title repeats it
+      layout.xaxis.title = d.x_label;
+      layout.bargap = 0.25;
+    }
+
+    if (window.ArkPlotly && ArkPlotly.plot) {
+      ArkPlotly.plot('ark-chart', traces, layout,
+                     {filename: 'erwin_' + d.sid, title: d.title});
+    } else {
+      Plotly.newPlot('ark-chart', traces, {
+        ...layout, margin: layout.margin || {l:70,r:20,t:16,b:44},
+        showlegend: traces.length > 1,
+        // Universal Graph Contract: legend BELOW the plot, never on top of it.
+        legend: {orientation: 'h', y: -0.22, yanchor: 'top', x: 0, xanchor: 'left'},
+      }, {responsive: true, displaylogo: false});
+    }
+
+    const notes = [d.reason, d.capped_note, d.header_note, d.unit_note].filter(Boolean);
+    capEl.textContent = notes.join(' ');
+  }
+
+  catSel.onchange = () => { fillSeries(catSel.value, null); };
+  serSel.onchange  = () => {
+    // Keep the address bar in step so a chart can be linked to and shared.
+    if (serSel.value) history.replaceState(null, '', '#' + serSel.value);
+    draw(serSel.value, null);
   };
+  meaSel.onchange  = () => draw(serSel.value, meaSel.value);
+
+  // Draw on LOAD. The page must never present an empty plot frame.
+  // A `#SID` fragment wins, so /data's per-row "chart" links land on that series.
+  const hash = (location.hash || '').replace(/^#/, '').trim();
+  const start = index[hash] ? hash
+              : index[DEFAULT_SID] ? DEFAULT_SID
+              : (Object.values(index).find(s => s.chartable) || {}).sid;
+  if (start) {
+    catSel.value = index[start].category;
+    fillSeries(index[start].category, start);
+    await draw(start, null);
+  } else {
+    metaEl.textContent = 'No chartable series are available in this deployment.';
+  }
 })();
 </script>
 {% endblock %}

@@ -1,24 +1,106 @@
 {% extends "base.html" %}
 {% block title %}Data — Erwin{% endblock %}
 {% block content %}
-<section class="ark-section">
+{#- ============================================================================
+    This page used to DESCRIBE `chopped/` and `chopped_parquet/` in prose and link
+    nothing. The site served zero downloadable files; the only data egress was the
+    JSON API, the one format DOWNLOAD_AND_FORMATS_STANDARD.md bans as a download.
+    It also advertised a `/downloads/data.zip` bundle as "pending deploy" that had
+    no route at all.
+
+    Everything on this page is now a real link that was verified by request, and
+    every count and the bundle's byte size are read from WEB_MANIFEST.json at
+    render time. Nothing here is a typed literal — a typed number drifts, which is
+    how the README came to say 330 and 326 on the same page.
+============================================================================= -#}
+<section class="ark-wrap ark-section">
   <h1>Data</h1>
-  <p class="ark-lede">{{ meta.counts.series_published }} published series in {{ meta.counts.by_category | length }} categories, of which {{ meta.counts.chopped_csv }} are time series with a CSV + Parquet download, plus a full data dictionary covering all {{ meta.counts.series_published }}. No synthetic or estimated data. {{ meta.counts.excluded }} further series {{ 'is' if meta.counts.excluded == 1 else 'are' }} withheld from publication — see <a href="/methodology">Methodology</a>.</p>
+  <p class="ark-lede">Every published series, as CSV and Parquet, one at a time or all in one file, with the data dictionary and the provenance record beside them. Nothing on this page is typed by hand: the counts and the bundle's byte size are read from the package's own manifest when the page is rendered.</p>
 
-  <h2>Download bundle</h2>
-  <p>The Anu web package (<code>Erwin_Web_v1.0.0</code>) contains:</p>
+  {% if not meta.available %}
+  <p class="ark-note"><strong>The data package is not mounted in this deployment.</strong> No counts or downloads can be shown. This message exists so an unmounted package can never look like an empty dataset.</p>
+  {% else %}
+
+  <h2>Download everything</h2>
+  {% set b = meta.bundles.data if meta.bundles else none %}
+  {% if b %}
+  {% set exact = b.manifest_total_bytes or b.bytes %}
+  <p class="ark-btn-group">
+    <a class="ark-btn" href="{{ b.href }}" data-cdf-size="{{ exact }}">Download the whole dataset (.zip)</a>
+    <a class="ark-btn ark-btn-outline" href="/downloads/data_dictionary.csv">Download the data dictionary (.csv)</a>
+  </p>
+  <p class="ark-fineprint"><strong>{{ "{:,}".format(exact) }} bytes</strong> ({{ b.filename }}, {{ b.members }} members). It unpacks to one dated folder holding <code>csv/</code> ({{ meta.counts.chopped_csv }} files) and <code>parquet/</code> ({{ meta.counts.chopped_parquet }} files), plus the citation file and <code>llms.txt</code>; the data dictionary, the provenance record and the terms of use sit at the zip root, and the series registry is under <code>metadata/</code>. Per-member byte counts and SHA-256 hashes are published in <a href="/downloads/BUNDLE_MANIFEST.csv">BUNDLE_MANIFEST.csv</a>, so the size above can be checked against the file rather than taken on trust.</p>
+  {% else %}
+  <p class="ark-note">The bulk bundle has not been generated for this deployment. Every series remains downloadable individually in the table below.</p>
+  {% endif %}
+
+  <h2>Formats</h2>
+  <p><strong>CSV and Parquet.</strong> JSON is not offered as a data format — the series registry is reachable as <em>metadata</em> at <a href="/metadata/series_registry.json">/metadata/series_registry.json</a>, which is a description of the data, not the data.</p>
   <ul class="ark-list">
-    <li><code>chopped/</code> — {{ meta.counts.chopped_csv }} per-series CSV files (one series each)</li>
-    <li><code>chopped_parquet/</code> — {{ meta.counts.chopped_parquet }} Parquet files (columnar, same data)</li>
-    <li><code>data_dictionary.csv</code> — every series: name, units, frequency, coverage, source</li>
-    <li><code>series_registry.json</code> — the publish-filtered registry (provenance, construction, triage)</li>
-    <li><code>WEB_MANIFEST.json</code>, <code>CITATION.cff</code>, <code>llms.txt</code></li>
+    <li><a href="/downloads/data_dictionary.csv">data_dictionary.csv</a> — {{ meta.counts.data_dictionary_rows or meta.counts.series_published }} rows, one per published series: name, category, units, frequency, coverage and source.</li>
+    <li><a href="/downloads/PROVENANCE.csv">PROVENANCE.csv</a> — one row per series: who published it, how it was constructed, how many rows the file really holds, and what shape it is.</li>
+    <li><a href="/downloads/TERMS.md">TERMS.md</a> — terms of use. Each upstream publisher keeps its own; SIPRI's in particular restrict commercial redistribution.</li>
+    <li><a href="/downloads/CITATION.cff">CITATION.cff</a> — how to cite this dataset.</li>
+    <li><a href="/metadata/WEB_MANIFEST.json">WEB_MANIFEST.json</a> — metadata: the counts this page renders, so every number here is checkable.</li>
   </ul>
-  <p class="ark-fineprint">CSV + Parquet are the primary formats (no JSON as a data offering). Formats: <code>csv, parquet</code>. License: research/educational use; cite per CITATION.cff.</p>
 
-  <div class="ark-note ark-roadmap">
-    <h3>Bulk download — pending deploy</h3>
-    <p>The <code>/downloads/data.zip</code> bulk bundle is wired at deploy time from the web package. The full per-series CSV + Parquet set and <code>data_dictionary.csv</code> are generated by the Anu Framework publish step.</p>
+  <h2>What the package contains</h2>
+  <p>These are <strong>separate measures</strong> and they are deliberately not all equal. Forcing them to agree would hide exactly what a user needs to know.</p>
+  <div class="ark-table-wrap" role="region" tabindex="0" aria-labelledby="cap-counts">
+  <table data-arktable class="ark-table">
+    <caption id="cap-counts">Package counts, read from <code>WEB_MANIFEST.json</code></caption>
+    <thead><tr><th scope="col">Measure</th><th scope="col">Count</th><th scope="col">What it means</th></tr></thead>
+    <tbody>
+      <tr><td data-label="Measure">Series in the registry</td><td data-label="Count">{{ meta.counts.series_total }}</td><td data-label="What it means">Every series Erwin constructed.</td></tr>
+      <tr><td data-label="Measure">Series published</td><td data-label="Count">{{ meta.counts.series_published }}</td><td data-label="What it means">Registry entries carrying <code>publish: true</code>. {{ meta.counts.excluded }} withheld — see <a href="/methodology">Methodology</a>.</td></tr>
+      <tr><td data-label="Measure">CSV files</td><td data-label="Count">{{ meta.counts.chopped_csv }}</td><td data-label="What it means">One per series that has observations over time.</td></tr>
+      <tr><td data-label="Measure">Parquet files</td><td data-label="Count">{{ meta.counts.chopped_parquet }}</td><td data-label="What it means">One per series, same rows, columnar.</td></tr>
+      <tr><td data-label="Measure">Series that can be charted</td><td data-label="Count">{{ meta.counts.series_chartable }}</td><td data-label="What it means">{{ meta.counts.series_time_series }} as lines over time, {{ meta.counts.series_cross_section }} as ranked bar charts (single-vintage cross-sections).</td></tr>
+      <tr><td data-label="Measure">Series with no per-series file</td><td data-label="Count">{{ meta.counts.series_no_file }}</td><td data-label="What it means">Cross-sectional tables rather than series of observations. Fully described in the dictionary and the registry.</td></tr>
+      <tr><td data-label="Measure">Observations</td><td data-label="Count">{{ "{:,}".format(meta.counts.observations_total) }}</td><td data-label="What it means">Data rows across every per-series file.</td></tr>
+      <tr><td data-label="Measure">Categories</td><td data-label="Count">{{ meta.counts.categories or meta.counts.by_category|length }}</td><td data-label="What it means">From the registry's own <code>category</code> field, never hand-tagged.</td></tr>
+    </tbody>
+  </table>
   </div>
+
+  <h2>Every series</h2>
+  <p class="ark-fineprint">All {{ meta.counts.series_published }} published series, each with its own downloads. “Shape” is what the file actually is, determined by reading it — not a declared type. Sorted by identifier. This table needs no JavaScript.</p>
+  <div class="ark-table-wrap" role="region" tabindex="0" aria-labelledby="cap-series">
+  <table data-arktable class="ark-table">
+    <caption id="cap-series">All {{ meta.counts.series_published }} published series</caption>
+    <thead>
+      <tr>
+        <th scope="col">ID</th><th scope="col">Series</th><th scope="col">Category</th>
+        <th scope="col">Units</th><th scope="col">Frequency</th><th scope="col">Rows</th>
+        <th scope="col">From</th><th scope="col">Through</th><th scope="col">Shape</th>
+        <th scope="col">Source</th><th scope="col">Download</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for s in meta.series %}
+      <tr>
+        <td data-label="ID"><code>{{ s.sid }}</code></td>
+        <td data-label="Series">{{ s.display_name }}</td>
+        <td data-label="Category">{{ s.category.replace('_', ' ') }}</td>
+        <td data-label="Units">{{ s.units.replace('_', ' ') if s.units else '—' }}</td>
+        <td data-label="Frequency">{{ s.frequency or '—' }}</td>
+        <td data-label="Rows">{{ "{:,}".format(s.rows) if s.rows else '—' }}</td>
+        <td data-label="From">{{ s.start_year if s.start_year is not none else '—' }}</td>
+        <td data-label="Through">{% if s.kind == 'cross_section' %}single vintage{% elif s.kind == 'no_file' %}no time series{% elif s.end_year is not none %}{{ s.end_year }}{% else %}—{% endif %}</td>
+        <td data-label="Shape">{% if s.kind == 'cross_section' %}cross-section{% elif s.kind == 'no_file' %}cross-sectional table{% elif s.kind == 'time_series_wide' %}time series (wide){% else %}time series{% endif %}</td>
+        <td data-label="Source">{{ s.source }}</td>
+        <td data-label="Download">
+          {% if s.csv_href %}<a href="{{ s.csv_href }}">CSV</a>{% else %}<span title="This series has no per-series time-series file.">—</span>{% endif %}
+          {% if s.parquet_href %} · <a href="{{ s.parquet_href }}">Parquet</a>{% endif %}
+          {% if s.chartable %} · <a href="/explore#{{ s.sid }}">chart</a>{% endif %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+
+  <p class="ark-fineprint">Educational/research dataset. Every value traces to a published source; per-series provenance is in <a href="/downloads/PROVENANCE.csv">PROVENANCE.csv</a> and the <a href="/methodology">Methodology</a> page. No synthetic or estimated data.</p>
+  {% endif %}
 </section>
 {% endblock %}

@@ -28,7 +28,11 @@ The site does not embed its data. At runtime it reads a **published data package
 | `data_dictionary.csv` | every series: name, units, frequency, coverage, source |
 | `chopped/` | one CSV per time series (329 files) |
 | `chopped_parquet/` | the same data as Parquet (329 files) |
-| `WEB_MANIFEST.json` | counts and category breakdown, read by the templates |
+| `WEB_MANIFEST.json` | counts, category breakdown and one record per series (shape, row count, download paths, whether it can be charted) — read by the templates and the API |
+| `PROVENANCE.csv` | one row per series: publisher, construction, rows in the file, and what shape it is |
+| `TERMS.md` | terms of use; each upstream publisher keeps its own |
+| `bundles/data/erwin_data_v1.zip` | the whole dataset in one file, served at `/downloads/data.zip` |
+| `bundles/data/BUNDLE_MANIFEST.csv` | every bundle member's bytes + SHA-256, and the bundle's own `TOTAL` — the only source of the on-page size label |
 | `CITATION.cff`, `llms.txt` | citation record and agent-readable site map |
 
 The underlying sources are all public and are named on the site's `/methodology`
@@ -37,14 +41,23 @@ expenditure tables, BEA NIPA and GDP-by-Industry, BLS defense employment, FRED,
 USAspending, US Department of Defense budget documents, the World Bank WDI, and
 Historical Statistics of the United States.
 
-**Two honest caveats about downloads:**
+**One honest caveat about downloads:** the data package is **not distributed in
+this repository** (66 MB, 663 files). It is built by the Anu Framework publish step
+and shipped alongside the container. If you want it and cannot find it published,
+open an issue.
 
-1. The data package is **not distributed in this repository** (66 MB, 663 files).
-   It is published separately as a downloadable bundle.
-2. The site's bulk-download endpoint (`/downloads/data.zip`) is **not yet wired** —
-   there is no such route in `app/main.py` today, and the `/data` page says so.
-   Per-series data is reachable through the JSON API below once the package is
-   mounted. If you want the package and cannot find it published, open an issue.
+Downloads themselves are wired and served by `app/downloads.py`: every series as
+CSV and Parquet at `/downloads/series/<id>.csv|.parquet`, the whole dataset as one
+15,724,695-byte zip at `/downloads/data.zip`, and the dictionary, provenance record,
+terms and citation file beside them. The `/data` page lists all 329 per-series links
+without needing JavaScript. **JSON is not offered as a data format** — the series
+registry is reachable as *metadata* under `/metadata/`, which is a description of
+the data, not the data.
+
+> Until 2026-07-29 none of that existed: the site served no downloadable file of any
+> kind, the `/data` page described the package in prose and linked nothing, and
+> `/downloads/data.zip` was advertised while having no route. The JSON API was the
+> only way any number left the site.
 
 ---
 
@@ -80,7 +93,8 @@ repository**. Consequently:
 
 - `docker build` stops at the `COPY vendor` / `pip install` step;
 - `import app.main` raises `ModuleNotFoundError` without it;
-- `tests/test_telemetry_counts.py` cannot run.
+- `tests/test_telemetry_counts.py` cannot run (the rest of `pytest tests`
+  still does — `tests/conftest.py` excludes that one file from collection).
 
 Everything else — routes, templates, styling, the data API, the container
 definition — is complete and readable here. If you want to run the site, the
@@ -107,13 +121,33 @@ service label so they cannot inflate the real usage count.
 | `/code` | The construction pipeline, described |
 | `/methodology` | Sources, construction notes, exclusions |
 | `/about` | What the site is and what is out of scope |
-| `/healthz` | Liveness probe |
+| `/healthz` | Liveness probe — status only |
+| `/readyz` | Readiness probe that asserts **counts**: it fails if the package is not mounted or holds no series |
 | `/llms.txt` | Agent-readable site map |
-| `/api/series-list` | JSON catalogue, grouped by category |
-| `/api/series/{sid}` | Chart-ready traces for one series |
+| `/api/series-list` | JSON catalogue, grouped by category, with each series' chartability |
+| `/api/series/{sid}` | Chart-ready traces for one series; `?measure=<column>` picks a column in a wide file |
+| `/downloads/series/{sid}.csv` | One series as CSV |
+| `/downloads/series/{sid}.parquet` | One series as Parquet |
+| `/downloads/data.zip` | The whole dataset, one file |
+| `/downloads/BUNDLE_MANIFEST.csv` | Per-member bytes + SHA-256, and the bundle `TOTAL` |
+| `/downloads/data_dictionary.csv` | All 330 published series |
+| `/downloads/PROVENANCE.csv`, `/downloads/TERMS.md`, `/downloads/CITATION.cff` | Provenance, terms, citation |
+| `/metadata/series_registry.json`, `/metadata/WEB_MANIFEST.json` | Metadata, explicitly not a data offering |
 
 Large country panels are capped to the top contributors by mean absolute value and
 labelled as capped — the API never silently truncates.
+
+**A series that cannot be charted answers HTTP 200 with a stated reason, never a
+5xx.** Erwin's package holds six different column layouts, and an earlier revision
+recognised three: the other 20 series returned `500 {"detail":"no x column in
+D276"}` deterministically, forever, including the site's largest series. A 500 says
+"the server is broken" when the truth was "this file is a single-vintage
+cross-section". `app/shapes.py` now classifies each file by reading it — plain time
+series, country panel, BEA API wire format, wide, cross-section, or shifted-header —
+and cross-sections are drawn as ranked horizontal bar charts with the reason
+displayed. Path arguments on the download routes are gated twice (identifier pattern
+plus a resolved-parent check) and a rejection is an ordinary 404 that echoes
+nothing.
 
 ---
 
@@ -121,14 +155,22 @@ labelled as capped — the API never silently truncates.
 
 ```
 app/
-  main.py           FastAPI app, page routes
+  main.py           FastAPI app, page routes, /healthz + /readyz
+  package.py        the ONE place the data root is resolved, plus traversal-safe paths
+  shapes.py         reads a series file and says honestly what it is / how to chart it
   data_api.py       /api/series-list and /api/series/{sid}
+  downloads.py      CSV / Parquet / bundle / dictionary / metadata serving
   chrome.py         shared header/footer context processor
   telemetry.py      usage counting (see the dependency note above)
   requirements.txt
 templates/          one Jinja2 template per page + shared header/footer partials
 static/_shared/     vendored design system: CSS, chrome JS, Plotly, favicon
-tests/              offline count-asserting telemetry check
+tools/
+  build_web_manifest.py  enriches WEB_MANIFEST with per-series facts; writes PROVENANCE/TERMS/llms.txt
+  build_bundle.py        builds the bulk zip + BUNDLE_MANIFEST via the shared kit tool
+  gate.py                deploy gate: asserts counts and bytes, never a bare HTTP 200
+tests/              shape classification, download + API contracts, data-root single
+                    source, traversal, and an offline count-asserting telemetry check
 Dockerfile          production image (gunicorn + uvicorn workers)
 docker-compose.yml  service definition, data mount, telemetry volume
 ```
