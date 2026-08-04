@@ -13,3 +13,11 @@ build/
 # The published data package is distributed separately, not in this repository.
 /data/
 Erwin_Web_v*/
+
+# Telemetry (first-party usage analytics; not bundled in this public repo).
+# The vendored carson-telemetry package is first-party and is pip-installed from
+# vendor/ at image build time, but is NOT distributed here. Keep this rule — without
+# it the next `git add -A` would publish the package into a public repository.
+vendor/
+*.telemetry.db
+telemetry.db

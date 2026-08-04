@@ -1,6 +1,5 @@
 {
   "_comment": "Canonical Heterodata ecosystem manifest. Single source for the header ecosystem switcher, the heterodata.org hub cards, and the cross-site link graph. Each site may carry a `cdf` block (data/code/outputs targets + site_repo + citation + llms_txt) consumed by ark-triad.js to render the Research Triad and Action Footer; `cdf: null` means the site intentionally has no triad. Sites are listed hub-first, then alphabetically by title; each lists its subpages for the switcher dropdown. A page path may be an absolute URL. Sites fetch their own vendored copy of this file, so a change here takes effect per-site at that site's next redeploy.",
-  "_exclusions": "nycvisualizer is deliberately NOT a sites[] member and must not be added — standing user directive, 2026-07-24, reaffirmed 2026-07-30 (D-22). It has a public repo and a live deploy, so it will keep looking like an omission; it is not.",
   "version": "3.1",
   "kit_version": "2.0",
   "updated": "2026-07-30",
@@ -213,12 +212,14 @@
         "data": {
           "href": "/downloads/data.zip",
           "kind": "bundle",
-          "size": "14 MB",
+          "size": "14.1 MB",
           "formats": [
             "csv",
             "xlsx",
             "parquet"
-          ]
+          ],
+          "size_bytes": 14059715,
+          "_size_note": "Generated 2026-08-04 by deploy/pubfin/webapp/data_pipeline/fix_gh1516.py from the TOTAL row of site_data/downloads/BUNDLE_MANIFEST.csv, using check_cdf.py's decimal convention. NEVER typed. Was 14,013,467 bytes after the GH-10 retraction, 14,020,409 after GH-11 and 14,010,943 after GH-12/13/14; the bundle moved to 14059715 bytes when S020 and S022 were rebuilt at their generators and us_government_expenditure's phantom column was dropped (GH-15 / GH-16, with GH-17 units and GH-18 coverage). No dataset was added or removed: 39 parquet / 42 members either side. Tree-verified against the rebaked bundle, NOT live-verified — no box access was attempted."
         },
         "code": {
           "href": "/downloads/code.zip",
@@ -344,19 +345,21 @@
       ]
     },
     {
-      "key": "leonid",
+      "key": "vlad",
       "cdf": {
         "provisional": false,
         "data": {
-          "href": "/api/download/leonid_corpus_inventory.zip",
+          "href": "/api/download/vlad_corpus_inventory.zip",
           "kind": "bundle",
-          "size": "3.4 MB",
+          "size": "5.0 MB",
           "formats": [
             "csv",
             "parquet"
           ],
           "license": "CC-BY-4.0",
-          "note": "catalog metadata, not observation values"
+          "note": "catalog metadata, not observation values",
+          "size_bytes": 4956553,
+          "_size_note": "Generated 2026-07-31 by deploy/vlad/app/build_bundle.py from the TOTAL row of app/data/bundles/BUNDLE_MANIFEST.csv, using check_cdf.py's decimal convention. NEVER typed. Was '3.4 MB' against a 3,415,377-byte bundle built from the 32,179-table slice; the slice was rebuilt 2026-07-31 against the grown Robert database (55,749 tables) and the bundle grew to 4,956,552 bytes. The bundle is byte-reproducible (three consecutive builds agree). Re-derived 2026-08-03 (F1.1): build_slice.py was re-run against the same Robert database and reproduced 55,749 tables / 175 concordances exactly, but exposed a non-deterministic modal-topic tie-break (set iteration under PYTHONHASHSEED) that flipped one concordance row run to run; the tie-break is now alphabetical, concordances_catalog.csv grew 30,023 → 30,028 B and the bundle 4,956,552 → 4,956,553 B, byte-identical across three consecutive builds (sha256 8ecfb604c4c52689c7878479200e171058a5efe7d757f1d1bf1b35fa9ef82389). Tree-verified, NOT live-verified — the box still serves the 32,179-table slice until the F1.1 queue entry ships."
         },
         "code": {
           "href": "/api/code/repro_bundle.zip",
@@ -370,17 +373,17 @@
           "href": "/charts",
           "label": "Charts"
         },
-        "site_repo": "https://github.com/andenick/leonid-web",
-        "citation": "Anderson, N. (2026). Leonid. https://leonid.heterodata.org.",
+        "site_repo": "https://github.com/andenick/vlad-web",
+        "citation": "Anderson, N. (2026). Vlad. https://vlad.heterodata.org.",
         "llms_txt": true
       },
-      "title": "Leonid",
-      "display": "leonid.heterodata.org",
-      "url": "https://leonid.heterodata.org",
+      "title": "Vlad",
+      "display": "vlad.heterodata.org",
+      "url": "https://vlad.heterodata.org",
       "accent": "#991b1b",
       "status": "live",
       "roadmap": true,
-      "tagline": "The two Leonids — Yurovsky's gold-backed chervonets that tamed early-Soviet hyperinflation, and Kantorovich's linear programming and shadow pricing for allocating scarce resources: rational quantitative economic design inside a volatile system.",
+      "tagline": "Named for Vladimir Lenin — the great political economist — and Vladimir Voytinsky, the Soviet economist and statistician: Imperial Russian and Soviet official statistics, read from the state's own returns.",
       "pages": [
         {
           "label": "Explore",
@@ -415,7 +418,7 @@
         "data": {
           "href": "/api/bulk/all.zip",
           "kind": "bundle",
-          "size": "13.6 MB",
+          "size": "15.0 MB",
           "formats": [
             "csv",
             "xlsx",
@@ -723,21 +726,63 @@
       "url": "https://race.heterodata.org"
     },
     {
-      "key": "starcruiser",
+      "key": "gordon",
       "cdf": {
         "provisional": false,
-        "data": {
-          "href": "/api/download/bulk/starcruiser_data.zip",
-          "kind": "bundle",
-          "size": "785.8 KB",
-          "formats": [
-            "csv",
-            "xlsx",
-            "parquet"
-          ]
-        },
+        "data": [
+          {
+            "href": "/api/download/bulk/gordon_data.zip",
+            "kind": "bundle",
+            "size": "785.8 KB",
+            "formats": [
+              "csv",
+              "xlsx",
+              "parquet"
+            ]
+          },
+          {
+            "href": "/api/prices/download",
+            "kind": "item-ledger slice behind /prices - select with ?item=&areas=",
+            "formats": [
+              "csv",
+              "parquet"
+            ]
+          },
+          {
+            "href": "/api/labor/download",
+            "kind": "local-labor-market slice behind /labor - select with ?measure=&geographies=",
+            "formats": [
+              "csv",
+              "parquet"
+            ]
+          },
+          {
+            "href": "/api/pricemap/levels/download",
+            "kind": "price-map dollar-level slice behind /pricemap - select with ?item=&areas=",
+            "formats": [
+              "csv",
+              "parquet"
+            ]
+          },
+          {
+            "href": "/api/pricemap/costmap/download",
+            "kind": "price-map metropolitan cost-map slice behind /pricemap - select with ?measure=&areas=",
+            "formats": [
+              "csv",
+              "parquet"
+            ]
+          },
+          {
+            "href": "/api/pricemap/wholesale/download",
+            "kind": "price-map daily wholesale slice behind /pricemap - select with ?commodity=&package=&cities=",
+            "formats": [
+              "csv",
+              "parquet"
+            ]
+          }
+        ],
         "code": {
-          "href": "/api/code/starcruiser_site_repro.zip",
+          "href": "/api/code/gordon_site_repro.zip",
           "kind": "bundle",
           "langs": [
             "python"
@@ -748,17 +793,29 @@
           "href": "/studies",
           "label": "Studies"
         },
-        "site_repo": "https://github.com/andenick/starcruiser",
-        "citation": "Anderson, N. (2026). StarCruiser. https://starcruiser.heterodata.org.",
+        "site_repo": "https://github.com/andenick/gordon-web",
+        "citation": "Anderson, N. (2026). Gordon. https://gordon.heterodata.org.",
         "llms_txt": true
       },
-      "title": "StarCruiser",
-      "display": "starcruiser.heterodata.org",
-      "url": "https://starcruiser.heterodata.org",
+      "title": "Gordon",
+      "display": "gordon.heterodata.org",
+      "url": "https://gordon.heterodata.org",
       "accent": "#be185d",
       "status": "live",
-      "tagline": "U.S. employment-and-inflation explorer on BLS/BEA/Federal-Reserve primary data, read through a heterodox real-competition (Shaikh) lens.",
+      "tagline": "Gordon - U.S. employment-and-inflation explorer on BLS/BEA/Federal-Reserve primary data, read through a heterodox real-competition (Shaikh) lens. Named for Robert J., David M. and Margaret S. Gordon, who worked on how inflation and employment are measured.",
       "pages": [
+        {
+          "label": "Prices",
+          "path": "/prices"
+        },
+        {
+          "label": "Price map",
+          "path": "/pricemap"
+        },
+        {
+          "label": "Labor",
+          "path": "/labor"
+        },
         {
           "label": "Explorer",
           "path": "/explorer"
@@ -866,12 +923,13 @@
             "parquet",
             "zip"
           ],
-          "size": "15.5 MB",
-          "size_bytes": 15537057,
-          "note": "328 published series; 327 as per-series CSV + Parquet, plus a full data dictionary and a provenance record. One zip.",
+          "size": "15.6 MB",
+          "size_bytes": 15625125,
+          "note": "325 published series; 324 as per-series CSV + Parquet, plus a full data dictionary and a provenance record. One zip.",
           "dictionary": "/downloads/data_dictionary.csv",
           "bundle_manifest": "/downloads/BUNDLE_MANIFEST.csv",
-          "page": "/data"
+          "page": "/data",
+          "_size_note": "Corrected 2026-08-04 (N2.1) from the stale 15537057/'328 series' entry. Derived, never typed: bundle rebuilt in verification from fixed sources 2026-08-04 = 15,625,125 bytes / 654 members / sha256 cb11334e..., byte-identical data to the shipped bundle (only the registry date line differs). Live truth since the 2026-08-03 quarantine ship: 325 published series / 324 CSV+Parquet / 16 categories. See queue_entries_N12.md."
         },
         "code": {
           "href": "https://github.com/andenick/erwin-web",
