@@ -12,7 +12,13 @@ to a named published source. Nothing on the site is synthetic, estimated or inte
 by the project.
 
 This repository is **the website**: a FastAPI application, its Jinja2 templates, its
-static assets and its container definition. It is not the data-construction pipeline.
+static assets and its container definition. The data-construction pipeline lives in
+the internal Anu Framework workspace, but its public face ships in this repository:
+the **[`anu/`](anu/)** replication package (series registry for all 331 series,
+per-source fetchers, provenance records, validator) reproduces every published
+series from public sources - FRED, SIPRI, NATO, BEA, BLS, WDI, USAspending, DoD
+budget exhibits, OMB and Historical Statistics of the United States. See
+[`anu/README.md`](anu/README.md).
 
 ---
 
@@ -44,7 +50,8 @@ Historical Statistics of the United States.
 **One honest caveat about downloads:** the data package is **not distributed in
 this repository** (82.9 MB, 663 files, including the 15.5 MB bulk zip). It is built by
 the Anu Framework publish step and shipped alongside the container. If you want it and
-cannot find it published, open an issue.
+cannot find it published, open an issue. **You can also rebuild it yourself**
+from public sources via the [`anu/`](anu/) replication package.
 
 Downloads themselves are wired and served by `app/downloads.py`: every series as
 CSV and Parquet at `/downloads/series/<id>.csv|.parquet`, the whole dataset as one

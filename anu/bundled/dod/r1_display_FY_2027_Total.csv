@@ -1,0 +1,1164 @@
+Account,Account Title,Organization,Budget Activity,Budget Activity Title,Line Number,PE/BLI,Program Element/Budget Line Item (BLI) Title,Include In TOA,FY 2027 Total,Classification
+2040A,"Research, Development, Test and Evaluation, Army",A,01,Basic research,1,0601102A,Defense Research Sciences,Y,215322,U
+2040A,"Research, Development, Test and Evaluation, Army",A,01,Basic research,2,0601103A,University Research Initiatives,Y,63102,U
+2040A,"Research, Development, Test and Evaluation, Army",A,01,Basic research,3,0601104A,University and Industry Research Centers,Y,53598,U
+2040A,"Research, Development, Test and Evaluation, Army",A,01,Basic research,4,0601121A,Cyber Collaborative Research Alliance,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,01,Basic research,5,0601275A,Electronic Warfare Basic Research,Y,64031,U
+2040A,"Research, Development, Test and Evaluation, Army",A,01,Basic research,6,0601601A,Artificial Intelligence and Machine Learning Basic Research,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,7,0602002A,Army Agile Innovation and Development-Applied Research,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,8,0602134A,Counter Improvised-Threat Advanced Studies,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,9,0602135A,Counter Small Unmanned Aerial Systems (C-SUAS) Applied Research,Y,26523,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,10,0602141A,Lethality Technology,Y,232046,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,11,0602143A,Soldier Lethality Technology,Y,68018,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,12,0602144A,Ground Technology,Y,44146,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,13,0602145A,Next Generation Combat Vehicle Technology,Y,70540,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,14,0602146A,Network C3I Technology,Y,53373,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,15,0602147A,Long Range Precision Fires Technology,Y,24086,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,16,0602148A,Future Verticle Lift Technology,Y,17727,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,17,0602150A,Air and Missile Defense Technology,Y,36113,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,18,0602180A,Artificial Intelligence and Machine Learning Technologies,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,19,0602181A,All Domain Convergence Applied Research,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,20,0602182A,C3I Applied Research,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,21,0602183A,Air Platform Applied Research,Y,43700,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,22,0602184A,Soldier Applied Research,Y,2429,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,23,0602213A,C3I Applied Cyber,Y,63,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,24,0602275A,Electronic Warfare Applied Research,Y,51184,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,25,0602276A,Electronic Warfare Cyber Applied Research,Y,9857,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,26,0602345A,Unmanned Aerial Systems Launched Effects Applied Research,Y,22871,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,27,0602386A,Biotechnology for Materials - Applied Research,Y,14979,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,29,0602785A,Manpower/Personnel/Training Technology,Y,14275,U
+2040A,"Research, Development, Test and Evaluation, Army",A,02,Applied research,30,0602787A,Medical Technology,Y,149221,U
+2040A,"Research, Development, Test and Evaluation, Army",,02,Applied research,999,9999999999,Classified Programs,Y,32883,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,31,0603002A,Medical Advanced Technology,Y,17876,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,32,0603007A,"Manpower, Personnel and Training Advanced Technology",Y,11113,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,33,0603025A,Army Agile Innovation and Demonstration,Y,3325,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,34,0603040A,Artificial Intelligence and Machine Learning Advanced Technologies,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,35,0603041A,All Domain Convergence Advanced Technology,Y,3575,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,36,0603042A,C3I Advanced Technology,Y,1211,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,37,0603043A,Air Platform Advanced Technology,Y,23471,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,38,0603044A,Soldier Advanced Technology,Y,3951,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,39,0603116A,Lethality Advanced Technology,Y,31812,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,40,0603118A,Soldier Lethality Advanced Technology,Y,125121,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,41,0603119A,Ground Advanced Technology,Y,25043,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,42,0603134A,Counter Improvised-Threat Simulation,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,43,0603135A,Counter Small Unmanned Aerial Systems (C-SUAS) Advanced Technology,Y,156520,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,44,0603275A,Electronic Warfare Advanced Technology,Y,156326,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,45,0603276A,Electronic Warfare Cyber Advanced Technology,Y,15278,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,46,0603345A,Unmanned Aerial Systems Launched Effects Advanced Technology Development,Y,33129,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,47,0603386A,Biotechnology for Materials - Advanced Research,Y,22402,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,48,0603457A,C3I Cyber Advanced Development,Y,8509,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,49,0603461A,High Performance Computing Modernization Program,Y,215090,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,50,0603462A,Next Generation Combat Vehicle Advanced Technology,Y,118207,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,51,0603463A,Network C3I Advanced Technology,Y,48490,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,52,0603464A,Long Range Precision Fires Advanced Technology,Y,422590,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,53,0603465A,Future Vertical Lift Advanced Technology,Y,14984,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,54,0603466A,Air and Missile Defense Advanced Technology,Y,63924,U
+2040A,"Research, Development, Test and Evaluation, Army",A,03,Advanced technology development,56,0603920A,Humanitarian Demining,Y,7619,U
+2040A,"Research, Development, Test and Evaluation, Army",,03,Advanced technology development,999,9999999999,Classified Programs,Y,80717,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,58,0603305A,Army Missle Defense Systems Integration,Y,8367,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,59,0603308A,Army Space Systems Integration,Y,59573,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,60,0603327A,Air and Missile Defense Systems Engineering,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,61,0603619A,Landmine Warfare and Barrier - Adv Dev,Y,31374,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,62,0603627A,"Smoke, Obscurant and Target Defeating Sys-Adv Dev",Y,5596,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,63,0603639A,Tank and Medium Caliber Ammunition,Y,277248,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,64,0603645A,Armored System Modernization - Adv Dev,Y,23594,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,65,0603747A,Soldier Support and Survivability,Y,4109,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,66,0603766A,Tactical Electronic Surveillance System - Adv Dev,Y,98331,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,67,0603774A,Night Vision Systems Advanced Development,Y,5310,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,68,0603779A,Environmental Quality Technology - Dem/Val,Y,19499,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,69,0603790A,NATO Research and Development,Y,5145,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,70,0603801A,Aviation - Adv Dev,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,71,0603804A,Logistics and Engineer Equipment - Adv Dev,Y,12822,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,72,0603807A,Medical Systems - Adv Dev,Y,1017,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,73,0603827A,Soldier Systems - Advanced Development,Y,56122,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,74,0604017A,Robotics Development,Y,20290,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,75,0604019A,Expanded Mission Area Missile (EMAM),Y,235593,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,76,0604020A,Cross Functional Team (CFT) Advanced Development & Prototyping,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,77,0604035A,Low Earth Orbit (LEO) Satellite Capability,Y,319,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,78,0604036A,Multi-Domain Sensing System (MDSS) Adv Dev,Y,99471,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,79,0604037A,Tactical Intel Targeting Access Node (TITAN) Adv Dev,Y,4123,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,80,0604100A,Analysis Of Alternatives,Y,10077,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,81,0604101A,Small Unmanned Aerial Vehicle (SUAV) (6.4),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,82,0604103A,Electronic Warfare Planning and Management Tool (EWPMT),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,83,0604113A,Future Tactical Unmanned Aircraft System (FTUAS),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,84,0604114A,Lower Tier Air Missile Defense (LTAMD) Sensor,Y,162074,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,85,0604115A,Technology Maturation Initiatives,Y,314671,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,86,0604117A,Maneuver - Short Range Air Defense (M-SHORAD),Y,460980,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,87,0604120A,"Assured Positioning, Navigation and Timing (PNT)",Y,18993,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,88,0604121A,Synthetic Training Environment Refinement & Prototyping,Y,219137,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,89,0604129A,Advanced Power Applications,Y,48000,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,90,0604134A,"Counter Improvised-Threat Demonstration, Prototype Development, and Testing",Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,91,0604135A,Strategic Mid-Range Fires,Y,211848,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,92,0604182A,Hypersonics,Y,122939,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,93,0604386A,Biotechnology for Materials - Dem/Val,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,94,0604403A,Future Interceptor,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,96,0604531A,Counter - Small Unmanned Aircraft Systems Advanced Development,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,98,0604541A,Unified Network Transport,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,04,Advanced component development and prototypes,99,0305251A,Cyberspace Operations Forces and Force Support,Y,22889,U
+2040A,"Research, Development, Test and Evaluation, Army",,04,Advanced component development and prototypes,999,9999999999,Classified Programs,Y,261466,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,100,0604201A,Aircraft Avionics,Y,30658,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,101,0604270A,Electronic Warfare Development,Y,2807,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,102,0604601A,Infantry Support Weapons,Y,55296,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,103,0604604A,Medium Tactical Vehicles,Y,23763,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,104,0604611A,JAVELIN,Y,10217,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,105,0604622A,Family of Heavy Tactical Vehicles,Y,43003,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,106,0604633A,Air Traffic Control,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,107,0604641A,Tactical Unmanned Ground Vehicle (TUGV),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,108,0604642A,Light Tactical Wheeled Vehicles,Y,6142,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,109,0604645A,Armored Systems Modernization (ASM) - Eng Dev,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,110,0604710A,Night Vision Systems - Eng Dev,Y,418427,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,111,0604713A,"Combat Feeding, Clothing, and Equipment",Y,6701,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,112,0604715A,Non-System Training Devices - Eng Dev,Y,29685,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,113,0604741A,"Air Defense Command, Control and Intelligence - Eng Dev",Y,14276,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,114,0604742A,Constructive Simulation Systems Development,Y,5618,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,115,0604746A,Automatic Test Equipment Development,Y,9625,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,116,0604760A,Distributive Interactive Simulations (DIS) - Eng Dev,Y,7883,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,117,0604798A,"Brigade Analysis, Integration and Evaluation",Y,26602,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,118,0604802A,Weapons and Munitions - Eng Dev,Y,124881,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,119,0604804A,Logistics and Engineer Equipment - Eng Dev,Y,65238,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,120,0604805A,"Command, Control, Communications Systems - Eng Dev",Y,5541,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,121,0604807A,Medical Materiel/Medical Biological Defense Equipment - Eng Dev,Y,9744,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,122,0604808A,Landmine Warfare/Barrier - Eng Dev,Y,17586,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,123,0604818A,Army Tactical Command & Control Hardware & Software,Y,42584,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,124,0604820A,Radar Development,Y,58260,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,125,0604822A,General Fund Enterprise Business System (GFEBS),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,126,0604827A,Soldier Systems - Warrior Dem/Val,Y,5663,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,127,0604852A,Suite of Survivability Enhancement Systems - EMD,Y,78331,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,128,0604854A,Artillery Systems - EMD,Y,709192,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,129,0605013A,Information Technology Development,Y,121525,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,130,0605018A,Integrated Personnel and Pay System-Army (IPPS-A),Y,102694,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,131,0605030A,Joint Tactical Network Center (JTNC),Y,21561,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,132,0605031A,Joint Tactical Network (JTN),Y,50390,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,133,0605035A,Common Infrared Countermeasures (CIRCM),Y,11573,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,134,0605036A,Combating Weapons of Mass Destruction (CWMD),Y,5605,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,135,0605037A,Evidence Collection and Detainee Processing,Y,5513,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,136,0605038A,Nuclear Biological Chemical Reconnaissance Vehicle (NBCRV) Sensor Suite,Y,13864,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,137,0605041A,Defensive CYBER Tool Development,Y,3519,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,138,0605042A,Tactical Network Radio Systems (Low-Tier),Y,3804,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,139,0605047A,Contract Writing System,Y,4777,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,140,0605049A,Missile Warning System Modernization (MWSM),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,141,0605051A,Aircraft Survivability Development,Y,106621,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,142,0605052A,Indirect Fire Protection Capability Inc 2 - Block 1,Y,175352,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,143,0605053A,Ground Robotics,Y,192185,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,144,0605054A,Emerging Technology Initiatives,Y,147881,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,145,0605058A,Terminal High Altitude Area Defense (THAAD) RDTE,Y,1053983,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,146,0605144A,Next Generation Load Device - Medium,Y,2380,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,147,0605148A,Tactical Intel Targeting Access Node (TITAN) EMD,Y,35769,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,148,0605205A,Small Unmanned Aerial Vehicle (SUAV) (6.5),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,149,0605206A,CI and HUMINT Equipment Program-Army (CIHEP-A),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,150,0605216A,Joint Targeting Integrated Command and Coordination Suite (JTIC2S),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,151,0605224A,Multi-Domain Intelligence,Y,49594,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,152,0605231A,Precision Strike Missile (PrSM),Y,288304,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,153,0605232A,Hypersonics EMD,Y,446616,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,154,0605233A,Accessions Information Environment (AIE),Y,33770,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,155,0605235A,Strategic Mid-Range Capability,Y,82550,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,156,0605236A,Integrated Tactical Communications,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,157,0605241A,Future Long Range Assault Aircraft Development,Y,2140569,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,158,0605242A,Theater SIGINT System (TSIGS),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,159,0605244A,Joint Reduced Range Rocket (JR3),Y,16014,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,160,0605247A,Spectrum Situational Awareness System (S2AS),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,161,0605275A,Electronic Warfare Systems Development,Y,99691,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,162,0605330A,C2 Transport,Y,45370,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,163,0605331A,C2 Applications,Y,488401,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,164,0605332A,C2 Data,Y,306019,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,165,0605333A,C2 Infrastructure,Y,64849,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,166,0605345A,Unmanned Aerial Systems Launched Effects Systems Development,Y,816433,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,167,0605347A,Counter Unmanned Aerial Systems (UAS) Development,Y,359182,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,168,0605450A,Joint Air-to-Ground Missile (JAGM),Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,169,0605457A,Army Integrated Air and Missile Defense (AIAMD),Y,126623,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,170,0605531A,Counter - Small Unmanned Aircraft Systems Sys Dev & Demonstration,Y,695,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,172,0605625A,Manned Ground Vehicle,Y,290069,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,173,0605766A,National Capabilities Integration (MIP),Y,17211,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,174,0605812A,Joint Light Tactical Vehicle (JLTV) Engineering and Manufacturing Development Phase (EMD),Y,2749,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,175,0605830A,Aviation Ground Support Equipment,Y,951,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,176,0303032A,TROJAN - RH12,Y,3946,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,177,0303767A,AMBIT - Pre-Auctioned SRF,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,05,System development and demonstration,178,0304270A,Electronic Warfare Development,Y,125301,U
+2040A,"Research, Development, Test and Evaluation, Army",,05,System development and demonstration,999,9999999999,Classified Programs,Y,89121,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,179,0604256A,Threat Simulator Development,Y,60233,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,180,0604258A,Target Systems Development,Y,16488,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,181,0604759A,Major T&E Investment,Y,106140,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,182,0605103A,Rand Arroyo Center,Y,10737,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,183,0605301A,Army Kwajalein Atoll,Y,7051,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,184,0605326A,Concepts Experimentation Program,Y,55596,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,185,0605502A,Small Business Innovative Research,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,186,0605601A,Army Test Ranges and Facilities,Y,469723,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,187,0605602A,Army Technical Test Instrumentation and Targets,Y,62303,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,188,0605604A,Survivability/Lethality Analysis,Y,31283,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,189,0605606A,Aircraft Certification,Y,1983,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,190,0605706A,Materiel Systems Analysis,Y,19013,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,191,0605709A,Exploitation of Foreign Items,Y,10481,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,192,0605712A,Support of Operational Testing,Y,60733,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,193,0605716A,Army Evaluation Center,Y,65565,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,194,0605718A,Army Modeling & Sim X-Cmd Collaboration & Integ,Y,15608,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,195,0605801A,Programwide Activities,Y,52978,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,196,0605803A,Technical Information Activities,Y,27004,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,197,0605805A,"Munitions Standardization, Effectiveness and Safety",Y,44851,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,198,0605857A,Environmental Quality Technology Mgmt Support,Y,3256,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,199,0605898A,Army Direct Report Headquarters - R&D - MHA,Y,54276,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,200,0606002A,Ronald Reagan Ballistic Missile Defense Test Site,Y,118585,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,201,0606003A,CounterIntel and Human Intel Modernization,Y,5802,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,202,0606118A,AIAMD Software Development & Integration,Y,653653,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,203,0606942A,Assessments and Evaluations Cyber Vulnerabilities,Y,6468,U
+2040A,"Research, Development, Test and Evaluation, Army",A,06,Management support,204,0909999A,Financing for Cancelled Account Adjustments,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,205,0603778A,MLRS Product Improvement Program,Y,17780,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,206,0605024A,Anti-Tamper Technology Support,Y,6613,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,207,0607101A,Combating Weapons of Mass Destruction (CWMD) Product Improvement,Y,488,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,208,0607131A,Weapons and Munitions Product Improvement Programs,Y,21553,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,209,0607136A,Blackhawk Product Improvement Program,Y,35147,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,210,0607137A,Chinook Product Improvement Program,Y,7277,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,211,0607139A,Improved Turbine Engine Program,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,212,0607143A,Unmanned Aircraft System Universal Products,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,213,0607145A,Apache Future Development,Y,30759,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,214,0607148A,AN/TPQ-53 Counterfire Target Acquisition Radar System,Y,90981,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,215,0607150A,Intel Cyber Development,Y,13694,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,216,0607212A,TENCAP Enhancements,Y,20982,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,217,0607313A,Electronic Warfare Development,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,219,0607665A,Family of Biometrics,Y,1640,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,220,0607865A,Patriot Product Improvement,Y,219046,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,221,0203728A,Joint Automated Deep Operation Coordination System (JADOCS),Y,11255,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,222,0203735A,Combat Vehicle Improvement Programs,Y,492364,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,223,0203743A,155mm Self-Propelled Howitzer Improvements,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,224,0203752A,Aircraft Engine Component Improvement Program,Y,239,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,225,0203758A,Digitization,Y,1615,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,226,0203801A,Missile/Air Defense Product Improvement Program,Y,2054,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,227,0203802A,Other Missile Product Improvement Programs,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,228,0205412A,Environmental Quality Technology - Operational System Dev,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,229,0205778A,Guided Multiple-Launch Rocket System (GMLRS),Y,73639,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,232,0303140A,Information Systems Security Program,Y,15932,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,233,0303141A,Global Combat Support System,Y,,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,234,0303142A,SATCOM Ground Environment (SPACE),Y,4870,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,237,0305179A,Integrated Broadcast Service (IBS),Y,6870,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,238,0305219A,MQ-1 Gray Eagle UAV,Y,2590,U
+2040A,"Research, Development, Test and Evaluation, Army",A,07,Operational system development,239,0708045A,End Item Industrial Preparedness Activities,Y,68097,U
+2040A,"Research, Development, Test and Evaluation, Army",,07,Operational system development,999,9999999999,Classified Programs,Y,47342,U
+2040A,"Research, Development, Test and Evaluation, Army",A,08,Software and digital technology pilot programs,240,0608041A,Defensive CYBER - Software Prototype Development,Y,94095,U
+0390D,"Chemical Agents and Munitions Destruction, Defense",A,02,"Research, Development, Test, and Evaluation",1,0708083D,Assembled Chemical Weapons Alternatives,N,55972,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,01,Basic research,1,0601103N,University Research Initiatives,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,01,Basic research,2,0601153N,Defense Research Sciences,Y,525399,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,3,0602114N,Power Projection Applied Research,Y,38838,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,4,0602123N,Force Protection Applied Research,Y,137779,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,5,0602131M,Marine Corps Landing Force Technology,Y,57567,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,6,0602235N,Common Picture Applied Research,Y,40433,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,7,0602236N,Warfighter Sustainment Applied Research,Y,60350,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,8,0602271N,Electromagnetic Systems Applied Research,Y,74603,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,9,0602435N,Ocean Warfighting Environment Applied Research,Y,64693,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,10,0602651M,Joint Non-Lethal Weapons Applied Research,Y,4105,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,11,0602747N,Undersea Warfare Applied Research,Y,52515,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,12,0602750N,Future Naval Capabilities Applied Research,Y,305357,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,13,0602782N,Mine and Expeditionary Warfare Applied Research,Y,24634,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,14,0602792N,Innovative Naval Prototypes (INP) Applied Research,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,02,Applied research,15,0602861N,Science and Technology Management - ONR Field Acitivities,Y,74378,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,16,0603123N,Force Protection Advanced Technology,Y,50869,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,17,0603271N,Electromagnetic Systems Advanced Technology,Y,8635,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,18,0603273N,Science & Technology for Nuclear Re-entry Systems,Y,114767,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,19,0603640M,USMC Advanced Technology Demonstration (ATD),Y,287897,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,20,0603651M,Joint Non-Lethal Weapons Technology Development,Y,8727,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,21,0603673N,Future Naval Capabilities Advanced Technology Development,Y,445977,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,22,0603680N,Manufacturing Technology Program,Y,79132,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,23,0603729N,Warfighter Protection Advanced Technology,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,24,0603758N,Navy Warfighting Experiments and Demonstrations,Y,66395,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,25,0603782N,Mine and Expeditionary Warfare Advanced Technology,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,03,Advanced technology development,26,0603801N,Innovative Naval Prototypes (INP) Advanced Technology Development,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,27,0603128N,Unmanned Aerial System,Y,35706,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,28,0603178N,Large Unmanned Surface Vehicles (LUSV),Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,29,0603207N,Air/Ocean Tactical Applications,Y,76141,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,30,0603216N,Aviation Survivability,Y,20010,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,31,0603239N,Naval Construction Forces,Y,7726,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,32,0603254N,ASW Systems Development,Y,20070,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,33,0603261N,Tactical Airborne Reconnaissance,Y,3239,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,34,0603382N,Advanced Combat Systems Technology,Y,32263,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,35,0603502N,Surface and Shallow Water Mine Countermeasures,Y,32451,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,36,0603506N,Surface Ship Torpedo Defense,Y,9920,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,37,0603512N,Carrier Systems Development,Y,8806,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,38,0603525N,PILOT FISH,Y,1339052,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,39,0603536N,RETRACT JUNIPER,Y,275300,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,40,0603542N,Radiological Control,Y,704,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,41,0603553N,Surface ASW,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,42,0603561N,Undersea Warfare System Development,Y,132885,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,43,0603562N,Submarine Tactical Warfare Systems,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,44,0603563N,Ship Concept Advanced Design,Y,353893,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,45,0603564N,Ship Preliminary Design & Feasibility Studies,Y,666640,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,46,0603570N,Advanced Nuclear Power Systems,Y,392426,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,47,0603573N,Advanced Surface Machinery Systems,Y,269961,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,48,0603576N,CHALK EAGLE,Y,149351,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,49,0603581N,Littoral Combat Ship (LCS),Y,12576,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,50,0603582N,Combat System Integration,Y,18819,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,51,0603595N,Ohio Replacement,Y,331577,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,52,0603596N,LCS Mission Modules,Y,46239,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,53,0603597N,Automated Test and Re-Test (ATRT),Y,18070,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,54,0603598N,ATRT Enterprise Rapid Capability,Y,87585,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,55,0603599N,Frigate Development,Y,212041,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,56,0603609N,Conventional Munitions,Y,10216,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,57,0603635M,Marine Corps Ground Combat/Support System,Y,521995,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,58,0603654N,Joint Service Explosive Ordnance Development,Y,43568,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,59,0603713N,Ocean Engineering Technology Development,Y,15903,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,60,0603721N,Environmental Protection,Y,19347,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,61,0603724N,Navy Energy Program,Y,59591,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,62,0603725N,Facilities Improvement,Y,13738,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,63,0603734N,CHALK CORAL,Y,995658,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,64,0603739N,Navy Logistic Productivity,Y,929,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,65,0603746N,RETRACT MAPLE,Y,655551,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,66,0603748N,LINK PLUMERIA,Y,498853,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,67,0603751N,RETRACT ELM,Y,87999,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,68,0603764M,LINK EVERGREEN,Y,593835,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,69,0603790N,NATO Research and Development,Y,5513,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,70,0603795N,Land Attack Technology,Y,985,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,71,0603851M,Joint Non-Lethal Weapons Testing,Y,14152,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,72,0603860N,Joint Precision Approach and Landing Systems - Dem/Val,Y,73813,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,73,0603889N,Counterdrug RDT&E Projects,Y,6500,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,74,0603925N,Directed Energy and Electric Weapon Systems,Y,94825,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,75,0604014N,F/A -18 Infrared Search and Track (IRST),Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,76,0604027N,Digital Warfare Office,Y,182205,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,77,0604028N,Small and Medium Unmanned Undersea Vehicles,Y,24598,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,78,0604029N,Unmanned Undersea Vehicle Core Technologies,Y,62460,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,79,0604030N,"Rapid Prototyping, Experimentation and Demonstration.",Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,80,0604031N,Large Unmanned Undersea Vehicles,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,81,0604112N,Gerald R. Ford Class Nuclear Aircraft Carrier (CVN 78 - 80),Y,111241,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,82,0604127N,Surface Mine Countermeasures,Y,17762,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,83,0604272N,Tactical Air Directional Infrared Countermeasures (TADIRCM),Y,14974,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,84,0604286N,Navy Advanced Manufacturing,Y,10016,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,85,0604289M,Next Generation Logistics,Y,24,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,86,0604292N,Future Vertical Lift (Maritime Strike),Y,5314,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,87,0604295M,Marine Aviation Demonstration/Validation,Y,47152,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,88,0604320M,Rapid Technology Capability Prototype,Y,125999,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,89,0604454N,LX (R),Y,18574,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,90,0604536N,Advanced Undersea Prototyping,Y,164512,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,91,0604545N,Advanced Ship Building Industrial Base and Future Ship Experimental,Y,1850000,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,92,0604636N,Counter Unmanned Aircraft Systems (C-UAS),Y,20833,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,93,0604659N,Precision Strike Weapons Development Program,Y,206873,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,94,0604707N,Space and Electronic Warfare (SEW) Architecture/Engineering Support,Y,8657,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,95,0604786N,Offensive Anti-Surface Warfare Weapon Development,Y,104527,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,96,0605512N,MEDIUM UNMANNED SURFACE VEHICLES (MUSVs)),Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,97,0605513N,Unmanned Surface Vehicle Enabling Capabilities,Y,255135,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,98,0605514M,GROUND BASED ANTI-SHIP MISSILE,Y,16307,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,99,0605516M,LONG RANGE FIRES,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,100,0605518N,CONVENTIONAL PROMPT STRIKE (CPS),Y,1792457,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,101,0105519N,Nuclear-Armed Sea-Launched Cruise Missile (SLCM-N) Support,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,102,0207147M,Collaborative Combat Aircraft,Y,213934,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,103,0303260N,Defense Military Deception Initiative,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,104,0303354N,ASW Systems Development - MIP,Y,3206,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,105,0304240M,Advanced Tactical Unmanned Aircraft System,Y,1979,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,106,0304270N,Electronic Warfare Development - MIP,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,04,Advanced component development and prototypes,107,0304797N,Undersea Artificial Intelligence / Machine Learning (AI/ML),Y,13563,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,108,0603208N,Training System Aircraft,Y,80617,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,109,0604038N,Maritime Targeting Cell,Y,216514,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,110,0604212N,Other Helo Development,Y,976,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,111,0604214M,AV-8B Aircraft - Eng Dev,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,112,0604215N,Standards Development,Y,4399,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,113,0604216N,Multi-Mission Helicopter Upgrade Development,Y,88855,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,114,0604230N,Warfare Support System,Y,73080,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,115,0604231N,Command and Control Systems,Y,73534,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,116,0604234N,Advanced Hawkeye,Y,390260,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,117,0604245M,H-1 Upgrades,Y,66446,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,118,0604261N,Acoustic Search Sensors,Y,48875,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,119,0604262N,V-22,Y,252335,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,120,0604264N,Air Crew Systems Development,Y,21582,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,121,0604269N,EA-18,Y,131683,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,122,0604270N,Electronic Warfare Development,Y,168985,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,123,0604273M,Executive Helo Development,Y,69438,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,124,0604274N,Next Generation Jammer (NGJ),Y,50332,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,125,0604280N,Joint Tactical Radio System - Navy (JTRS-Navy),Y,409318,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,126,0604282N,Next Generation Jammer (NGJ) Increment II,Y,497011,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,127,0604307N,Surface Combatant Combat System Engineering,Y,425060,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,128,0604329N,Small Diameter Bomb (SDB),Y,64428,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,129,0604366N,Standard Missile Improvements,Y,539279,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,130,0604373N,Airborne MCM,Y,8567,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,131,0604378N,Naval Integrated Fire Control - Counter Air Systems Engineering,Y,42177,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,132,0604501N,Advanced Above Water Sensors,Y,67900,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,133,0604503N,Submarine SWFTS Modernization,Y,195361,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,134,0604504N,Air Control,Y,41610,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,135,0604512N,Shipboard Aviation Systems,Y,30970,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,136,0604516N,Ship Survivability,Y,7861,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,137,0604518N,Combat Information Center Conversion,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,138,0604522N,Air and Missile Defense Radar (AMDR) System,Y,96642,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,139,0604530N,Advanced Arresting Gear (AAG),Y,60518,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,140,0604558N,New Design SSN,Y,237103,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,141,0604562N,Submarine Tactical Warfare System,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,142,0604567N,Ship Contract Design/ Live Fire T&E,Y,19429,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,143,0604574N,Navy Tactical Computer Resources,Y,3415,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,144,0604601N,Mine Development,Y,158666,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,145,0604610N,Lightweight Torpedo Development,Y,102159,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,146,0604654N,Joint Service Explosive Ordnance Development,Y,8509,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,147,0604657M,USMC Ground Combat/Supporting Arms Systems - Eng Dev,Y,69478,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,148,0604703N,"Personnel, Training, Simulation, and Human Factors",Y,8316,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,149,0604727N,Joint Standoff Weapon Systems,Y,1447,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,150,0604755N,Ship Self Defense (Detect & Control),Y,156167,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,151,0604756N,Ship Self Defense (Engage: Hard Kill),Y,296261,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,152,0604757N,Ship Self Defense (Engage: Soft Kill/EW),Y,196761,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,153,0604761N,Intelligence Engineering,Y,6426,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,154,0604771N,Medical Development,Y,6900,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,155,0604777N,Navigation/ID System,Y,3388,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,156,0604850N,SSN(X),Y,315914,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,157,0605013M,Information Technology Development,Y,14380,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,158,0605013N,Information Technology Development,Y,149089,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,159,0605024N,Anti-Tamper Technology Support,Y,3459,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,160,0605180N,TACAMO Modernization,Y,1662723,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,161,0605212M,CH-53K RDTE,Y,139273,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,162,0605215N,Mission Planning,Y,82618,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,163,0605217N,Common Avionics,Y,133855,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,164,0605220N,Ship to Shore Connector (SSC),Y,4519,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,165,0605285N,Next Generation Fighter,Y,140613,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,166,0605414N,Unmanned Carrier Aviation (UCA),Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,167,0605450M,Joint Air-to-Ground Missile (JAGM),Y,189866,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,168,0605500N,Multi-mission Maritime Aircraft (MMA),Y,87173,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,169,0605504N,Multi-Mission Maritime (MMA) Increment III,Y,52951,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,170,0605516N,Long Range Fires,Y,186735,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,171,0605611M,Marine Corps Assault Vehicles System Development & Demonstration,Y,12461,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,172,0605813M,Joint Light Tactical Vehicle (JLTV) System Development & Demonstration,Y,2413,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,173,0204202N,Destroyers Guided Missile (DDG-1000),Y,50166,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,174,0301377N,Countering Advanced Conventional Weapons (CACW),Y,15563,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,175,0302315N,Non-Kinetic Countermeasure Support,Y,23146,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,176,0303267N,Auctioned Spectrum Relocation Fund,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,177,0303667N,Citizen Broadband Radio System,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,178,0303867N,AMBIT - Post-Auctioned SRF,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,179,0303968N,SPP-L3G-7/8Ghz - DSS,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,180,0303970N,SPP-L3G-ADSSD,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,181,0304785N,ISR & Info Operations,Y,274478,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,182,0305282M,Joint Fires Network (JFN),Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,05,System development and demonstration,183,0306250M,Cyber Operations Technology Development,Y,8962,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,184,0604256N,Threat Simulator Development,Y,16453,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,185,0604258N,Target Systems Development,Y,22653,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,186,0604759N,Major T&E Investment,Y,112458,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,187,0605152N,Studies and Analysis Support - Navy,Y,4336,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,188,0605154N,Center for Naval Analyses,Y,28310,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,189,0605502N,Small Business Innovative Research,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,190,0605804N,Technical Information Services,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,191,0605853N,"Management, Technical  & International Support",Y,124898,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,192,0605856N,Strategic Technical Support,Y,4260,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,193,0605863N,RDT&E Ship and Aircraft Support,Y,170699,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,194,0605864N,Test and Evaluation Support,Y,470492,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,195,0605865N,Operational Test and Evaluation Capability,Y,31902,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,196,0605866N,Navy Space and Electronic Warfare (SEW) Support,Y,21498,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,197,0605867N,SEW Surveillance/Reconnaissance Support,Y,25144,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,198,0605873M,Marine Corps Program Wide Support,Y,70013,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,199,0605898N,Management HQ - R&D,Y,33533,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,200,0606295M,Marine Aviation Developmental Management and Support,Y,19165,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,201,0606355N,Warfare Innovation Management,Y,35931,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,202,0606942N,Assessments and Evaluations Cyber Vulnerabilities,Y,11282,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,203,0305327N,Insider Threat,Y,2214,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,204,0902498N,Management Headquarters (Departmental Support Activities),Y,2054,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,205,0909980N,Judgment Fund Reimbursement,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,06,Management support,206,0909999N,Financing for Cancelled Account Adjustments,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,208,0604840M,F-35 C2D2,Y,1257558,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,209,0604840N,F-35 C2D2,Y,1117464,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,210,0605520M,MARINE CORPS AIR DEFENSE WEAPONS SYSTEMS,Y,133041,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,211,0607658N,Cooperative Engagement Capability (CEC),Y,120782,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,212,0101221N,Strategic Sub & Weapons System Support,Y,1051736,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,213,0101224N,SSBN Security Technology Program,Y,65856,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,214,0101226N,Submarine Acoustic Warfare Development,Y,114279,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,215,0101402N,Navy Strategic Communications,Y,88572,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,216,0204136N,F/A-18 Squadrons,Y,271429,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,217,0204228N,Surface Support,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,218,0204229N,Tomahawk and Tomahawk Mission Planning Center (TMPC),Y,76653,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,219,0204311N,Integrated Surveillance System,Y,71901,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,220,0204313N,Ship-Towed Array Surveillance Systems,Y,954,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,221,0204413N,Amphibious Tactical Support Units (Displacement Craft),Y,1526,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,222,0204460M,Ground/Air Task Oriented Radar (G/ATOR),Y,66255,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,223,0204571N,Consolidated Training Systems Development,Y,115839,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,224,0204575N,Electronic Warfare (EW) Readiness Support,Y,198560,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,225,0205601N,Anti-Radiation Missile Improvement,Y,80491,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,226,0205620N,Surface ASW Combat System Integration,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,227,0205632N,MK-48 ADCAP,Y,123011,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,228,0205633N,Aviation Improvements,Y,108505,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,229,0205675N,Operational Nuclear Power Systems,Y,252893,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,230,0206313M,Marine Corps Communications Systems,Y,268983,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,231,0206335M,Common Aviation Command and Control System (CAC2S),Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,232,0206623M,Marine Corps Ground Combat/Supporting Arms Systems,Y,79031,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,233,0206624M,Marine Corps Combat Services Support,Y,19915,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,234,0206625M,USMC Intelligence/Electronic Warfare Systems,Y,149055,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,235,0207161N,Tactical AIM Missiles,Y,122518,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,236,0207163N,Advanced Medium Range Air-to-Air Missile (AMRAAM),Y,24675,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,237,0207255N,MQ-25 Stingray,Y,513308,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,238,0208043N,Planning and Decision Aid System (PDAS),Y,3491,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,242,0303138N,Afloat Networks,Y,68369,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,243,0303140N,Information Systems Security Program,Y,79128,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,244,0305192N,Military Intelligence Program (MIP) Activities,Y,5187,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,245,0305205N,UAS Integration and Interoperability,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,246,0305208M,Distributed Common Ground/Surface Systems,Y,,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,247,0305220N,MQ-4C Triton,Y,10515,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,248,0305232M,RQ-11 UAV,Y,19842,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,249,0305241N,Multi-Intelligence Sensor Development,Y,49898,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,250,0305242M,Unmanned Aerial Systems (UAS) Payloads (MIP),Y,20750,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,251,0305421N,MQ-4C Triton Modernization,Y,344890,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,252,0307577N,Intelligence Mission Data (IMD),Y,787,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,253,0308601N,Modeling and Simulation Support,Y,16401,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,254,0702207N,Depot Maintenance (Non-IF),Y,8097,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,07,Operational system development,255,0708730N,Maritime Technology (MARITECH),Y,1710,U
+1319N,"Research, Development, Test and Evaluation, Navy",,07,Operational system development,999,9999999999,Classified Programs,Y,2755838,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,08,Software and digital technology pilot programs,256,0608013N,Risk management Information - Software Pilot Program,Y,13017,U
+1319N,"Research, Development, Test and Evaluation, Navy",N,08,Software and digital technology pilot programs,257,0608231N,Maritime Tactical Command and Control (MTC2) - Software Pilot Program,Y,25299,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,01,Basic research,1,0601102F,Defense Research Sciences,Y,296535,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,01,Basic research,2,0601103F,University Research Initiatives,Y,91394,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,3,0602020F,Future AF Capabilities Applied Research,Y,44029,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,4,0602022F,University Affiliated Research Center (UARC) - Tactical Autonomy,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,5,0602102F,Materials,Y,139872,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,6,0602201F,Aerospace Vehicle Technologies,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,7,0602202F,Human Effectiveness Applied Research,Y,103170,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,8,0602203F,Aerospace Systems Technologies,Y,397809,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,9,0602204F,Aerospace Sensors,Y,164962,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,10,0602212F,"Defense Laboratories R&D Projects (10 U.S.C, Sec 2358)",Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,11,0602298F,Science and Technology Management -  Major Headquarters Activities,Y,10285,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,12,0602336F,Nuclear Delivery Systems Tech Exploration,Y,27031,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,13,0602602F,Conventional Munitions,Y,130146,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,14,0602605F,Directed Energy Technology,Y,91798,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,02,Applied research,15,0602788F,Dominant Information Sciences and Methods,Y,149174,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,16,0603032F,Future AF Integrated Technology Demos,Y,282004,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,17,0603112F,Advanced Materials for Weapon Systems,Y,32808,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,18,0603199F,Sustainment Science and Technology (S&T),Y,13277,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,19,0603203F,Advanced Aerospace Sensors,Y,72149,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,20,0603211F,Aerospace Technology Dev/Demo,Y,260212,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,21,0603270F,Electronic Combat Technology,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,22,0603273F,Science & Technology for Nuclear Re-entry Systems,Y,165949,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,23,0603456F,Human Effectiveness Advanced Technology Development,Y,20338,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,24,0603601F,Conventional Weapons Technology,Y,131397,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,25,0603605F,Advanced Weapons Technology,Y,13744,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,26,0603680F,Manufacturing Technology Program,Y,99908,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,27,0603788F,Battlespace Knowledge Development and Demonstration,Y,31938,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,28,0604776F,Deployment & Distribution Enterprise R&D,Y,29109,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,03,Advanced technology development,29,0207412F,Control and Reporting Center (CRC),Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,30,0603036F,Modular Advanced Missile,Y,15099,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,31,0603260F,Intelligence Advanced Development,Y,4012,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,32,0603677F,In-Transit Visibility (ITV) Modernization,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,33,0603742F,Combat Identification Technology,Y,25888,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,34,0603790F,NATO Research and Development,Y,2320,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,35,0603851F,Intercontinental Ballistic Missile - Dem/Val,Y,72112,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,36,0604001F,NC3 Advanced Concepts,Y,14394,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,37,0604003F,Advanced Battle Management System (ABMS),Y,1040945,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,38,0604004F,Advanced Engine Development,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,39,0604005F,NC3 Commercial Development & Prototyping,Y,61355,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,40,0604007F,E-7,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,41,0604009F,AFWERX,Y,3589,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,42,0604010F,Next Generation Adaptive Propulsion,Y,513681,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,43,0604015F,Long Range Strike - Bomber,Y,2862677,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,44,0604025F,Rapid Defense Experimentation Reserve (RDER),Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,45,0604032F,Directed Energy Prototyping,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,46,0604033F,Hypersonics Prototyping,Y,345769,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,47,0604041F,Family of Affordable Mass Missiles (FAMM),Y,576223,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,48,0604060F,NORAD & USNORTHCOM (N&NC) Experimentation,Y,39257,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,49,0604183F,Hypersonics Prototyping - Hypersonic Attack Cruise Missile (HACM),Y,806142,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,50,0604257F,Advanced Technology and Sensors,Y,38756,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,51,0604288F,Survivable Airborne Operations Center (SAOC),Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,52,0604317F,Technology Transfer,Y,2196,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,53,0604327F,Hard and Deeply Buried Target Defeat System (HDBTDS) Program,Y,186385,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,54,0604336F,Nuclear Delivery Systems Prototyping,Y,91550,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,55,0604343F,Advanced Tanker Systems,Y,13036,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,56,0604414F,Cyber Resiliency of Weapon Systems-ACS,Y,44377,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,57,0604609F,Requirements Analysis & Concept Maturation,Y,57575,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,58,0604668F,Joint Transportation Management System (JTMS),Y,57802,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,59,0604776F,Deployment & Distribution Enterprise R&D,Y,5136,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,60,0604858F,Tech Transition Program,Y,166061,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,61,0604860F,Operational Energy and Installation Resilience,Y,61000,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,62,0605057F,Next Generation Air-refueling System,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,63,0605164F,Air Refueling Capability Modernization,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,64,0606004F,Nuclear Enterprise Research & Development,Y,1105,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,65,0606005F,Digital Transformation Office,Y,183398,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,66,0207110F,F-47,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,67,0207147F,Collaborative Combat Aircraft,Y,1373740,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,68,0207179F,Autonomous Collaborative Platforms,Y,57217,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,69,0207420F,Combat Identification,Y,1692,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,70,0207448F,C2ISR Tactical Data Link,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,71,0207455F,Three Dimensional Long-Range Radar (3DELRR),Y,22335,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,72,0207522F,Airbase Air Defense Systems (ABADS),Y,85305,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,73,0207606F,Joint Simulation Environment (JSE),Y,302801,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,74,0208030F,War Reserve Materiel - Ammunition,Y,14663,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,75,0302060F,Looking Glass Next,Y,65277,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,76,0303010F,AF ISR Digital Infrastructure,Y,24455,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,77,0305236F,Common Data Link Executive Agent (CDL EA),Y,26401,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,78,0305601F,Mission Partner Environments,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,79,0305913F,Persistent Surveillance,Y,29325,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,80,0701200F,Enterprise Select Class II,Y,949,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,81,0708051F,Rapid Sustainment Modernization (RSM),Y,27475,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,82,0808736F,Special Victim Accountability and Investigation,Y,1652,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,83,0808737F,Integrated Primary Prevention,Y,4271,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,84,0901410F,Contracting Information Technology System,Y,25815,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,04,Advanced component development and prototypes,85,1206415F,U.S. Space Command Research and Development Support,Y,34719,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,86,0604200F,Future Advanced Weapon Analysis & Programs,Y,35142,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,87,0604201F,"PNT Resiliency, Mods, and Improvements",Y,710780,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,88,0604222F,Nuclear Weapons Support,Y,86921,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,89,0604270F,Electronic Warfare Development,Y,260233,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,90,0604281F,Tactical Data Networks Enterprise,Y,110151,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,91,0604287F,Physical Security Equipment,Y,8743,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,92,0604288F,Survivable Airborne Operations Center (SAOC),Y,2218921,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,93,0604602F,Armament/Ordnance Development,Y,96762,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,94,0604604F,Submunitions,Y,3599,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,95,0604617F,Agile Combat Support,Y,19348,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,96,0604706F,Life Support Systems,Y,21328,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,97,0604735F,Combat Training Ranges,Y,132783,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,98,0604932F,Long Range Standoff Weapon,Y,565679,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,99,0604933F,ICBM Fuze Modernization,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,100,0605056F,Open Architecture Management,Y,43482,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,101,0605223F,Advanced Pilot Training,Y,72174,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,102,0605238F,Ground Based Strategic Deterrent EMD,Y,4521370,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,103,0605296F,Microelectronics Secure Enclave,Y,224664,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,104,0101125F,Nuclear Weapons Modernization,Y,23066,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,105,0102417F,Over-the-Horizon Backscatter Radar,Y,173975,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,106,0207039F,Cognitive Electromagnetic Warfare,Y,50496,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,107,0207110F,F-47,Y,5037904,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,108,0207279F,Isolated Personnel Survivability and Recovery,Y,16001,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,109,0207328F,Stand In Attack Weapon,Y,115882,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,110,0207407F,Electromagnetic Battle Management (EMBM),Y,45322,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,111,0207701F,Full Combat Mission Training,Y,6501,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,112,0303008F,SATURN,Y,4771,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,113,0303267F,Auctioned Spectrum Relocation Fund,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,114,0303867F,AMBIT - Post-Auctioned SRF,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,115,0305155F,Theater Nuclear Weapon Storage & Security System,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,116,0305282F,Joint Fires Network (JFN),Y,313982,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,117,0401221F,KC-46A Tanker Squadrons,Y,543788,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,118,0401319F,VC-25B,Y,555195,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,119,0401334F,Large Aircraft Survivability Systems (LASS),Y,17996,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,120,0701212F,Automated Test Systems,Y,15900,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,121,0804772F,Training Developments,Y,4947,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,05,System development and demonstration,122,1203176F,Combat Survivor Evader Locator,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,123,0604256F,Threat Simulator Development,Y,44526,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,124,0604759F,Major T&E Investment,Y,235405,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,125,0605101F,RAND Project Air Force,Y,13312,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,126,0605502F,Small Business Innovation Research,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,127,0605712F,Initial Operational Test & Evaluation,Y,13562,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,128,0605807F,Test and Evaluation Support,Y,1802502,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,129,0605827F,Acq Workforce- Global Vig & Combat Sys,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,130,0605828F,Acq Workforce- Global Reach,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,131,0605829F,"Acq Workforce- Cyber, Network, & Bus Sys",Y,439592,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,132,0605831F,Acq Workforce- Capability Integration,Y,1206669,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,133,0605832F,Acq Workforce- Advanced Prgm Technology,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,134,0605833F,Acq Workforce- Nuclear Systems,Y,342650,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,135,0605898F,Management HQ - R&D,Y,6209,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,136,0605976F,Facilities Restoration and Modernization - Test and Evaluation Support,Y,367369,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,137,0605978F,Facilities Sustainment - Test and Evaluation Support,Y,298924,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,138,0606017F,Requirements Analysis and Maturation,Y,21678,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,139,0606398F,Management HQ - T&E,Y,7507,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,140,0208201F,Offensive small Unmanned Aircraft Systems (sUAS),Y,30187,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,141,0303255F,"Command, Control, Communication, and Computers (C4) - STRATCOM",Y,18068,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,142,0308602F,ENTEPRISE INFORMATION SERVICES (EIS),Y,80342,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,143,0702806F,Acquisition and Management Support,Y,12132,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,144,0804776F,Advanced Distributed Learning,Y,238,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,145,0901215F,Productivity Investments,Y,4017,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,146,0909999F,Financing for Cancelled Account Adjustments,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,06,Management support,147,1001004F,International Activities,Y,4514,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,148,0604222F,Nuclear Weapons Support,Y,10029,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,149,0604233F,Specialized Undergraduate Flight Training,Y,22071,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,150,0604283F,Battle Mgmt Com & Ctrl Sensor Development,Y,44187,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,151,0604445F,Wide Area Surveillance,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,152,0604840F,F-35 C2D2,Y,2068334,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,153,0605018F,AF Integrated Personnel and Pay System (AF-IPPS),Y,31777,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,154,0605024F,Anti-Tamper Technology Executive Agency,Y,130610,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,155,0605117F,Foreign Materiel Acquisition and Exploitation,Y,4676,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,156,0605229F,HH-60W,Y,87881,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,157,0605278F,HC/MC-130 Recap RDT&E,Y,34932,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,158,0606018F,NC3 Integration,Y,36521,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,159,0101113F,B-52 Squadrons,Y,1579748,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,160,0101122F,Air-Launched Cruise Missile (ALCM),Y,570,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,161,0101126F,B-1B Squadrons,Y,273552,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,162,0101127F,B-2 Squadrons,Y,418178,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,163,0101213F,Minuteman Squadrons,Y,79313,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,164,0101316F,Worldwide Joint Strategic Communications,Y,44424,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,165,0101318F,Service Support to STRATCOM - Global Strike,Y,56203,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,166,0101328F,ICBM Reentry Vehicles,Y,733182,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,168,0102110F,MH-139A,Y,7046,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,169,0102326F,Region/Sector Operation Control Center Modernization Program,Y,709,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,170,0102417F,Over-the-Horizon Backscatter Radar,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,171,0202834F,Aviation Support Equipment  - General,Y,1028,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,172,0203345F,Operations Security (OPSEC),Y,45000,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,173,0205219F,MQ-9 UAV,Y,16723,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,174,0205671F,Joint Counter RCIED Electronic Warfare,Y,2816,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,175,0207040F,Multi-Platform Electronic Warfare Equipment,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,176,0207133F,F-16 Squadrons,Y,527739,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,177,0207134F,F-15E Squadrons,Y,322889,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,178,0207136F,Manned Destructive Suppression,Y,8128,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,179,0207138F,F-22A Squadrons,Y,950375,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,180,0207142F,F-35 Squadrons,Y,47388,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,181,0207146F,F-15EX,Y,133274,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,182,0207161F,Tactical AIM Missiles,Y,98861,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,183,0207163F,Advanced Medium Range Air-to-Air Missile (AMRAAM),Y,53277,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,184,0207172F,Joint Advanced Tactical Missile (JATM),Y,500422,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,185,0207227F,Combat Rescue - Pararescue,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,186,0207238F,E-11A,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,187,0207242F,Special Program Applications,Y,35149,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,188,0207247F,AF TENCAP,Y,50913,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,189,0207249F,Precision Attack Systems Procurement,Y,14602,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,190,0207253F,Compass Call,Y,66514,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,191,0207268F,Aircraft Engine Component Improvement Program,Y,205938,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,192,0207325F,Joint Air-to-Surface Standoff Missile (JASSM),Y,133092,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,193,0207327F,Small Diameter Bomb (SDB),Y,25497,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,194,0207410F,Air & Space Operations Center (AOC),Y,158871,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,195,0207412F,Control and Reporting Center (CRC),Y,18137,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,196,0207418F,AFSPECWAR - TACP,Y,5206,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,198,0207431F,Combat Air Intelligence System Activities,Y,33700,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,199,0207438F,Theater Battle Management (TBM) C4I,Y,7014,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,200,0207439F,Electromagnetic Warfare Int Reprog (EWIR),Y,73523,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,201,0207444F,Tactical Air Control Party-Mod,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,202,0207452F,DCAPES,Y,5254,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,203,0207457F,Air Force Special Warfare (SPECWAR),Y,24423,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,204,0207461F,Flight Operations Systems,Y,15978,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,205,0207521F,Air Force Calibration Programs,Y,2220,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,206,0207573F,National Technical Nuclear Forensics,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,207,0207590F,Seek Eagle,Y,36710,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,208,0207611F,Readiness Decision Support Enterprise,Y,6823,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,209,0207697F,Distributed Training and Exercises,Y,83659,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,210,0207701F,Full Combat Mission Training,Y,6644,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,211,0208006F,Mission Planning Systems,Y,122175,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,212,0208007F,Tactical Deception,Y,48857,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,213,0208087F,Distributed Cyber Warfare Operations,Y,71868,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,214,0208088F,AF Defensive Cyberspace Operations,Y,76758,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,218,0208288F,Intel Data Applications,Y,7511,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,219,0301025F,GeoBase,Y,403,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,220,0301113F,Cyber Security Intelligence Support,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,226,0301377F,Countering Advanced Conventional Weapons (CACW),Y,1343,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,228,0301401F,AF Multi-Domain Non-Traditional ISR Battlespace Awareness,Y,2754,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,229,0302015F,E-4B National Airborne Operations Center (NAOC),Y,50873,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,230,0302315F,Non-Kinetic Countermeasure Support,Y,4024,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,231,0303004F,EIT CONNECT,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,232,0303089F,Cyberspace and DoDIN Operations,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,233,0303131F,Minimum Essential Emergency Communications Network (MEECN),Y,254837,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,234,0303133F,High Frequency Radio Systems,Y,33215,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,235,0303140F,Information Systems Security Program,Y,117658,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,236,0303248F,All Domain Common Platform,Y,71312,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,237,0303260F,Joint Military Deception Initiative,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,238,0304100F,Strategic Mission Planning & Execution System (SMPES),Y,89663,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,239,0304109F,THRESHER,Y,109,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,242,0304260F,Airborne SIGINT Enterprise,Y,98319,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,243,0304310F,Commercial Economic Analysis,Y,1713,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,246,0304784F,Long Endurance - Airborne ISR,Y,16570,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,247,0305015F,C2 Air Operations Suite - C2 Info Services,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,248,0305020F,CCMD Intelligence Information Technology,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,249,0305022F,ISR Modernization & Automation Dvmt (IMAD),Y,16188,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,250,0305099F,Global Air Traffic Management (GATM),Y,4210,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,251,0305103F,Cyber Security Initiative,Y,318,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,252,0305111F,Weather Service,Y,29331,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,253,0305114F,"Air Traffic Control, Approach, and Landing System (ATCALS)",Y,61895,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,254,0305116F,Aerial Targets,Y,1704,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,257,0305128F,Security and Investigative Activities,Y,9642,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,258,0305146F,Defense Joint Counterintelligence Activities,Y,2469,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,259,0305155F,Theater Nuclear Weapon Storage & Security System,Y,24364,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,260,0305158F,Tactical Terminal,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,261,0305179F,Integrated Broadcast Service (IBS),Y,18266,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,262,0305206F,Airborne Reconnaissance Systems,Y,34273,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,263,0305207F,Manned Reconnaissance Systems,Y,17114,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,264,0305208F,Distributed Common Ground/Surface Systems,Y,85365,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,265,0305220F,RQ-4 UAV,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,266,0305221F,Network-Centric Collaborative Targeting,Y,9146,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,267,0305238F,NATO AGS,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,268,0305240F,ISR Transport and Processing,Y,312037,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,269,0305249F,AF JWICS Enterprise,Y,19324,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,270,0305600F,International Intelligence Technology and Architectures,Y,62000,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,271,0305836F,C2IMERA,Y,11393,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,272,0305903F,COCOM Mobile Command and Control Centers (MCCCs),Y,2013,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,273,0305984F,Personnel Recovery Command & Ctrl (PRC2),Y,1783,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,274,0307577F,Intelligence Mission Data (IMD),Y,3151,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,275,0401119F,C-5 Airlift Squadrons (IF),Y,76233,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,276,0401130F,C-17 Aircraft (IF),Y,178130,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,277,0401132F,C-130J Program,Y,16628,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,278,0401134F,Large Aircraft IR Countermeasures (LAIRCM),Y,12323,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,279,0401218F,KC-135s,Y,121742,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,280,0401318F,CV-22,Y,45699,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,281,0401334F,Large Aircraft Survivability Systems (LASS),Y,50111,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,282,0408011F,Special Tactics / Combat Control,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,283,0708610F,Logistics Information Technology (LOGIT),Y,21518,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,284,0801380F,AF LVC Operational Training (LVC-OT),Y,23472,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,285,0804743F,Other Flight Training,Y,1950,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,286,0901202F,Joint Personnel Recovery Agency,Y,2035,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,287,0901218F,Civilian Compensation Program,Y,4248,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,288,0901220F,Personnel Administration,Y,2678,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,289,0901226F,Air Force Studies and Analysis Agency,Y,81252,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,290,0901231F,Counterdrug Support - HQ USAF,Y,,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,291,0901538F,Financial Management Information Systems Development,Y,3316,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,292,0901554F,Defense Enterprise Acntng and Mgt Sys (DEAMS),Y,38301,U
+3600F,"Research, Development, Test and Evaluation, Air Force",F,07,Operational system development,293,1201921F,Service Support to STRATCOM - Space Activities,Y,700,U
+3600F,"Research, Development, Test and Evaluation, Air Force",,07,Operational system development,999,9999999999,Classified Programs,Y,29113107,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,01,Basic research,1,0601102SF,Defense Research Sciences,Y,20833,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,01,Basic research,2,0601103SF,University Research Initiatives,Y,14426,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,02,Applied research,3,1202212SF,Defense Laboratories R&D Projects,Y,,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,02,Applied research,4,1206601SF,Space Technology,Y,234190,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,03,Advanced technology development,5,1206310SF,Space Science and Technology Research and Development,Y,313738,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,03,Advanced technology development,6,1206616SF,Space Advanced Technology Development/Demo,Y,126427,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,7,0604002SF,Space Force Weather Services Research,Y,3581,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,8,1203010SF,"Space Force IT, Data Analytics, Digital Solutions",Y,45971,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,9,1203164SF,NAVSTAR Global Positioning System (User Equipment) (SPACE),Y,,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,10,1203622SF,Space Warfighting Analysis,Y,128546,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,11,1203710SF,EO/IR Weather Systems,Y,144434,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,12,1203955SF,"Space Access, Mobility & Logistics (SAML)",Y,9724,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,13,1206410SF,Space Technology Development and Prototyping,Y,1246316,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,14,1206427SF,Space Systems Prototype Transitions (SSPT),Y,87730,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,15,1206438SF,Space Control Technology,Y,62031,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,16,1206458SF,Tech Transition (Space),Y,241056,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,17,1206617SF,Operational Test & Training Infrastructure,Y,265215,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,18,1206730SF,Space Security and Defense Program,Y,102140,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,19,1206760SF,Protected Tactical Enterprise Service (PTES),Y,155885,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,20,1206761SF,Protected Tactical Service (PTS),Y,449434,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,21,1206855SF,Evolved Strategic SATCOM (ESS),Y,,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,22,1206857SF,Space Rapid Capabilities Office,Y,9950,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,04,Advanced component development and prototypes,23,1206862SF,Tactically Responsive Space,Y,86306,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,24,1203269SF,GPS III Follow-On (GPS IIIF),Y,123793,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,25,1206421SF,Counterspace Systems,Y,43702,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,26,1206422SF,Weather System Follow-on,Y,34756,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,27,1206425SF,Space Situation Awareness Systems,Y,1317841,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,28,1206431SF,Advanced EHF MILSATCOM (SPACE),Y,10157,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,29,1206433SF,Wideband Global SATCOM (SPACE),Y,,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,30,1206440SF,Next-Gen OPIR -- Ground,Y,761425,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,31,1206442SF,Next Generation OPIR,Y,209851,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,32,1206443SF,Next-Gen OPIR -- GEO,Y,485703,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,33,1206444SF,Next-Gen OPIR -- Polar,Y,,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,34,1206445SF,Commercial SATCOM (COMSATCOM) Integration,Y,68554,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,35,1206446SF,Resilient Missile Warning Missile Tracking - Low Earth Orbit (LEO),Y,3564176,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,36,1206447SF,Resilient Missile Warning Missile Tracking - Medium Earth Orbit (MEO),Y,1413662,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,37,1206771SF,Commercial Services,Y,23752,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,38,1206853SF,National Security Space Launch Program (SPACE) - EMD,Y,2748,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,05,System development and demonstration,39,1206855SF,Evolved Strategic SATCOM (ESS),Y,1838718,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,06,Management support,40,0909999SF,Financing for Cancelled Account Adjustments,Y,,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,06,Management support,41,1205502SF,Small Business Innovation Research,Y,,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,06,Management support,42,1206392SF,ACQ Workforce - Space & Missile Systems,Y,260731,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,06,Management support,43,1206398SF,Space & Missile Systems Center - MHA,Y,13717,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,06,Management support,44,1206399SF,SSC Enterprise Engineering & Integration,Y,230848,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,06,Management support,45,1206759SF,Major T&E Investment - Space,Y,65731,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,06,Management support,46,1206860SF,Rocket Systems Launch Program (SPACE),Y,19965,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,06,Management support,47,1206864SF,Space Test Program (STP),Y,29598,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,49,1201212SF,Service-Wide Support (Not Otherwise Accounted For),Y,28425,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,50,1203001SF,Family of Advanced BLoS Terminals (FAB-T),Y,,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,51,1203040SF,DCO-Space,Y,481251,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,52,1203109SF,Narrowband Satellite Communications,Y,855860,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,53,1203110SF,Satellite Control Network (SPACE),Y,92537,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,54,1203154SF,Long Range Kill Chains,Y,1392025,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,55,1203155SF,Space-Based Moving Target Indicator,Y,1056355,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,56,1203156SF,Data Transport and Networking,Y,164974,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,57,1203165SF,NAVSTAR Global Positioning System (Space and Control Segments),Y,115000,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,58,1203173SF,Space and Missile Test and Evaluation Center,Y,22487,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,59,1203174SF,"Space Innovation, Integration and Rapid Technology Development",Y,10538,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,60,1203182SF,Spacelift Range System  (SPACE),Y,56781,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,61,1203330SF,Space Superiority ISR,Y,64290,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,62,1203636SF,Space Data Network,Y,1485397,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,63,1203873SF,Ballistic Missile Defense Radars,Y,,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,64,1203906SF,NCMC - ITW/AA System,Y,25092,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,65,1203909SF,Ballistic Missile Early Warning System (BMEWS),Y,128630,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,66,1203913SF,NUDET Detection System (SPACE),Y,114004,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,67,1203940SF,Space Situation Awareness Operations,Y,294902,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,68,1206423SF,Global Positioning System III - Operational Control Segment,Y,332313,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,72,1206772SF,Rapid Resilient Command and Control (R2C2),Y,109190,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,73,1207440SF,Automate Sat C2,Y,1524300,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,07,Operational system development,74,1208053SF,Joint Tactical Ground System,Y,92731,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",,07,Operational system development,999,9999999999,Classified Programs,Y,17330381,U
+3620F,"Research, Development, Test, and Evaluation, Space Force",F,08,Software and digital technology pilot programs,75,1208248SF,Space Domain Awareness/Planning/Tasking SW,Y,617062,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTRA,01,Basic research,1,0601000BR,DTRA Basic Research,Y,15070,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,01,Basic research,2,0601101E,Defense Research Sciences,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,01,Basic research,3,0601108D8Z,High Energy Laser Research Initiatives,Y,17667,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,01,Basic research,4,0601110D8Z,Basic Research Initiatives,Y,87091,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,01,Basic research,5,0601117E,Basic Operational Medical Research Science,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,01,Basic research,6,0601120D8Z,National Defense Education Program,Y,165488,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,01,Basic research,7,0601122E,Emerging Opportunities,Y,387633,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,01,Basic research,8,0601228D8Z,Historically Black Colleges and Universities/Minority Institutions,Y,99706,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CBDP,01,Basic research,9,0601384BP,Chemical and Biological Defense Program,Y,27425,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DEFW,01,Basic research,10,0904903D,Defense-Wide Resources,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,11,0602000D8Z,Joint Munitions Technology,Y,32145,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,02,Applied research,12,0602023E,Access and Awareness,Y,110096,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,02,Applied research,13,0602024E,Warfighting Performance,Y,364141,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,02,Applied research,14,0602025E,"Making, Maintaining, Supply Chain and Logistics",Y,1624523,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,02,Applied research,15,0602026E,Effects,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,02,Applied research,16,0602115E,Biomedical Technology,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,17,0602128D8Z,Promotion and Protection Strategies,Y,4260,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,18,0602230D8Z,Defense Technology Innovation,Y,43405,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,19,0602234D8Z,Lincoln Laboratory Research Program,Y,10045,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,20,0602251D8Z,Applied Research for the Advancement of S&T Priorities,Y,59560,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,02,Applied research,21,0602303E,Information & Communications Technology,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CBDP,02,Applied research,22,0602384BP,Chemical and Biological Defense Program,Y,207186,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,23,0602668D8Z,Cyber Security Research,Y,18575,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,24,0602669D8Z,Microelectronics Commons - Applied Research,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,25,0602675D8Z,Social Sciences for Environmental Security,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,02,Applied research,26,0602702E,Tactical Technology,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,02,Applied research,27,0602715E,Materials and Biological Technology,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,02,Applied research,28,0602716E,Electronics Technology,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTRA,02,Applied research,29,0602718BR,Counter Weapons of Mass Destruction Applied Research,Y,157287,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,30,0602751D8Z,Software Engineering Institute (SEI) Applied Research,Y,7069,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,31,0602890D8Z,High Energy Laser Research,Y,50408,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,02,Applied research,32,0602891D8Z,FSRM Modelling,Y,6635,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,02,Applied research,33,1160401BB,SOF Technology Development,Y,50856,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,34,0603000D8Z,Joint Munitions Advanced Technology,Y,479251,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,35,0603021D8Z,National Security Innovation Capital,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,36,0603055D8Z,Operational Energy Capability Improvement,Y,258948,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,37,0603121D8Z,SO/LIC Advanced Development,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,38,0603122D8Z,Combating Terrorism Technology Support,Y,73618,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,39,0603133D8Z,Foreign Comparative Testing,Y,24950,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,40,0603142D8Z,Mission Engineering & Integration (ME&I),Y,144454,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTRA,03,Advanced technology development,41,0603160BR,Counter Weapons of Mass Destruction Advanced Technology Development,Y,509160,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,03,Advanced technology development,42,0603176C,Advanced Concepts and Performance Assessment,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,03,Advanced technology development,43,0603180C,Advanced Research,Y,482573,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,44,0603183D8Z,Joint Hypersonic Technology Development &Transition,Y,424422,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,45,0603225D8Z,Joint DoD-DoE Munitions Technology Development,Y,45375,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,03,Advanced technology development,46,0603286E,Advanced Aerospace Systems,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,03,Advanced technology development,47,0603287E,Space Programs and Technology,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,48,0603288D8Z,Analytic Assessments,Y,36917,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,49,0603289D8Z,Advanced Innovative Analysis and Concepts,Y,51960,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,50,0603330D8Z,Quantum Application,Y,60333,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,51,0603331D8Z,Future Generation Wireless Technologies,Y,5000,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,52,0603342D8Z,Defense Innovation Unit (DIU),Y,522559,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,53,0603375D8Z,Technology Innovation,Y,982694,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,54,0603379D8Z,Advanced Technical Integration,Y,79268,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CBDP,03,Advanced technology development,55,0603384BP,Chemical and Biological Defense Program - Advanced Development,Y,310308,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,03,Advanced technology development,56,0603467E,DARPA Advanced Technology Development,Y,1568124,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,03,Advanced technology development,57,0603468E,Advanced Complex Systems,Y,540362,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,03,Advanced technology development,58,0603469E,Advanced Enabling Technologies,Y,331007,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,59,0603618D8Z,Joint Electronic Advanced Technology,Y,49083,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,60,0603662D8Z,Networked Communications Capabilities,Y,696297,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,61,0603669D8Z,Microelectronics Commons - Advanced Technology Development (ATD),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,62,0603680D8Z,Defense-Wide Manufacturing Science and Technology Program,Y,581847,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DLA,03,Advanced technology development,63,0603680S,Manufacturing Technology Program,Y,49787,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DLA,03,Advanced technology development,64,0603712S,Generic Logistics R&D Technology Demonstrations,Y,18791,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,65,0603716D8Z,Strategic Environmental Research Program,Y,60774,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DLA,03,Advanced technology development,66,0603720S,Microelectronics Technology Development and Support,Y,139923,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,67,0603727D8Z,Joint Warfighting Program,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,03,Advanced technology development,68,0603739E,Advanced Electronics Technologies,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,03,Advanced technology development,69,0603760E,"Command, Control and Communications Systems",Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,03,Advanced technology development,70,0603766E,Network-Centric Warfare Technology,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,03,Advanced technology development,71,0603767E,Sensor Technology,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,72,0603781D8Z,Software Engineering Institute,Y,10227,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,73,0603834D8Z,Biosurveillance Program Advanced Technology Development,Y,9800,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,74,0603838D8Z,Defense Innovation Acceleration (DIA),Y,310977,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,75,0603924D8Z,High Energy Laser Advanced Technology Program,Y,201125,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,76,0603941D8Z,Test & Evaluation Science & Technology,Y,3834080,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,77,0603945D8Z,International Innovation Initiatives,Y,158345,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,78,0603950D8Z,National Security Innovation Network,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,03,Advanced technology development,79,0604055D8Z,Operational Energy Capability Improvement,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,03,Advanced technology development,80,1160402BB,SOF Advanced Technology Development,Y,126085,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,81,0603161D8Z,"Nuclear Matters, Advanced Component Development & Prototypes",Y,44685,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,82,0603600D8Z,WALKOFF,Y,227158,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,83,0603851D8Z,Environmental Security Technical Certification Program,Y,125066,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,84,0603881C,Ballistic Missile Defense Terminal Defense Segment,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,85,0603882C,Ballistic Missile Defense Midcourse Defense Segment,Y,1360611,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CBDP,04,Advanced component development and prototypes,86,0603884BP,Chemical and Biological Defense Program - Dem/Val,Y,391307,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,87,0603884C,Ballistic Missile Defense Sensors,Y,865420,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,88,0603890C,BMD Enabling Programs,Y,1457437,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,89,0603891C,Special Programs - MDA,Y,1742778,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,90,0603892C,AEGIS BMD,Y,927870,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,91,0603896C,"Ballistic Missile Defense Command and Control, Battle Management and Communications (C2BMC)",Y,939987,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,92,0603898C,Ballistic Missile Defense Joint Warfighter Support,Y,50430,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,93,0603904C,Missile Defense Integration & Operations Center (MDIOC),Y,57892,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,94,0603906C,Regarding Trench,Y,29807,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,95,0603907C,Sea Based X-Band Radar (SBX),Y,274204,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,96,0603913C,Israeli Cooperative Programs,Y,300000,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,97,0603914C,Ballistic Missile Defense Test,Y,1065474,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,98,0603915C,Ballistic Missile Defense Targets,Y,518506,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,99,0603923D8Z,Coalition Warfare,Y,10082,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,100,0604011D8Z,Next Generation Information Communications Technology (5G),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,101,0604016D8Z,Department of Defense Corrosion Program,Y,2675,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,102,0604023D8Z,Joint Munitions Component Prototyping,Y,7893,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,103,0604102C,Guam Defense Development,Y,212413,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,104,0604115C,Technology Maturation Initiatives,Y,59700,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,105,0604124D8Z,Chief Digital and Artificial Intelligence Officer (CDAO) - MIP,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,106,0604125D8Z,Advanced Manufacturing Components and Prototypes,Y,52122,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,107,0604162D8Z,Chemical and Biological Weapons Elimination Technology Development,Y,945,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,108,0604181C,Hypersonic Defense,Y,213783,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,109,0604250D8Z,Advanced Innovative Technologies,Y,2626130,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,110,0604294D8Z,Trusted & Assured Microelectronics,Y,156743,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,111,0604331D8Z,Rapid Prototyping Program,Y,1632800,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",TJS,04,Advanced component development and prototypes,112,0604331J,Rapid Prototyping Program,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,113,0604341D8Z,Defense Innovation Unit (DIU) Prototyping,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,114,0604400D8Z,Department of Defense (DoD) Unmanned System Common Development,Y,36651,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,115,0604539D8Z,Defense Autonomous Warfare Group,Y,54599650,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTRA,04,Advanced component development and prototypes,116,0604551BR,Catapult Information System,Y,7500,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,117,0604555D8Z,Operational Energy Prototyping - Non S&T,Y,53505,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,118,0604669D8Z,Microelectronics Commons - Advanced Component Development (ACD),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,119,0604679D8Z,Office of Strategic Capital (OSC),Y,18955,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,120,0604682D8Z,Support for Strategic Analysis,Y,2802,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,121,0604790D8Z,Rapid Defense Experimentation Reserve (RDER),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,122,0604791D8Z,Multi-Domain Joint Operations (MDJO),Y,2432001,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,123,0604797D8Z,Joint Energetic Transition Office,Y,506278,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",TJS,04,Advanced component development and prototypes,124,0604826J,"Joint C5 Capability Development, Integration and interoperability Assessments",Y,28314,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,125,0604834D8Z,Biosurveillance Program Development & Prototyping,Y,7000,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,126,0604873C,Long Range Discrimination Radar (LRDR),Y,125074,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,127,0604874C,Improved Homeland Defense Interceptors,Y,1344824,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,128,0604876C,Ballistic Missile Defense Terminal Defense Segment Test,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,129,0604878C,Aegis BMD Test,Y,61969,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,130,0604879C,Ballistic Missile Defense Sensor Test,Y,52919,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,131,0604880C,Land-Based SM-3 (LBSM3),Y,25102,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,132,0604887C,Ballistic Missile Defense Midcourse Segment Test,Y,53761,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,133,0604924D8Z,High Energy Laser Advanced Component Development & Prototype,Y,44485,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,134,0202057C,Safety Program Management,Y,2146,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CYBER,04,Advanced component development and prototypes,135,0208059JCY,CYBERCOM Activities,Y,31735,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CYBER,04,Advanced component development and prototypes,136,0208085JCY,Robust Infrastructure and Access,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CYBER,04,Advanced component development and prototypes,137,0208086JCY,Cyber Training Environment (CTE),Y,120814,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DCAA,04,Advanced component development and prototypes,138,0300206R,Enterprise Information Technology Systems,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,139,0305103C,Cyber Security Initiative,Y,2160,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,140,0305245D8Z,Intelligence Capabilities and Innovation Investments,Y,15047,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,04,Advanced component development and prototypes,141,0901579D8Z,Office of Strategic Capital (OSC),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,04,Advanced component development and prototypes,142,1206895C,Ballistic Missile Defense System Space Programs,Y,95819,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,143,0604122D8Z,JADC2 Development and Experimentation Activities,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,144,0604123D8Z,Chief Digital and Artificial Intelligence Officer (CDAO) - Dem/Val Activities,Y,11197,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,145,0604133D8Z,Alpha-1 Development Activities,Y,1469825,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,146,0604161D8Z,"Nuclear Matters, System Development & Demonstration",Y,14919,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CBDP,05,System development and demonstration,147,0604384BP,Chemical and Biological Defense Program - EMD,Y,261947,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,148,0604771D8Z,Joint Tactical Information Distribution System (JTIDS),Y,33329,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTRA,05,System development and demonstration,149,0605000BR,Counter Weapons of Mass Destruction Systems Development,Y,16713,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DCMA,05,System development and demonstration,150,0605013BL,Information Technology Development,Y,13620,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DHRA,05,System development and demonstration,151,0605021SE,Homeland Personnel Security Initiative,Y,9334,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,152,0605022D8Z,Defense Exportability Program,Y,5943,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,153,0605027D8Z,OUSD(C) IT Development Initiatives,Y,273253,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DLA,05,System development and demonstration,154,0605080S,Defense Agency Initiatives (DAI) - Financial System,Y,51265,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTRA,05,System development and demonstration,155,0605141BR,Mission Assurance Risk Management System (MARMS),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,156,0605210D8Z,Defense-Wide Electronic Procurement Capabilities,Y,25525,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,157,0605294D8Z,Trusted & Assured Microelectronics,Y,51202,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,158,0605310D8Z,Military Aviation and Installation Assurance Siting Clearinghouse,Y,4072,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,159,0605649D8Z,Acquisition Integration and Interoperability (AI2),Y,668557,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,160,0605755D8Z,Radiological and Nuclear Defense Modernization System Development and Demonstration,Y,3090,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,161,0605772D8Z,"Nuclear Command, Control, & Communications",Y,10960,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",TJS,05,System development and demonstration,162,0205401JCA,Counter - Small Unmanned Aircraft Systems (JIATF-401),Y,580348,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,163,0305282D8Z,Joint Fires Network (JFN),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,05,System development and demonstration,164,0305282K,Joint Fires Network (JFN),Y,35000,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,165,0305304D8Z,Real Property Analytics,Y,2573,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,166,0305310D8Z,Counterproliferation Advanced Development,Y,12751,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,05,System development and demonstration,167,0505167D8Z,Radiological and Nuclear Defense Modernization,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",TJS,06,Management support,168,0603829J,Joint Capability Experimentation,Y,12332,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,169,0604122D8Z,JADC2 Development and Experimentation Activities,Y,2109895,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,170,0604538D8Z,Economic Defense Unit (EDU),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,171,0604774D8Z,Defense Readiness Reporting System (DRRS),Y,8921,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,172,0604875D8Z,Joint Systems Architecture Development,Y,11094,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,173,0604940D8Z,Central Test and Evaluation Investment Development (CTEIP),Y,1153754,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,174,0604942D8Z,Assessments and Evaluations,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,06,Management support,175,0605001E,Mission Support,Y,108101,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,176,0605100D8Z,Joint Mission Environment Test Capability (JMETC),Y,234700,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",TJS,06,Management support,177,0605126J,Joint Integrated Air and Missile Defense Organization (JIAMDO),Y,69820,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,178,0605128D8Z,Classified Program USD(P),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,179,0605131D8Z,Live Fire Testing,Y,9020,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,180,0605142D8Z,Systems Engineering,Y,21992,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,181,0605151D8Z,Studies and Analysis Support - OSD,Y,5255,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,182,0605161D8Z,Nuclear Matters Management Support,Y,21862,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,183,0605170D8Z,Support to Networks and Information Integration,Y,26878,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,184,0605200D8Z,General Support to OUSD(Intelligence and Security),Y,10695,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CBDP,06,Management support,185,0605384BP,Chemical and Biological Defense Program,Y,89467,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CBDP,06,Management support,186,0605502BP,Small Business Innovative Research - Chemical Biological Def,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTRA,06,Management support,187,0605502BR,Small Business Innovation Research,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,06,Management support,188,0605502C,Small Business Innovation Research - MDA,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,189,0605502D8Z,Small Business Innovative Research,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,06,Management support,190,0605502E,Small Business Innovative Research,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DLA,06,Management support,191,0605502S,Small Business Innovative Research,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,192,0605711D8Z,Critical Technology Analysis,Y,10913,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,193,0605790D8Z,Small Business Innovation Research (SBIR)/ Small Business Technology Transfer (STTR) Administration,Y,8435,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,194,0605797D8Z,Maintaining Technology Advantage,Y,35512,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,195,0605798D8Z,Defense Technology Analysis,Y,165450,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTIC,06,Management support,196,0605801KA,Defense Technical Information Center (DTIC),Y,57576,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DHRA,06,Management support,197,0605803SE,"R&D in Support of DoD Enlistment, Testing and Evaluation",Y,34359,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,198,0605804D8Z,Development Test and Evaluation,Y,35106,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DARPA,06,Management support,199,0605898E,Management HQ - R&D,Y,5383,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTIC,06,Management support,200,0605998KA,Management HQ - Defense Technical Information Center (DTIC),Y,3489,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,201,0606005D8Z,Special Activities,Y,19260,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,202,0606100D8Z,Budget and Program Assessments,Y,10678,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,203,0606114D8Z,Analysis Working Group (AWG) Support,Y,11668,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,204,0606135D8Z,Chief Digital and Artificial Intelligence Officer (CDAO) Activities,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,205,0606220D8Z,Office of the Secretary of War Enterprise Transformation and Modernization,Y,75000,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,206,0606225D8Z,ODNA Technology and Resource Analysis,Y,3264,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,207,0606300D8Z,Defense Science Board,Y,6307,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,208,0606301D8Z,Aviation Safety Technologies,Y,986,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,209,0606771D8Z,Cyber Resiliency and Cybersecurity Policy,Y,30746,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,210,0606774D8Z,Defense Civilian Training Corps,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,211,0606775D8Z,Joint Production Accelerator Cell (JPAC),Y,6215,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,212,0606829D8Z,Sustainment Transition Capabilities,Y,29408,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTRA,06,Management support,213,0606853BR,"Management, Technical & International Support",Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,214,0203345D8Z,Defense Operations Security Initiative (DOSI),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",TJS,06,Management support,215,0204571J,Joint Staff Analytical Support,Y,5088,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,216,0207834D8Z,Biosurveillance Program,Y,7000,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,06,Management support,217,0208045K,C4I Interoperability,Y,72581,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,218,0303169D8Z,Information Technology Rapid Acquisition,Y,6416,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,06,Management support,219,0305172K,Combined Advanced Applications,Y,5566,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,06,Management support,221,0305208K,Distributed Common Ground/Surface Systems,Y,2951,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",TJS,06,Management support,222,0305248J,Joint Staff Office of the Chief Data Officer (OCDO) Activities,Y,67007,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",TJS,06,Management support,223,0804768J,COCOM Exercise Engagement and Training Transformation (CE2T2) - non-MHA,Y,90424,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DHRA,06,Management support,224,0808709SE,Defense Equal Opportunity Management Institute (DEOMI),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DHRA,06,Management support,225,0808737SE,Integrated Primary Prevention,Y,5768,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",MDA,06,Management support,226,0901598C,Management HQ - MDA,Y,31863,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,06,Management support,227,0903235K,Joint Service Provider (JSP),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,06,Management support,228,0909999D8Z,Financing for Cancelled Account Adjustments,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",,06,Management support,999,9999999999,Classified Programs,Y,36977,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,229,0604011D8Z,Next Generation Information Communications Technology (5G),Y,5893,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,230,0604011K,Next Generation Information Communications Technology (5G),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,231,0604538D8Z,Economic Defense Unit (EDU),Y,593281,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,232,0607162D8Z,Chemical and Biological Weapons Elimination Technology Improvement,Y,2931,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,233,0607210D8Z,Industrial Base Analysis and Sustainment Support,Y,41824283,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,234,0607310D8Z,Counterproliferation Modernization,Y,11304,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DSCA,07,Operational system development,235,0607327T,Global Theater Security Cooperation Management Information Systems (G-TSCMIS),Y,6010,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CBDP,07,Operational system development,236,0607384BP,Chemical and Biological Defense (Operational Systems Development),Y,82695,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DTRA,07,Operational system development,237,0607385BR,Counter Weapons of Mass Destruction Operational Systems Development,Y,4108,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,238,0607757D8Z,Radiological and Nuclear Defense Modernization Operational System Development,Y,2794,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CYBER,07,Operational system development,239,0208085JCY,Robust Infrastructure and Access,Y,155613,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CYBER,07,Operational system development,240,0208097JCY,Cyber Command and Control (Cyber C2),Y,85958,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CYBER,07,Operational system development,241,0208099JCY,Data and Unified Platform (D&UP),Y,84687,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,245,0302019K,Defense Info Infrastructure Engineering and Integration,Y,13312,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DCSA,07,Operational system development,246,0302609V,Countering Threats Automated Platform,Y,11710,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,247,0303126K,Long-Haul Communications - DCS,Y,10508,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,248,0303131K,Minimum Essential Emergency Communications Network (MEECN),Y,10307,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,250,0303140D8Z,Information Systems Security Program,Y,35214,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,252,0303140K,Information Systems Security Program,Y,33502,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,253,0303153K,Defense Spectrum Organization,Y,49466,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,254,0303171K,Joint Planning and Execution Services,Y,10615,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,255,0303228K,Joint Regional Security Stacks (JRSS),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,256,0303267K,Auctioned Spectrum Relocation Fund,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DCSA,07,Operational system development,257,0303430V,Federal Investigative Services Information Technology,Y,50900,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,258,0303667K,Citizen Broadband Radio System,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,259,0303867D8Z,AMBIT - Post-Auctioned SRF,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,260,0303867K,AMBIT - Post-Auctioned SRF,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,261,0303970D8Z,SPP-L3G-ADSSD,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,265,0305104D8Z,Defense Industrial Base (DIB) Cyber Security Initiative,Y,17077,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DCSA,07,Operational system development,269,0305146V,Defense Joint Counterintelligence Activities,Y,6751,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,270,0305172D8Z,Combined Advanced Applications,Y,18912,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,272,0305186D8Z,Policy R&D Programs,Y,11740,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,275,0305199D8Z,Net Centricity,Y,55673,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,277,0305208BB,Distributed Common Ground/Surface Systems,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,282,0305387D8Z,Homeland Defense Technology Transfer Program,Y,1730,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,283,0305601K,Mission Partner Environments,Y,15464,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",CYBER,07,Operational system development,293,0306250JCY,Cyber Operations Technology Support,Y,1303094,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DCSA,07,Operational system development,294,0307609V,National Industrial Security Systems (NISS),Y,19840,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,07,Operational system development,296,0505167D8Z,Radiological and Nuclear Defense Modernization,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,297,0708012K,Logistics Support Activities,Y,2051,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DLA,07,Operational system development,298,0708012S,Pacific Disaster Centers,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DLA,07,Operational system development,299,0708047S,Defense Property Accountability System,Y,2829,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,300,1105219BB,MQ-9 UAV,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,301,1160279BB,Small Business Innovative Research/Small Bus Tech Transfer Pilot Prog,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,302,1160403BB,Aviation Systems,Y,216781,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,303,1160405BB,Intelligence Systems Development,Y,109227,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,304,1160408BB,Operational Enhancements,Y,279478,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,305,1160431BB,Warrior Systems,Y,435074,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,306,1160432BB,Special Programs,Y,25761,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,307,1160434BB,Unmanned ISR,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,308,1160480BB,SOF Tactical Vehicles,Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,309,1160483BB,Maritime Systems,Y,351721,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",SOCOM,07,Operational system development,310,1160490BB,Operational Enhancements Intelligence,Y,25747,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,07,Operational system development,311,1203610K,Teleport Program,Y,22244,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",,07,Operational system development,999,9999999999,Classified Programs,Y,8923353,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,08,Software and digital technology pilot programs,312,0608140D8Z,Enterprise Platforms and Capabilities - Software Pilot Program,Y,481775,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,08,Software and digital technology pilot programs,313,0608500D8Z,Weaponeering Code Sustainment,Y,23071,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,08,Software and digital technology pilot programs,314,0608648D8Z,Acquisition Visibility - Software Pilot Program,Y,173540,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,08,Software and digital technology pilot programs,315,0608775D8Z,Accelerate the Procurement and Fielding of Innovative Technologies (APFIT),Y,,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",OSD,08,Software and digital technology pilot programs,316,0608776D8Z,Defense Innovation Unit Fielding,Y,433867,U
+0400D,"Research, Development, Test and Evaluation, Defense-Wide",DISA,08,Software and digital technology pilot programs,317,0303150K,Global Command and Control System,Y,124329,U
+0107D,Office of the Inspector General,IG,02,"Research, Development, Test, and Evaluation",1,0901517X,"Inspector General, DoD, Audit, Intelligence and Non-Criminal Investigative Activities",N,1506,U
+3007D,Golden Dome for America Fund,OSD,01,Operation and maintenance*,1,0604139D8Z,Golden Dome for America - MDA,Y,893000,U
+3007D,Golden Dome for America Fund,OSD,01,Operation and maintenance*,2,0205159D8Z,Golden Dome for America - Army,Y,7050,U
+3007D,Golden Dome for America Fund,OSD,01,Operation and maintenance*,3,0207159D8Z,Golden Dome for America - Air Force,Y,143500,U
+3007D,Golden Dome for America Fund,OSD,01,Operation and maintenance*,4,0901159D8Z,Golden Dome for America,Y,105684,U
+3007D,Golden Dome for America Fund,OSD,02,Procurement*,5,0604139D8Z,Golden Dome for America - MDA,Y,1781400,U
+3007D,Golden Dome for America Fund,OSD,02,Procurement*,6,0205159D8Z,Golden Dome for America - Army,Y,,U
+3007D,Golden Dome for America Fund,OSD,02,Procurement*,7,0207159D8Z,Golden Dome for America - Air Force,Y,365700,U
+3007D,Golden Dome for America Fund,OSD,03,"Research, dev, test & eval*",8,0603159D8Z,Golden Dome for America - DARPA,Y,174300,U
+3007D,Golden Dome for America Fund,OSD,03,"Research, dev, test & eval*",9,0604139D8Z,Golden Dome for America - MDA,Y,4496600,U
+3007D,Golden Dome for America Fund,OSD,03,"Research, dev, test & eval*",10,0604159D8Z,Golden Dome for America - SCO,Y,200000,U
+3007D,Golden Dome for America Fund,OSD,03,"Research, dev, test & eval*",11,0104159D8Z,"Golden Dome - Directed Energy System Development, Integration and Assessment",Y,452000,U
+3007D,Golden Dome for America Fund,OSD,03,"Research, dev, test & eval*",12,0205159D8Z,Golden Dome for America - Army,Y,427000,U
+3007D,Golden Dome for America Fund,OSD,03,"Research, dev, test & eval*",13,0207159D8Z,Golden Dome for America - Air Force,Y,615000,U
+3007D,Golden Dome for America Fund,OSD,03,"Research, dev, test & eval*",14,0304159D8Z,Golden Dome for America - USD(I&S),Y,496702,U
+3007D,Golden Dome for America Fund,OSD,03,"Research, dev, test & eval*",15,0901159D8Z,Golden Dome for America,Y,2823488,U
+3007D,Golden Dome for America Fund,OSD,03,"Research, dev, test & eval*",16,1204159D8Z,Golden Dome for America - Space Programs,Y,4536698,U
+3007D,Golden Dome for America Fund,OSD,04,Advanced component development and prototypes*,17,0604159D8Z,Golden Dome for America - SCO,Y,,U
+3007D,Golden Dome for America Fund,OSD,04,Advanced component development and prototypes*,18,0604250D8Z,Advanced Innovative Technologies,Y,,U
+3007D,Golden Dome for America Fund,OSD,07,Operational system development*,19,1204159D8Z,Golden Dome for America - Space Programs,Y,,U
+0460D,"Operational Test and Evaluation, Defense",OTE,06,Management support,1,0605118OTE,Operational Test and Evaluation,Y,101365,U
+0460D,"Operational Test and Evaluation, Defense",OTE,06,Management support,2,0605131OTE,Live Fire Test and Evaluation,Y,11000,U
+0460D,"Operational Test and Evaluation, Defense",OTE,06,Management support,3,0605814OTE,Operational Test Activities and Analyses,Y,,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",1,0601117DHA,Basic Operational Medical Research Science,N,41924,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",2,0602115DHA,Applied Biomedical Technology,N,183565,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",3,0602787DHA,Medical Technology,N,1588,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",4,0603002DHA,Medical Advanced Technology,N,396,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",5,0603115DHA,Medical Development,N,360845,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",6,0604110DHA,Medical Products Support and Advanced Concept Development,N,186018,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",7,0605013DHA,Information Technology Development,N,16760,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",8,0605026DHA,Information Technology Development- DoD Healthcare Management System Modernization,N,5141,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",9,0605039DHA,DoD Medical Information Exchange and Interoperability,N,8504,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",10,0605045DHA,Joint Operational Medicine Information System,N,29353,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",11,0605145DHA,Medical Products and Support Systems Development,N,64904,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",12,0606105DHA,Medical Program-Wide Activities,N,100912,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",13,0607100DHA,Medical Products and Capabilities Enhancement Activities,N,19452,U

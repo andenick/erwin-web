@@ -1,0 +1,396 @@
+Account,Account Title,Organization,Budget Activity,Budget Activity Title,AG/BSA,AG/Budget SubActivity (BSA) Title,Line Number,SAG/BLI,SAG/Budget Line Item (BLI) Title,Include In TOA,FY 2027 Total,Classification
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,11,Land Forces,010,111,Maneuver Units,Y,5309790,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,11,Land Forces,020,112,Modular Support Brigades,Y,375682,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,11,Land Forces,030,113,Echelons Above Brigade,Y,1193028,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,11,Land Forces,040,114,Theater Level Assets,Y,2395049,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,11,Land Forces,050,115,Land Forces Operations Support,Y,1273674,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,11,Land Forces,060,116,Aviation Assets,Y,1930557,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,12,Land Forces Readiness,070,121,Force Readiness Operations Support,Y,7186195,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,12,Land Forces Readiness,080,122,Land Forces Systems Readiness,Y,888277,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,12,Land Forces Readiness,090,123,Land Forces Depot Maintenance,Y,2022115,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,12,Land Forces Readiness,100,124,Medical Readiness,Y,786815,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,13,Land Forces Readiness Support,110,131,Base Operations Support,Y,10793417,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,13,Land Forces Readiness Support,120,132,"Facilities Sustainment, Restoration & Modernization",Y,14482743,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,13,Land Forces Readiness Support,130,133,Management and Operational Headquarters,Y,287812,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,13,Land Forces Readiness Support,140,135,Additional Activities,Y,383610,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,13,Land Forces Readiness Support,150,137,RESET,Y,117880,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,60,Combatant Command Support,160,141,US Africa Command,Y,693812,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,60,Combatant Command Support,170,142,US European Command,Y,510862,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,60,Combatant Command Support,180,143,US Southern Command,Y,464769,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,60,Combatant Command Support,190,144,US Forces Korea,Y,77775,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,CA,Cyberspace Activities,200,151,Cyberspace Activities - Cyberspace Operations,Y,366311,U
+2020A,"Operation and Maintenance, Army",A,01,Operating Forces,CA,Cyberspace Activities,210,153,Cyberspace Activities - Cybersecurity,Y,579954,U
+2020A,"Operation and Maintenance, Army",A,02,Mobilization,21,Mobility Operations,220,211,Strategic Mobility,Y,53602,U
+2020A,"Operation and Maintenance, Army",A,02,Mobilization,21,Mobility Operations,230,212,Army Prepositioned Stocks,Y,1125709,U
+2020A,"Operation and Maintenance, Army",A,02,Mobilization,21,Mobility Operations,240,213,Industrial Preparedness,Y,3172,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,31,Accession Training,250,311,Officer Acquisition,Y,193530,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,31,Accession Training,260,312,Recruit Training,Y,70431,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,31,Accession Training,270,313,One Station Unit Training,Y,96115,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,31,Accession Training,280,314,Senior Reserve Officers Training Corps,Y,503896,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,32,Basic Skill and Advanced Training,290,321,Specialized Skill Training,Y,1204230,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,32,Basic Skill and Advanced Training,300,322,Flight Training,Y,1381437,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,32,Basic Skill and Advanced Training,310,323,Professional Development Education,Y,201481,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,32,Basic Skill and Advanced Training,320,324,Training Support,Y,609925,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,33,"Recruiting, Other Training & Education",330,331,Recruiting and Advertising,Y,712092,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,33,"Recruiting, Other Training & Education",340,332,Examining,Y,,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,33,"Recruiting, Other Training & Education",350,333,Off-Duty and Voluntary Education,Y,216256,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,33,"Recruiting, Other Training & Education",360,334,Civilian Education and Training,Y,218683,U
+2020A,"Operation and Maintenance, Army",A,03,Training and Recruiting,33,"Recruiting, Other Training & Education",370,335,Junior Reserve Officer Training Corps,Y,218598,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,42,Logistics Operations,390,421,Servicewide Transportation,Y,1483938,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,42,Logistics Operations,400,422,Central Supply Activities,Y,703829,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,42,Logistics Operations,410,423,Logistic Support Activities,Y,634879,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,42,Logistics Operations,420,424,Ammunition Management,Y,525732,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,43,Servicewide Support,430,431,Administration,Y,402276,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,43,Servicewide Support,440,432,Servicewide Communications,Y,2252914,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,43,Servicewide Support,450,433,Manpower Management,Y,324069,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,43,Servicewide Support,460,434,Other Personnel Support,Y,961851,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,43,Servicewide Support,470,435,Other Service Support,Y,2179562,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,43,Servicewide Support,480,436,Army Claims Activities,Y,139480,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,43,Servicewide Support,490,437,Real Estate Management,Y,321764,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,43,Servicewide Support,500,438,Financial Management and Audit Readiness,Y,434778,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,43,Servicewide Support,510,43Q,Def Acquisition Workforce Development Account,Y,37654,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,44,Support of Other Nations,520,441,International Military Headquarters,Y,760520,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,44,Support of Other Nations,530,442,Misc. Support of Other Nations,Y,28681,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,45,Closed Account Adjustments,540,451,Closed Account Adjustments,Y,,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,45,Closed Account Adjustments,550,471,Foreign Currency Fluctuation,Y,,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,45,Closed Account Adjustments,560,493,Defense Environmental Restoration Account (DERA),Y,,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,46,Judgment Fund,570,461,Judgment Fund,Y,,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,48,Collections,580,482,Energy Savings,Y,,U
+2020A,"Operation and Maintenance, Army",A,04,Administration and Service-wide Activities,48,Collections,590,483,Agricultural and Grazing Program,Y,,U
+2020A,"Operation and Maintenance, Army",,04,,,,999,9999,Classified Programs,Y,3457587,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,11,Land Forces,010,112,Modular Support Brigades,Y,15213,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,11,Land Forces,020,113,Echelons Above Brigade,Y,674766,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,11,Land Forces,030,114,Theater Level Assets,Y,121223,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,11,Land Forces,040,115,Land Forces Operations Support,Y,664612,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,11,Land Forces,050,116,Aviation Assets,Y,37490,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,12,Land Forces Readiness,060,121,Force Readiness Operations Support,Y,380473,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,12,Land Forces Readiness,070,122,Land Forces Systems Readiness,Y,41301,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,12,Land Forces Readiness,080,123,Land Forces Depot Maintenance,Y,37429,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,13,Land Forces Readiness Support,090,131,Base Operations Support,Y,608981,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,13,Land Forces Readiness Support,100,132,"Facilities Sustainment, Restoration & Modernization",Y,1237740,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,13,Land Forces Readiness Support,110,133,Management and Operational Headquarters,Y,27810,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,CA,Cyberspace Activities,120,151,Cyberspace Activities - Cyberspace Operations,Y,2725,U
+2080A,"Operation and Maintenance, Army Reserve",A,01,Operating forces,CA,Cyberspace Activities,130,153,Cyberspace Activities - Cybersecurity,Y,19422,U
+2080A,"Operation and Maintenance, Army Reserve",A,04,Administration and service-wide activities,42,Logistics Operations,140,421,Servicewide Transportation,Y,15237,U
+2080A,"Operation and Maintenance, Army Reserve",A,04,Administration and service-wide activities,43,Servicewide Support,150,431,Administration,Y,11708,U
+2080A,"Operation and Maintenance, Army Reserve",A,04,Administration and service-wide activities,43,Servicewide Support,160,432,Servicewide Communications,Y,4165,U
+2080A,"Operation and Maintenance, Army Reserve",A,04,Administration and service-wide activities,43,Servicewide Support,170,433,Manpower Management,Y,7300,U
+2080A,"Operation and Maintenance, Army Reserve",A,04,Administration and service-wide activities,43,Servicewide Support,180,434,Other Personnel Support,Y,63330,U
+2080A,"Operation and Maintenance, Army Reserve",A,04,Administration and service-wide activities,45,Closed Account Adjustments,190,451,Closed Account Adjustments,Y,,U
+2080A,"Operation and Maintenance, Army Reserve",A,04,Administration and service-wide activities,48,Collections,200,482,Energy Savings,Y,,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,11,Land Forces,010,111,Maneuver Units,Y,807777,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,11,Land Forces,020,112,Modular Support Brigades,Y,233114,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,11,Land Forces,030,113,Echelons Above Brigade,Y,1143423,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,11,Land Forces,040,114,Theater Level Assets,Y,84598,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,11,Land Forces,050,115,Land Forces Operations Support,Y,344161,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,11,Land Forces,060,116,Aviation Assets,Y,1096948,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,12,Land Forces Readiness,070,121,Force Readiness Operations Support,Y,864172,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,12,Land Forces Readiness,080,122,Land Forces Systems Readiness,Y,93367,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,12,Land Forces Readiness,090,123,Land Forces Depot Maintenance,Y,171055,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,13,Land Forces Readiness Support,100,131,Base Operations Support,Y,1428039,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,13,Land Forces Readiness Support,110,132,"Facilities Sustainment, Restoration & Modernization",Y,2989493,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,13,Land Forces Readiness Support,120,133,Management and Operational Headquarters,Y,1116559,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,CA,Cyberspace Activities,130,151,Cyberspace Activities - Cyberspace Operations,Y,6831,U
+2065A,"Operation and Maintenance, Army National Guard",A,01,Operating forces,CA,Cyberspace Activities,140,153,Cyberspace Activities - Cybersecurity,Y,24785,U
+2065A,"Operation and Maintenance, Army National Guard",A,04,Administration and service-wide activities,42,Logistics Operations,150,421,Servicewide Transportation,Y,6604,U
+2065A,"Operation and Maintenance, Army National Guard",A,04,Administration and service-wide activities,43,Servicewide Support,160,431,Administration,Y,50221,U
+2065A,"Operation and Maintenance, Army National Guard",A,04,Administration and service-wide activities,43,Servicewide Support,170,432,Servicewide Communications,Y,24846,U
+2065A,"Operation and Maintenance, Army National Guard",A,04,Administration and service-wide activities,43,Servicewide Support,180,434,Other Personnel Support,Y,239142,U
+2065A,"Operation and Maintenance, Army National Guard",A,04,Administration and service-wide activities,43,Servicewide Support,190,437,Real Estate Management,Y,4004,U
+0810A,"Environmental Restoration, Army",A,01,Department of the Army,49,Defense Environmental Restoration Fund,050,493,"Environmental Restoration, Army",Y,282444,U
+2099A,Counter-Islamic State of Iraq and Syria Train and Equip,A,01,Counter-ISIL Train and Equip Fund (CTEF),27,Defense Forces,010,110,IRAQ,Y,118899,U
+2099A,Counter-Islamic State of Iraq and Syria Train and Equip,A,01,Counter-ISIL Train and Equip Fund (CTEF),27,Defense Forces,020,120,SYRIA,Y,130000,U
+2099A,Counter-Islamic State of Iraq and Syria Train and Equip,A,01,Counter-ISIL Train and Equip Fund (CTEF),27,Defense Forces,030,150,Lebanon,Y,36000,U
+2099A,Counter-Islamic State of Iraq and Syria Train and Equip,A,01,Counter-ISIL Train and Equip Fund (CTEF),27,Defense Forces,040,160,Jordan,Y,18200,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,01,Air Operations,010,1A1A,Mission and Other Flight Operations,Y,8324572,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,01,Air Operations,020,1A2A,Fleet Air Training,Y,3128764,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,01,Air Operations,030,1A4N,Air Systems Support,Y,1469165,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,01,Air Operations,040,1A5A,Aircraft Depot Maintenance,Y,2219583,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,01,Air Operations,050,1A9A,Aviation Logistics,Y,3179213,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,02,Ship Operations,060,1B1B,Mission and Other Ship Operations,Y,7424752,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,02,Ship Operations,070,1B2B,Ship Operations Support & Training,Y,1713065,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,02,Ship Operations,080,1B4B,Ship Depot Maintenance,Y,14292873,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,02,Ship Operations,090,1B5B,Ship Depot Operations Support,Y,2597722,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,100,1C1C,Combat Communications and Electronic Warfare,Y,1821744,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,110,1C1M,Medical Readiness,Y,661800,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,120,1C3C,Space Systems and Surveillance,Y,572000,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,130,1C4C,Warfare Tactics,Y,1038456,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,140,1C5C,Operational Meteorology and Oceanography,Y,496272,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,150,1C6C,Combat Support Forces,Y,2476987,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,160,1C7C,Equipment Maintenance and Depot Operations Support,Y,62570,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,170,1CCH,Combatant Commanders Core Operations,Y,105379,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,180,1CCM,Combatant Commanders Direct Mission Support,Y,1994139,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1C,Combat Operations/Support,190,1CCY,Cyberspace Activities,Y,662040,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1D,Weapons Support,200,1D2D,Strategic and Regional Strike Deterrence,Y,2220083,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1D,Weapons Support,210,1D4D,Weapons Maintenance,Y,1833006,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,1D,Weapons Support,220,1D7D,Other Weapon Systems Support,Y,834752,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,BS,Base Support,230,BSIT,Enterprise Information,Y,2196932,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,BS,Base Support,240,BSM1,"Sustainment, Restoration and Modernization",Y,9023121,U
+1804N,"Operation and Maintenance, Navy",N,01,Operating forces,BS,Base Support,250,BSS1,Base Operating Support,Y,6069456,U
+1804N,"Operation and Maintenance, Navy",N,02,Mobilization,2A,Ready Reserve and Prepositioning Force,260,2A1F,Ship Prepositioning and Surge,Y,378073,U
+1804N,"Operation and Maintenance, Navy",N,02,Mobilization,2A,Ready Reserve and Prepositioning Force,270,2A2F,Ready Reserve Force,Y,881029,U
+1804N,"Operation and Maintenance, Navy",N,02,Mobilization,2B,Activations/Inactivations,280,2B2G,Ship Activations/Inactivations,Y,831641,U
+1804N,"Operation and Maintenance, Navy",N,02,Mobilization,2C,Mobilization Preparation,290,2C1H,Expeditionary Health Services Systems,Y,,U
+1804N,"Operation and Maintenance, Navy",N,02,Mobilization,2C,Mobilization Preparation,300,2C3H,Coast Guard Support,Y,27729,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3A,Accession Training,310,3A1J,Officer Acquisition,Y,198743,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3A,Accession Training,320,3A2J,Recruit Training,Y,17813,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3A,Accession Training,330,3A3J,Reserve Officers Training Corps,Y,193797,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3B,Basic Skill and Advanced Training,340,3B1K,Specialized Skill Training,Y,1163755,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3B,Basic Skill and Advanced Training,350,3B3K,Professional Development Education,Y,280521,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3B,Basic Skill and Advanced Training,360,3B4K,Training Support,Y,504282,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3C,Recruiting and Other Training & Education,370,3C1L,Recruiting and Advertising,Y,261140,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3C,Recruiting and Other Training & Education,380,3C3L,Off-Duty and Voluntary Education,Y,75600,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3C,Recruiting and Other Training & Education,390,3C4L,Civilian Education and Training,Y,60191,U
+1804N,"Operation and Maintenance, Navy",N,03,Training and recruiting,3C,Recruiting and Other Training & Education,400,3C5L,Junior ROTC,Y,60219,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4A,Servicewide Support,410,4A1M,Administration,Y,1396823,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4A,Servicewide Support,420,4A2W,Recycling,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4A,Servicewide Support,430,4A3M,Civilian Manpower and Personnel Management,Y,244308,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4A,Servicewide Support,440,4A3W,Forestry Program,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4A,Servicewide Support,450,4A4M,Military Manpower and Personnel Management,Y,642260,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4A,Servicewide Support,460,4A8M,Medical Activities,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4A,Servicewide Support,470,4AFC,Foreign Currency Fluctuation,Y,5517,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4B,Logistics Operations & Technical Support,480,4B1A,Def Acquisition Workforce Development Account,Y,60440,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4B,Logistics Operations & Technical Support,490,4B1N,Servicewide Transportation,Y,279134,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4B,Logistics Operations & Technical Support,500,4B2E,Environmental Programs,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4B,Logistics Operations & Technical Support,510,4B2N,"Planning, Engineering, and Program Support",Y,605530,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4B,Logistics Operations & Technical Support,520,4B3N,"Acquisition, Logistics, and Oversight",Y,822580,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4C,Investigations and Security Programs,530,4C1P,Investigative and Security Services,Y,1076664,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,580,4S09,HQ Transition Process Management,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,590,4S11,USMC METOC-3,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,600,4S52,DON TRR-1 (Afloat),Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,610,4S59,DON HQ Transition Process Management,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,620,4S60,DON UAS Video 5 (Afloat),Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,630,4S61,Spectrum Efficient National Surveillance Radar,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,640,4S63,CBRS (3550 MHz),Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,650,4S64,AMBIT Pre-Auction,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,660,4S71,DON CIO Oversight and Implementation,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,670,4S75,USN Training Ranges - Spectrum Sensing,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,680,4S81,USN Engineering and Sharing Support,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,690,4S82,USN EME Sensing and Monitoring,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,700,4S83,USN CBRS Sharing Ecosystem Assessment,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,710,4S85,USN EMI Recognition,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,720,4S89,DON Oversight and Implementation,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,730,4S90,SPP-7/8Ghz,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4S,Spectrum/Telecommunications,740,4S91,SPP-L3G-ADSSD,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4X,Cancelled Accounts,750,4EMM,Cancelled Account Adjustments,Y,,U
+1804N,"Operation and Maintenance, Navy",N,04,Administration and service-wide activities,4X,Cancelled Accounts,760,4EPJ,Judgement Fund,Y,,U
+1804N,"Operation and Maintenance, Navy",,04,,,,999,9999,Classified Programs,Y,728457,U
+1106N,"Operation and Maintenance, Marine Corps",N,01,Operating forces,1A,Expeditionary Forces,010,1A1A,Operational Forces,Y,3113102,U
+1106N,"Operation and Maintenance, Marine Corps",N,01,Operating forces,1A,Expeditionary Forces,020,1A2A,Field Logistics,Y,2807429,U
+1106N,"Operation and Maintenance, Marine Corps",N,01,Operating forces,1A,Expeditionary Forces,030,1A3A,Depot Maintenance,Y,344750,U
+1106N,"Operation and Maintenance, Marine Corps",N,01,Operating forces,1B,USMC Prepositioning,040,1B1B,Maritime Prepositioning,Y,280543,U
+1106N,"Operation and Maintenance, Marine Corps",N,01,Operating forces,1C,Combat Operations/Support,050,1CCY,Cyberspace Activities,Y,351199,U
+1106N,"Operation and Maintenance, Marine Corps",N,01,Operating forces,BS,Base Support,060,BSM1,"Sustainment, Restoration & Modernization",Y,9204125,U
+1106N,"Operation and Maintenance, Marine Corps",N,01,Operating forces,BS,Base Support,070,BSS1,Base Operating Support,Y,3175027,U
+1106N,"Operation and Maintenance, Marine Corps",N,03,Training and recruiting,3A,Accession Training,080,3A1C,Recruit Training,Y,45521,U
+1106N,"Operation and Maintenance, Marine Corps",N,03,Training and recruiting,3A,Accession Training,090,3A2C,Officer Acquisition,Y,1346,U
+1106N,"Operation and Maintenance, Marine Corps",N,03,Training and recruiting,3B,Basic Skill and Advanced Training,100,3B1D,Specialized Skill Training,Y,242438,U
+1106N,"Operation and Maintenance, Marine Corps",N,03,Training and recruiting,3B,Basic Skill and Advanced Training,110,3B3D,Professional Development Education,Y,64994,U
+1106N,"Operation and Maintenance, Marine Corps",N,03,Training and recruiting,3B,Basic Skill and Advanced Training,120,3B4D,Training Support,Y,838526,U
+1106N,"Operation and Maintenance, Marine Corps",N,03,Training and recruiting,3C,Recruiting and Other Training & Education,130,3C1F,Recruiting and Advertising,Y,363287,U
+1106N,"Operation and Maintenance, Marine Corps",N,03,Training and recruiting,3C,Recruiting and Other Training & Education,140,3C2F,Off-Duty and Voluntary Education,Y,47840,U
+1106N,"Operation and Maintenance, Marine Corps",N,03,Training and recruiting,3C,Recruiting and Other Training & Education,150,3C3F,Junior ROTC,Y,33292,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4A,Servicewide Support,160,4A1W,Agriculture and Grazing,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4A,Servicewide Support,170,4A2W,Recycling,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4A,Servicewide Support,180,4A3G,Servicewide Transportation,Y,154026,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4A,Servicewide Support,190,4A4G,Administration,Y,416349,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4S,Spectrum/Telecommunications,210,4A3W,Forestry Program,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4S,Spectrum/Telecommunications,220,4S36,DON UAS Video 5,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4S,Spectrum/Telecommunications,230,4S54,DoN TRR 3 Transition Support,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4S,Spectrum/Telecommunications,240,4S67,HQMC Transition Management Support,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4S,Spectrum/Telecommunications,250,4S68,USMC Commercial Industry Deployment Coordination,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4S,Spectrum/Telecommunications,260,4S69,USMC G/ATOR System Modifications,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4S,Spectrum/Telecommunications,270,4S70,USMC Engineering Analysis & Operational Compliance,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4S,Spectrum/Telecommunications,280,4S86,USMC Engineering and Sharing Support,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4S,Spectrum/Telecommunications,290,4S87,USMC EME Sensing and Monitoring,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",N,04,Administration and Service-wide Activities,4X,Cancelled Accounts,300,4EMM,Cancelled Account Adjustment,Y,,U
+1106N,"Operation and Maintenance, Marine Corps",,04,,,,999,9999,Classified Programs,Y,80140,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,01,Air Operations,010,1A1A,Mission and Other Flight Operations,Y,787622,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,01,Air Operations,020,1A4N,Air Systems Support,Y,9733,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,01,Air Operations,030,1A5A,Aircraft Depot Maintenance,Y,215547,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,01,Air Operations,040,1A9A,Aviation Logistics,Y,27703,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,1C,Combat Operations/Support,050,1C1C,Combat Communications,Y,19652,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,1C,Combat Operations/Support,060,1C6C,Combat Support Forces,Y,196376,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,1C,Combat Operations/Support,070,1CCY,Cyberspace Activities,Y,288,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,BS,Base Support,080,BSIT,Enterprise Information,Y,30811,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,BS,Base Support,090,BSMR,"Sustainment, Restoration and Modernization",Y,59386,U
+1806N,"Operation and Maintenance, Navy Reserve",N,01,Operating Forces,BS,Base Support,100,BSSR,Base Operating Support,Y,111177,U
+1806N,"Operation and Maintenance, Navy Reserve",N,04,Administration and Service-wide Activities,4A,Servicewide Support,110,4A1M,Administration,Y,2747,U
+1806N,"Operation and Maintenance, Navy Reserve",N,04,Administration and Service-wide Activities,4A,Servicewide Support,120,4A4M,Military Manpower and Personnel Management,Y,14944,U
+1806N,"Operation and Maintenance, Navy Reserve",N,04,Administration and Service-wide Activities,4B,Logistics Operations & Technical Support,130,4B3N,Acquisition and Program Management,Y,1230,U
+1806N,"Operation and Maintenance, Navy Reserve",N,04,Administration and Service-wide Activities,4X,Cancelled Accounts,140,4EMM,Cancelled Account Adjustments,Y,,U
+1107N,"Operation and Maintenance, Marine Corps Reserve",N,01,Operating forces,1A,Expeditionary Forces,010,1A1A,Operating Forces,Y,142416,U
+1107N,"Operation and Maintenance, Marine Corps Reserve",N,01,Operating forces,1A,Expeditionary Forces,020,1A3A,Depot Maintenance,Y,23213,U
+1107N,"Operation and Maintenance, Marine Corps Reserve",N,01,Operating forces,BS,Base Support,030,BSM1,"Sustainment, Restoration and Modernization",Y,100709,U
+1107N,"Operation and Maintenance, Marine Corps Reserve",N,01,Operating forces,BS,Base Support,040,BSS1,Base Operating Support,Y,128902,U
+1107N,"Operation and Maintenance, Marine Corps Reserve",N,04,Administration and service-wide activities,4A,Servicewide Support,050,4A4G,Administration,Y,9440,U
+1107N,"Operation and Maintenance, Marine Corps Reserve",N,04,Administration and service-wide activities,4X,Cancelled Accounts,060,4EMM,Cancelled Account Adjustment,Y,,U
+0810N,"Environmental Restoration, Navy",N,02,Department of the Navy,45,Closed Account Adjustments,060,044G,"Environmental Restoration, Navy",Y,305246,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1F,Air Operations,010,011A,Primary Combat Forces,Y,1798263,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1F,Air Operations,020,011C,Combat Enhancement Forces,Y,3117205,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1F,Air Operations,030,011D,"Air Operations Training (OJT, Maintain Skills)",Y,2770832,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1F,Air Operations,040,011M,Depot Purchase Equipment Maintenance,Y,6092998,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1F,Air Operations,050,011R,"Facilities Sustainment, Restoration & Modernization",Y,11496138,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1F,Air Operations,060,011V,Cyberspace Sustainment,Y,320297,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1F,Air Operations,070,011W,Contractor Logistics Support and System Support,Y,11853631,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1F,Air Operations,080,011Y,Flying Hour Program,Y,7439480,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1F,Air Operations,090,011Z,Base Support,Y,11318037,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1G,Combat Related Operations,100,012A,Global C3I and Early Warning,Y,1214408,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1G,Combat Related Operations,110,012C,Other Combat Ops Spt Programs,Y,2146977,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1G,Combat Related Operations,120,012D,Cyberspace Activities,Y,1155815,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1G,Combat Related Operations,130,012F,Tactical Intel and Other Special Activities,Y,1992280,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,1G,Combat Related Operations,140,012Q,Medical Readiness,Y,561626,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,20,COCOM,150,015C,US NORTHCOM/NORAD,Y,746165,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,20,COCOM,160,015D,US STRATCOM,Y,656448,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,20,COCOM,170,015F,US CENTCOM,Y,405438,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,20,COCOM,180,015G,US SOCOM,Y,42261,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,20,COCOM,190,015H,US TRANSCOM,Y,694,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,20,COCOM,200,015U,CENTCOM Cyberspace Sustainment,Y,,U
+3400F,"Operation and Maintenance, Air Force",F,01,Operating forces,20,COCOM,210,015X,USSPACECOM,Y,555147,U
+3400F,"Operation and Maintenance, Air Force",,01,,,,999,9999,Classified Programs,Y,81694,U
+3400F,"Operation and Maintenance, Air Force",F,02,Mobilization,21,Mobility Operations,220,021A,Airlift Operations,Y,3782668,U
+3400F,"Operation and Maintenance, Air Force",F,02,Mobilization,21,Mobility Operations,230,021D,Mobilization Preparedness,Y,321889,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,31,Accession Training,240,031A,Officer Acquisition,Y,267971,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,31,Accession Training,250,031B,Recruit Training,Y,70462,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,31,Accession Training,260,031D,Reserve Officers Training Corps (ROTC),Y,143686,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,32,Basic Skill and Advanced Training,270,032A,Specialized Skill Training,Y,589549,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,32,Basic Skill and Advanced Training,280,032B,Flight Training,Y,1122297,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,32,Basic Skill and Advanced Training,290,032C,Professional Development Education,Y,280908,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,32,Basic Skill and Advanced Training,300,032D,Training Support,Y,192608,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,33,"Recruiting, Other Training & Education",310,033A,Recruiting and Advertising,Y,254720,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,33,"Recruiting, Other Training & Education",320,033B,Examining,Y,7261,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,33,"Recruiting, Other Training & Education",330,033C,Off-Duty and Voluntary Education,Y,232768,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,33,"Recruiting, Other Training & Education",340,033D,Civilian Education and Training,Y,354678,U
+3400F,"Operation and Maintenance, Air Force",F,03,Training and recruiting,33,"Recruiting, Other Training & Education",350,033E,Junior ROTC,Y,114790,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,42,Logistics Operations,360,041A,Logistics Operations,Y,1124763,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,42,Logistics Operations,370,041B,Technical Support Activities,Y,159721,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,50,Servicewide Activities,380,042A,Administration,Y,1292758,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,50,Servicewide Activities,390,042B,Servicewide Communications,Y,43892,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,50,Servicewide Activities,400,042D,Defense Environmental Restoration Account,Y,,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,50,Servicewide Activities,410,042G,Other Servicewide Activities,Y,1666547,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,50,Servicewide Activities,420,042I,Civil Air Patrol,Y,32984,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,50,Servicewide Activities,430,042W,Def Acquisition Workforce Development account,Y,58936,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,51,Security Programs,440,043A,Security Programs,Y,202400,U
+3400F,"Operation and Maintenance, Air Force",F,04,Administration and service-wide activities,52,Support to Other Nations,450,044A,International Support,Y,77853,U
+3400F,"Operation and Maintenance, Air Force",,04,,,,999,9999,Classified Programs,Y,1653652,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1F,Air Operations,010,012A,Global C3I & Early Warning,Y,1056824,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1F,Air Operations,020,013A,Space Launch Operations,Y,415322,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1F,Air Operations,030,013C,Space Operations,Y,1266939,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1F,Air Operations,040,013E,Education & Training,Y,783168,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1F,Air Operations,050,013F,Special programs,Y,733761,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1F,Air Operations,060,013M,Depot Maintenance,Y,83803,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1F,Air Operations,070,013R,"Facilities Sustainment, Restoration & Modernization",Y,1798640,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1F,Air Operations,080,013W,Contractor Logistics and System Support,Y,2096381,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1F,Air Operations,090,013Z,Space Operations -BOS,Y,551196,U
+3410F,"Operation and Maintenance, Space Force",F,01,OPERATING FORCES,1H,Space Operations,100,013D,Cyberspace Activities,Y,289958,U
+3410F,"Operation and Maintenance, Space Force",,01,,,,999,9999,Classified Programs,Y,118478,U
+3410F,"Operation and Maintenance, Space Force",F,04,Administration and Service-Wide Activities,1F,Air Operations,110,041A,Logistics Operations,Y,36164,U
+3410F,"Operation and Maintenance, Space Force",F,04,Administration and Service-Wide Activities,50,Servicewide Activities,120,042A,Administration,Y,449597,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,01,Operating forces,1F,Air Operations,010,011A,Primary Combat Forces,Y,2138964,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,01,Operating forces,1F,Air Operations,020,011G,Mission Support Operations,Y,217542,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,01,Operating forces,1F,Air Operations,030,011M,Depot Purchase Equipment Maintenance,Y,787861,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,01,Operating forces,1F,Air Operations,040,011R,"Facilities Sustainment, Restoration & Modernization",Y,264919,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,01,Operating forces,1F,Air Operations,050,011W,Contractor Logistics Support and System Support,Y,654233,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,01,Operating forces,1F,Air Operations,060,011Z,Base Support,Y,632638,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,01,Operating forces,1G,Combat Related Operations,070,012D,Cyberspace Activities,Y,1655,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,04,Administration and service-wide activities,53,Servicewide Activities,080,042A,Administration,Y,100998,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,04,Administration and service-wide activities,53,Servicewide Activities,090,042J,Recruiting and Advertising,Y,11620,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,04,Administration and service-wide activities,53,Servicewide Activities,100,042K,Military Manpower and Pers Mgmt (ARPC),Y,15893,U
+3740F,"Operation and Maintenance, Air Force Reserve",F,04,Administration and service-wide activities,53,Servicewide Activities,110,042M,Audiovisual,Y,561,U
+3840F,"Operation and Maintenance, Air National Guard",F,01,Operating Forces,01,Air Operations,010,011F,Aircraft Operations,Y,2744277,U
+3840F,"Operation and Maintenance, Air National Guard",F,01,Operating Forces,01,Air Operations,020,011G,Mission Support Operations,Y,663367,U
+3840F,"Operation and Maintenance, Air National Guard",F,01,Operating Forces,01,Air Operations,030,011M,Depot Purchase Equipment Maintenance,Y,1210460,U
+3840F,"Operation and Maintenance, Air National Guard",F,01,Operating Forces,01,Air Operations,040,011R,"Facilities Sustainment, Restoration & Modernization",Y,743372,U
+3840F,"Operation and Maintenance, Air National Guard",F,01,Operating Forces,01,Air Operations,050,011W,Contractor Logistics Support and System Support,Y,1632461,U
+3840F,"Operation and Maintenance, Air National Guard",F,01,Operating Forces,01,Air Operations,060,011Z,Base Support,Y,1128729,U
+3840F,"Operation and Maintenance, Air National Guard",F,01,Operating Forces,1F,Air Operations,070,011V,Cyberspace Sustainment,Y,26354,U
+3840F,"Operation and Maintenance, Air National Guard",F,01,Operating Forces,1G,Combat Related Operations,080,012D,Cyberspace Activities,Y,81720,U
+3840F,"Operation and Maintenance, Air National Guard",F,04,Administration and Service-wide Activities,53,Servicewide Activities,090,042A,Administration,Y,64249,U
+3840F,"Operation and Maintenance, Air National Guard",F,04,Administration and Service-wide Activities,53,Servicewide Activities,100,042J,Recruiting and Advertising,Y,47831,U
+0810F,"Environmental Restoration, Air Force",F,03,Department of the Air Force,45,Closed Account Adjustments,070,042G,"Environmental Restoration, Air Force",Y,320060,U
+0100D,"Operation and Maintenance, Defense-Wide",TJS,01,Operating forces,1P,Defensewide Activities,010,1PL1,Joint Chiefs of Staff,Y,545748,U
+0100D,"Operation and Maintenance, Defense-Wide",TJS,01,Operating forces,1P,Defensewide Activities,020,8PL1,Joint Chiefs of Staff - JTEEP,Y,1393798,U
+0100D,"Operation and Maintenance, Defense-Wide",TJS,01,Operating forces,1P,Defensewide Activities,030,8PL2,Joint Chiefs of Staff - CYBER,Y,9103,U
+0100D,"Operation and Maintenance, Defense-Wide",OSD,01,Operating forces,4G,Defensewide Activities,040,1GTM,Office of the Secretary of Defense - PSYOP,Y,325609,U
+0100D,"Operation and Maintenance, Defense-Wide",SOCOM,01,Operating forces,1P,Defensewide Activities,050,1PL6,Special Operations Command Combat Development Activities,Y,2589383,U
+0100D,"Operation and Maintenance, Defense-Wide",SOCOM,01,Operating forces,1P,Defensewide Activities,060,1PL7,Special Operations Command Maintenance,Y,1388865,U
+0100D,"Operation and Maintenance, Defense-Wide",SOCOM,01,Operating forces,1P,Defensewide Activities,070,1PLM,Special Operations Command Management/Operational Headquarters,Y,180691,U
+0100D,"Operation and Maintenance, Defense-Wide",SOCOM,01,Operating forces,1P,Defensewide Activities,080,1PLR,Special Operations Command Theater Forces,Y,3695859,U
+0100D,"Operation and Maintenance, Defense-Wide",SOCOM,01,Operating forces,1P,Defensewide Activities,090,1PLS,Special Operations Command Cyberspace Activities,Y,78512,U
+0100D,"Operation and Maintenance, Defense-Wide",SOCOM,01,Operating forces,1P,Defensewide Activities,100,1PLU,Special Operations Command Intelligence,Y,1130849,U
+0100D,"Operation and Maintenance, Defense-Wide",SOCOM,01,Operating forces,1P,Defensewide Activities,110,1PLV,Special Operations Command Operational Support,Y,1796851,U
+0100D,"Operation and Maintenance, Defense-Wide",CYBER,01,Operating forces,1P,Defensewide Activities,120,012D,Cyberspace Operations,Y,1880381,U
+0100D,"Operation and Maintenance, Defense-Wide",CYBER,01,Operating forces,1P,Defensewide Activities,130,015E,USCYBERCOM Headquarters,Y,303726,U
+0100D,"Operation and Maintenance, Defense-Wide",DAU,03,Training and recruiting,3E,Defensewide Activities,140,3EV2,Defense Acquisition University,Y,208101,U
+0100D,"Operation and Maintenance, Defense-Wide",TJS,03,Training and recruiting,33,"Recruiting, Other Training & Education",150,3PL1,Joint Chiefs of Staff,Y,173748,U
+0100D,"Operation and Maintenance, Defense-Wide",SOCOM,03,Training and recruiting,3E,Defensewide Activities,160,3EV8,Special Operations Command/Professional Development Education,Y,30040,U
+0100D,"Operation and Maintenance, Defense-Wide",CMP,04,Administration and service-wide activities,4G,Defensewide Activities,170,4GT3,Civil Military Programs,Y,118488,U
+0100D,"Operation and Maintenance, Defense-Wide",DCAA,04,Administration and service-wide activities,4G,Defensewide Activities,180,4GDC,Defense Contract Audit Agency - CYBER,Y,3825,U
+0100D,"Operation and Maintenance, Defense-Wide",DCAA,04,Administration and service-wide activities,4G,Defensewide Activities,190,4GT6,Defense Contract Audit Agency,Y,611600,U
+0100D,"Operation and Maintenance, Defense-Wide",DCMA,04,Administration and service-wide activities,4G,Defensewide Activities,200,4GTO,Defense Contract Management Agency,Y,1615708,U
+0100D,"Operation and Maintenance, Defense-Wide",DCMA,04,Administration and service-wide activities,4G,Defensewide Activities,210,4GTP,Defense Contract Management Agency - CYBER,Y,42367,U
+0100D,"Operation and Maintenance, Defense-Wide",DCSA,04,Administration and service-wide activities,4G,Defensewide Activities,220,4GTE,Defense Counterintelligence and Security Agency,Y,1035974,U
+0100D,"Operation and Maintenance, Defense-Wide",DCSA,04,Administration and service-wide activities,4G,Defensewide Activities,240,4GTG,Defense Counterintelligence and Security Agency - CYBER,Y,16885,U
+0100D,"Operation and Maintenance, Defense-Wide",DHRA,04,Administration and service-wide activities,4G,Defensewide Activities,250,4GSE,Defense Human Resources Activity - CYBER,Y,49611,U
+0100D,"Operation and Maintenance, Defense-Wide",DHRA,04,Administration and service-wide activities,4G,Defensewide Activities,260,4GT8,Defense Human Resources Activity,Y,1505352,U
+0100D,"Operation and Maintenance, Defense-Wide",DISA,04,Administration and service-wide activities,4G,Defensewide Activities,290,4GT9,Defense Information Systems Agency,Y,16258367,U
+0100D,"Operation and Maintenance, Defense-Wide",DISA,04,Administration and service-wide activities,4G,Defensewide Activities,300,4GU9,Defense Information Systems Agency - CYBER,Y,602017,U
+0100D,"Operation and Maintenance, Defense-Wide",DLSA,04,Administration and service-wide activities,4G,Defensewide Activities,310,4GTA,Defense Legal Services Agency,Y,147620,U
+0100D,"Operation and Maintenance, Defense-Wide",DLA,04,Administration and service-wide activities,4G,Defensewide Activities,320,4GTB,Defense Logistics Agency,Y,728610,U
+0100D,"Operation and Maintenance, Defense-Wide",DMACT,04,Administration and service-wide activities,4G,Defensewide Activities,330,ES18,Defense Media Activity,Y,244666,U
+0100D,"Operation and Maintenance, Defense-Wide",DPAA,04,Administration and service-wide activities,4G,Defensewide Activities,340,4GTC,Defense POW/MIA Office,Y,160358,U
+0100D,"Operation and Maintenance, Defense-Wide",DSCA,04,Administration and service-wide activities,4G,Defensewide Activities,350,4GTD,Defense Security Cooperation Agency,Y,3782438,U
+0100D,"Operation and Maintenance, Defense-Wide",DTSA,04,Administration and service-wide activities,4G,Defensewide Activities,360,4GTH,Defense Technology Security Administration,Y,47101,U
+0100D,"Operation and Maintenance, Defense-Wide",DTRA,04,Administration and service-wide activities,4G,Defensewide Activities,370,4GTI,Defense Threat Reduction Agency,Y,637514,U
+0100D,"Operation and Maintenance, Defense-Wide",DTRA,04,Administration and service-wide activities,4G,Defensewide Activities,390,4GTL,Defense Threat Reduction Agency - CYBER,Y,73477,U
+0100D,"Operation and Maintenance, Defense-Wide",DODEA,04,Administration and service-wide activities,4G,Defensewide Activities,400,4GTJ,Department of Defense Education Activity,Y,5143948,U
+0100D,"Operation and Maintenance, Defense-Wide",MDA,04,Administration and service-wide activities,4G,Defensewide Activities,410,011A,Missile Defense Agency,Y,487235,U
+0100D,"Operation and Maintenance, Defense-Wide",OLDCC,04,Administration and service-wide activities,4G,Defensewide Activities,420,4GTM,Office of the Local Defense Community Cooperation,Y,142597,U
+0100D,"Operation and Maintenance, Defense-Wide",TJS,04,Administration and service-wide activities,4J,Defensewide Activities,430,8PL3,Joint Chiefs of Staff - JIATF,Y,431652,U
+0100D,"Operation and Maintenance, Defense-Wide",OSD,04,Administration and service-wide activities,4G,Defensewide Activities,470,4GTC,Office of the Secretary of Defense - CYBER,Y,81163,U
+0100D,"Operation and Maintenance, Defense-Wide",OSD,04,Administration and service-wide activities,4G,Defensewide Activities,480,4GTN,Office of the Secretary of Defense,Y,4900300,U
+0100D,"Operation and Maintenance, Defense-Wide",DEFW,04,Administration and service-wide activities,1P,Defensewide Activities,490,REC1,Homeland Defense Initiatives,Y,,U
+0100D,"Operation and Maintenance, Defense-Wide",DEFW,04,Administration and service-wide activities,4G,Defensewide Activities,500,TPDD,Taiwan Presidential Drawdown Replacement Fund,Y,,U
+0100D,"Operation and Maintenance, Defense-Wide",WHS,04,Administration and service-wide activities,4G,Defensewide Activities,510,4GTQ,Washington Headquarters Services,Y,1049546,U
+0100D,"Operation and Maintenance, Defense-Wide",,04,,,,999,9999,Classified Programs,Y,24579358,U
+0107D,Office of the Inspector General,IG,01,Operation and maintenance,4G,Defensewide Activities,010,4GTV,Office of the Inspector General,Y,501371,U
+0107D,Office of the Inspector General,IG,01,Operation and maintenance,4G,Defensewide Activities,020,4GXX,Office of the Inspector General - CYBER,Y,2073,U
+0107D,Office of the Inspector General,IG,02,"Research, Development, Test, and Evaluation",4G,Defensewide Activities,030,4GTV,Office of the Inspector General,Y,1506,U
+0107D,Office of the Inspector General,IG,03,Procurement,4G,Defensewide Activities,040,4GTV,Office of the Inspector General,Y,1393,U
+0104D,United States Court of Appeals for the Armed Forces,CAAF,04,Administration and associated activities,4G,Defensewide Activities,010,4GTT,"Us Court of Appeals for the Armed Forces, Defense",Y,21698,U
+0105D,"Drug Interdiction and Counter-Drug Activities, Defense",DEPS,01,Drug interdiction and counter drug activities,10,Defense Account,010,1FU1,Counter-Narcotics Support,Y,658191,U
+0105D,"Drug Interdiction and Counter-Drug Activities, Defense",DEPSDDR,02,Drug demand reduction program,10,Defense Account,020,2FU1,Drug Demand Reduction Program,Y,135745,U
+0105D,"Drug Interdiction and Counter-Drug Activities, Defense",DEPS,03,National Guard Counter-Drug Program,10,Defense Account,030,3FU1,National Guard Counter-Drug Program,Y,117418,U
+0105D,"Drug Interdiction and Counter-Drug Activities, Defense",DEPS,04,National Guard Counter-Drug Schools,10,Defense Account,040,4FU1,National Guard Counter-Drug Schools,Y,6648,U
+0838D,"Support for International Sporting Competitions , Defense",DEFW,01,Operations Support,45,Closed Account Adjustments,100,054,"Support of International Sporting Competitions, Defense",Y,,U
+0130D,Combat and Operational Medicine Program,DHA,01,Operation and maintenance,14,Defense Health Program,010,1,In-House Care,Y,10863317,U
+0130D,Combat and Operational Medicine Program,DHA,01,Operation and maintenance,14,Defense Health Program,020,2,Private Sector Care,Y,,U
+0130D,Combat and Operational Medicine Program,DHA,01,Operation and maintenance,14,Defense Health Program,030,3,Consolidated Health Support,Y,2375175,U
+0130D,Combat and Operational Medicine Program,DHA,01,Operation and maintenance,14,Defense Health Program,040,4,Information Management,Y,2600177,U
+0130D,Combat and Operational Medicine Program,DHA,01,Operation and maintenance,14,Defense Health Program,050,5,Management Activities,Y,304382,U
+0130D,Combat and Operational Medicine Program,DHA,01,Operation and maintenance,14,Defense Health Program,060,6,Education and Training,Y,349460,U
+0130D,Combat and Operational Medicine Program,DHA,01,Operation and maintenance,14,Defense Health Program,070,7,Base Operations/Communications,Y,5601966,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",4G,Defensewide Activities,080,0601,R&D Research,Y,41924,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",4G,Defensewide Activities,090,0602,R&D Exploratry Development,Y,185153,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",4G,Defensewide Activities,100,0603,R&D Advanced Development,Y,361241,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",4G,Defensewide Activities,110,0604,R&D Demonstration/Validation,Y,186018,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",4G,Defensewide Activities,120,0605,R&D Engineering Development,Y,124662,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",4G,Defensewide Activities,130,0606,R&D Management and Support,Y,100912,U
+0130D,Combat and Operational Medicine Program,DHA,02,"Research, Development, Test, and Evaluation",4G,Defensewide Activities,140,0607,R&D Capabilities Enhancement,Y,19452,U
+0130D,Combat and Operational Medicine Program,DHA,03,Procurement,4G,Defensewide Activities,150,7720,PROC Initial Outfitting,Y,25555,U
+0130D,Combat and Operational Medicine Program,DHA,03,Procurement,4G,Defensewide Activities,160,7721,PROC Replacement & Modernization,Y,231382,U
+0130D,Combat and Operational Medicine Program,DHA,03,Procurement,4G,Defensewide Activities,170,7746,PROC Joint Operational Medicine Information System,Y,31203,U
+0130D,Combat and Operational Medicine Program,DHA,03,Procurement,4G,Defensewide Activities,180,7759,PROC Military Health System - Desktop to Datacenter,Y,78588,U
+0130D,Combat and Operational Medicine Program,DHA,03,Procurement,4G,Defensewide Activities,190,7787,PROC DoD Healthcare Management System Modernization,Y,,U
+0810D,"Environmental Restoration, Defense",DEFW,04,Defense-wide,45,Closed Account Adjustments,080,045G,"Environmental Restoration, Defense",Y,8957,U
+0146D,Private Sector Care Program,DHA,01,Operation and maintenance,14,Defense Health Program,010,2,Private Sector Care,Y,22175472,U
+0811D,"Environmental Restoration, Formerly Used Defense Sites",DEFW,05,DEFENSE-WIDE,45,Closed Account Adjustments,090,047G,Environmental Restoration Formerly Used Sites,Y,238927,U
+0819D,"Overseas Humanitarian, Disaster, and Civic Aid",DSCA,01,Humanitarian assistance,4G,Defensewide Activities,010,4GTD,"Overseas Humanitarian, Disaster and Civic Aid",Y,78187,U
+0134D,Cooperative Threat Reduction Account,DTRA,01,FSU Threat Reduction,1P,Defensewide Activities,010,1PL3,Cooperative Threat Reduction,Y,221332,U
+0111D,Department of Defense Acquisition Workforce Development Fund,DAU,01,Acquisition workforce development,1Q,Acq Workforce Dev Fd,010,012,Acq Workforce Dev Fd,Y,37478,U
+5188D,Disposal of Department of Defense Real Property,A,10,Concept Obligations,22,Disposal of DoD Real Property,130,120,Disposal of DoW Real Property,N,4034,U
+5188D,Disposal of Department of Defense Real Property,N,10,Concept Obligations,22,Disposal of DoD Real Property,140,130,Disposal of DoW Real Property,N,,U
+5188D,Disposal of Department of Defense Real Property,F,10,Concept Obligations,22,Disposal of DoD Real Property,150,110,Disposal of DoW Real Property,N,3765,U
+5189D,Lease of Department of Defense Real Property,A,10,Concept Obligations,25,Lease of DoD Real Property,160,150,Lease of DoW Real Property,N,16454,U
+5189D,Lease of Department of Defense Real Property,N,10,Concept Obligations,25,Lease of DoD Real Property,170,160,Lease of DoW Real Property,N,8304,U
+5189D,Lease of Department of Defense Real Property,F,10,Concept Obligations,25,Lease of DoD Real Property,180,140,Lease of DoW Real Property,N,12462,U

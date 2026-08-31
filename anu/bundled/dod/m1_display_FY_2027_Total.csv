@@ -1,0 +1,422 @@
+Account,Account Title,Organization,Budget Activity,Budget Activity Title,BSA,Budget SubActivity (BSA) Title,Add/Non-Add,Include In TOA,FY 2027 Total,Classification
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,005,Basic Pay,Add,Y,10204460,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,010,Retired Pay Accrual,Add,Y,2068528,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,011,Thrift Savings Plan Matching Contributions,Add,Y,211328,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,025,Basic Allowance for Housing,Add,Y,3115609,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,030,Basic Allowance for Subsistence,Add,Y,389987,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,035,Incentive Pays,Add,Y,85168,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,040,Special Pays,Add,Y,489448,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,045,Allowances,Add,Y,207147,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,050,Separation Pay,Add,Y,61367,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,055,Social Security Tax,Add,Y,779799,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,999,Undistributed,Add,Y,0,U
+2010A,"Military Personnel, Army",A,01,Pay and Allowances of Officers,999,Classified Programs,Add,Y,0,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,060,Basic Pay,Add,Y,19513776,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,065,Retired Pay Accrual,Add,Y,3946722,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,066,Thrift Savings Plan Matching Contributions,Add,Y,441993,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,080,Basic Allowance for Housing,Add,Y,6460418,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,085,Incentive Pays,Add,Y,82284,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,090,Special Pays,Add,Y,1019394,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,095,Allowances,Add,Y,900501,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,100,Separation Pay,Add,Y,288054,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,105,Social Security Tax,Add,Y,1492811,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,115,Basic Allowance for Subsistence,Add,Y,1653461,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,120,Subsistence-In-Kind,Add,Y,1183640,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,999,Classified Programs,Add,Y,0,U
+2010A,"Military Personnel, Army",A,02,Pay and allowances of enlisted personnel,999,Undistributed,Add,Y,0,U
+2010A,"Military Personnel, Army",A,03,Pay and Allowances of Cadets,110,Academy Cadets,Add,Y,121063,U
+2010A,"Military Personnel, Army",A,03,Pay and Allowances of Cadets,999,Undistributed,Add,Y,0,U
+2010A,"Military Personnel, Army",A,04,Subsistence of Enlisted Personnel,115,Basic Allowance for Subsistence,Add,Y,,U
+2010A,"Military Personnel, Army",A,04,Subsistence of Enlisted Personnel,120,Subsistence-In-Kind,Add,Y,,U
+2010A,"Military Personnel, Army",A,04,Subsistence of Enlisted Personnel,999,Undistributed,Add,Y,,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,125,Accession Travel,Add,Y,188116,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,130,Training Travel,Add,Y,124009,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,135,Operational Travel,Add,Y,544183,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,140,Rotational Travel,Add,Y,809129,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,145,Separation Travel,Add,Y,258703,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,150,Travel of Organized Units,Add,Y,221,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,155,Non-Temporary Storage,Add,Y,16994,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,160,Temporary Lodging Expense,Add,Y,51035,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,999,Undistributed,Add,Y,0,U
+2010A,"Military Personnel, Army",A,05,Permanent change of station travel,999,Classified Programs,Add,Y,0,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,170,Apprehension of Military Deserters,Add,Y,113,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,175,Interest on Uniformed Services Savings,Add,Y,1595,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,180,Death Gratuities,Add,Y,39300,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,185,Unemployment Benefits,Add,Y,63148,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,200,Adoption Expenses,Add,Y,355,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,210,Transportation Subsidy,Add,Y,7933,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,215,Partial Dislocation Allowance,Add,Y,561,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,216,SGLI Extra Hazard Payments,Add,Y,3407,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,217,Reserve Officers Training Corps (ROTC),Add,Y,79963,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,218,Junior ROTC,Add,Y,32501,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,219,Traumatic Injury Protection Coverage (T-SGLI),Add,Y,300,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,999,Undistributed,Add,Y,0,U
+2010A,"Military Personnel, Army",A,06,Other military personnel costs,999,Classified Programs,Add,Y,0,U
+2010A,"Military Personnel, Army",A,20,Undistributed,020,Undistributed,Add,Y,0,U
+2010A,"Military Personnel, Army",A,20,Undistributed,999,Classified Programs,Add,Y,0,U
+2010A,"Military Personnel, Army",A,,Less Reimbursables,999,Classified Programs,Add,Y,0,U
+2010A,"Military Personnel, Army",A,,Less Reimbursables,,Less Reimbursables,Add,N,-370554,U
+1004A,"Medicare-Eligible Retiree Health Fund Contribution, Army",A,01,Health care contribution - Officers,300,"Military Personnel, Army",Add,Y,796762,U
+1004A,"Medicare-Eligible Retiree Health Fund Contribution, Army",A,01,Health care contribution - Officers,999,Classified Programs,Add,Y,0,U
+1004A,"Medicare-Eligible Retiree Health Fund Contribution, Army",A,01,Health care contribution - Officers,999,Undistributed,Add,Y,0,U
+1004A,"Medicare-Eligible Retiree Health Fund Contribution, Army",A,02,Health care contribution - Enlisted,300,"Military Personnel, Army",Add,Y,3175399,U
+1004A,"Medicare-Eligible Retiree Health Fund Contribution, Army",A,02,Health care contribution - Enlisted,999,Classified Programs,Add,Y,0,U
+1004A,"Medicare-Eligible Retiree Health Fund Contribution, Army",A,02,Health care contribution - Enlisted,999,Undistributed,Add,Y,0,U
+1004A,"Medicare-Eligible Retiree Health Fund Contribution, Army",A,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+1004A,"Medicare-Eligible Retiree Health Fund Contribution, Army",A,20,UNDISTRIBUTED,999,Undistributed,Add,Y,,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,010,Pay Group A Training  (15 Days & Drills 24/48),Add,Y,1793603,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,020,Pay Group B Training  (Backfill For Active Duty),Add,Y,57278,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,030,Pay Group F Training  (Recruits),Add,Y,271051,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,040,Pay Group P Training  (Pipeline Recruits),Add,Y,12422,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,060,Mobilization Training,Add,Y,2516,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,070,School Training,Add,Y,223038,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,080,Special Training,Add,Y,360958,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,090,Administration and Support,Add,Y,3043171,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,094,Thrift Savings Plan Matching Contributions,Add,Y,32623,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,100,Education Benefits,Add,Y,52746,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,120,Health Profession Scholarship,Add,Y,84372,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,130,Other Programs (Admin & Support),Add,Y,69411,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,999,Classified Programs,Add,Y,0,U
+2070A,"Reserve Personnel, Army",A,01,Reserve component training and support,999,Undistributed,Add,Y,0,U
+2070A,"Reserve Personnel, Army",A,20,Undistributed,020,Undistributed,Add,Y,0,U
+2070A,"Reserve Personnel, Army",A,20,Undistributed,999,Classified Programs,Add,Y,0,U
+1005A,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., Army",A,01,Health care contribution - Reserve component,300,"Reserve Personnel, Army",Add,Y,639807,U
+1005A,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., Army",A,01,Health care contribution - Reserve component,999,Undistributed,Add,Y,0,U
+1005A,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., Army",A,01,Health care contribution - Reserve component,999,Classified Programs,Add,Y,0,U
+1005A,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., Army",A,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,010,Pay Group A Training  (15 Days & Drills 24/48),Add,Y,3287246,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,030,Pay Group F Training  (Recruits),Add,Y,763597,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,040,Pay Group P Training  (Pipeline Recruits),Add,Y,73499,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,070,School Training,Add,Y,561535,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,080,Special Training,Add,Y,1438197,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,090,Administration and Support,Add,Y,5156800,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,094,Thrift Savings Plan Matching Contributions,Add,Y,110414,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,100,Education Benefits,Add,Y,163837,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,999,Undistributed,Add,Y,0,U
+2060A,"National Guard Personnel, Army",A,01,Reserve Component Training and Support,999,Classified Programs,Add,Y,0,U
+2060A,"National Guard Personnel, Army",A,20,Undistributed,020,Undistributed,Add,Y,0,U
+2060A,"National Guard Personnel, Army",A,20,Undistributed,999,Classified Programs,Add,Y,0,U
+1006A,"Medicare-Eligible Retiree Health Fund Contribution, Guard Pers., Army",A,01,Health care contribution - Reserve component,300,"National Guard Personnel, Army",Add,Y,1239331,U
+1006A,"Medicare-Eligible Retiree Health Fund Contribution, Guard Pers., Army",A,01,Health care contribution - Reserve component,999,Undistributed,Add,Y,0,U
+1006A,"Medicare-Eligible Retiree Health Fund Contribution, Guard Pers., Army",A,01,Health care contribution - Reserve component,999,Classified Programs,Add,Y,0,U
+1006A,"Medicare-Eligible Retiree Health Fund Contribution, Guard Pers., Army",A,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,005,Basic Pay,Add,Y,6259766,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,010,Retired Pay Accrual,Add,Y,1262936,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,011,Thrift Savings Plan Matching Contributions,Add,Y,102721,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,025,Basic Allowance for Housing,Add,Y,2262853,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,030,Basic Allowance for Subsistence,Add,Y,235281,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,035,Incentive Pays,Add,Y,205890,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,040,Special Pays,Add,Y,579739,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,045,Allowances,Add,Y,111191,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,050,Separation Pay,Add,Y,44472,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,055,Social Security Tax,Add,Y,478625,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,999,Undistributed,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,01,Pay and allowances of officers,999,Classified Programs,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,060,Basic Pay,Add,Y,14792099,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,065,Retired Pay Accrual,Add,Y,2949427,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,066,Thrift Savings Plan Matching Contributions,Add,Y,287798,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,080,Basic Allowance for Housing,Add,Y,7560251,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,085,Incentive Pays,Add,Y,119410,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,090,Special Pays,Add,Y,1655015,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,095,Allowances,Add,Y,543268,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,100,Separation Pay,Add,Y,134011,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,105,Social Security Tax,Add,Y,1117889,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,115,Basic Allowance for Subsistence,Add,Y,1155630,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,120,Subsistence-In-Kind,Add,Y,637076,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,121,Family Subsistence Supplemental Allowance,Add,Y,5,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,999,Undistributed,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,02,Pay and allowances of enlisted personnel,999,Classified Programs,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,03,Pay and Allowances of Cadets,110,Midshipmen,Add,Y,125114,U
+1453N,"Military Personnel, Navy",N,03,Pay and Allowances of Cadets,999,Undistributed,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,04,Subsistence of enlisted personnel,115,Basic Allowance for Subsistence,Add,Y,,U
+1453N,"Military Personnel, Navy",N,04,Subsistence of enlisted personnel,120,Subsistence-In-Kind,Add,Y,,U
+1453N,"Military Personnel, Navy",N,04,Subsistence of enlisted personnel,121,Family Subsistence Supplemental Allowance,Add,Y,,U
+1453N,"Military Personnel, Navy",N,04,Subsistence of enlisted personnel,999,Undistributed,Add,Y,,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,125,Accession Travel,Add,Y,130434,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,130,Training Travel,Add,Y,185723,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,135,Operational Travel,Add,Y,413861,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,140,Rotational Travel,Add,Y,197681,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,145,Separation Travel,Add,Y,165335,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,150,Travel of Organized Units,Add,Y,54881,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,155,Non-Temporary Storage,Add,Y,16728,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,160,Temporary Lodging Expense,Add,Y,15072,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,999,Classified Programs,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,05,Permanent change of station travel,999,Undistributed,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,170,Apprehension of Military Deserters,Add,Y,78,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,175,Interest on Uniformed Services Savings,Add,Y,374,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,180,Death Gratuities,Add,Y,24800,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,185,Unemployment Benefits,Add,Y,51488,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,195,Education Benefits,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,200,Adoption Expenses,Add,Y,109,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,210,Transportation Subsidy,Add,Y,3600,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,215,Partial Dislocation Allowance,Add,Y,68,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,216,SGLI Extra Hazard Payments,Add,Y,3961,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,217,Reserve Officers Training Corps (ROTC),Add,Y,21058,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,218,Junior ROTC,Add,Y,23644,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,999,Classified Programs,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,06,Other Military Personnel Costs,999,Undistributed,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,20,Undistributed,020,Undistributed,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,20,Undistributed,999,Classified Programs,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,,Less Reimbursables,999,Classified Programs,Add,Y,0,U
+1453N,"Military Personnel, Navy",N,,Less Reimbursables,,Less Reimbursables,Add,N,-474127,U
+1000N,"Medicare-Eligible Retiree Health Fund Contribution, Navy",N,01,Health care contribution - Officers,300,Navy,Add,Y,494874,U
+1000N,"Medicare-Eligible Retiree Health Fund Contribution, Navy",N,01,Health care contribution - Officers,999,Classified Programs,Add,Y,0,U
+1000N,"Medicare-Eligible Retiree Health Fund Contribution, Navy",N,01,Health care contribution - Officers,999,Undistributed,Add,Y,0,U
+1000N,"Medicare-Eligible Retiree Health Fund Contribution, Navy",N,02,Health care contribution - Enlisted,300,Navy,Add,Y,2527902,U
+1000N,"Medicare-Eligible Retiree Health Fund Contribution, Navy",N,02,Health care contribution - Enlisted,999,Classified Programs,Add,Y,0,U
+1000N,"Medicare-Eligible Retiree Health Fund Contribution, Navy",N,02,Health care contribution - Enlisted,999,Undistributed,Add,Y,0,U
+1000N,"Medicare-Eligible Retiree Health Fund Contribution, Navy",N,20,UNDISTRIBUTED,999,Undistributed,Add,Y,,U
+1000N,"Medicare-Eligible Retiree Health Fund Contribution, Navy",N,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,005,Basic Pay,Add,Y,2307802,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,010,Retired Pay Accrual,Add,Y,465499,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,011,Thrift Savings Plan Matching Contributions,Add,Y,52717,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,025,Basic Allowance for Housing,Add,Y,824916,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,030,Basic Allowance for Subsistence,Add,Y,89613,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,035,Incentive Pays,Add,Y,55550,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,040,Special Pays,Add,Y,25180,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,045,Allowances,Add,Y,37418,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,050,Separation Pay,Add,Y,19182,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,055,Social Security Tax,Add,Y,176360,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,999,Undistributed,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,01,Pay and allowances of officers,999,Classified Programs,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,060,Basic Pay,Add,Y,7075993,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,065,Retired Pay Accrual,Add,Y,1427078,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,066,Thrift Savings Plan Matching Contributions,Add,Y,172522,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,080,Basic Allowance for Housing,Add,Y,2268702,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,085,Incentive Pays,Add,Y,8911,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,090,Special Pays,Add,Y,331349,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,095,Allowances,Add,Y,322526,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,100,Separation Pay,Add,Y,96315,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,105,Social Security Tax,Add,Y,540885,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,115,Basic Allowance for Subsistence,Add,Y,537796,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,120,Subsistence-In-Kind,Add,Y,471351,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,121,Family Subsistence Supplemental Allowance,Add,Y,10,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,999,Undistributed,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,02,Pay and allowances of enlisted personnel,999,Classified Programs,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,04,Subsistence of enlisted personnel,115,Basic Allowance for Subsistence,Add,Y,,U
+1105N,"Military Personnel, Marine Corps",N,04,Subsistence of enlisted personnel,120,Subsistence-In-Kind,Add,Y,,U
+1105N,"Military Personnel, Marine Corps",N,04,Subsistence of enlisted personnel,121,Family Subsistence Supplemental Allowance,Add,Y,,U
+1105N,"Military Personnel, Marine Corps",N,04,Subsistence of enlisted personnel,999,Undistributed,Add,Y,,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,125,Accession Travel,Add,Y,69057,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,130,Training Travel,Add,Y,18510,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,135,Operational Travel,Add,Y,197363,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,140,Rotational Travel,Add,Y,117155,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,145,Separation Travel,Add,Y,104443,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,150,Travel of Organized Units,Add,Y,141,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,155,Non-Temporary Storage,Add,Y,10762,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,160,Temporary Lodging Expense,Add,Y,7736,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,165,Other,Add,Y,4616,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,999,Classified Programs,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,05,Permanent change of station travel,999,Undistributed,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,170,Apprehension of Military Deserters,Add,Y,220,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,175,Interest on Uniformed Services Savings,Add,Y,64,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,180,Death Gratuities,Add,Y,11050,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,185,Unemployment Benefits,Add,Y,11939,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,200,Adoption Expenses,Add,Y,42,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,210,Transportation Subsidy,Add,Y,1002,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,215,Partial Dislocation Allowance,Add,Y,101,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,216,SGLI Extra Hazard Payments,Add,Y,2190,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,218,Junior ROTC,Add,Y,4279,U
+1105N,"Military Personnel, Marine Corps",N,06,Other military personnel costs,999,Undistributed,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,20,Undistributed,020,Undistributed,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,20,Undistributed,999,Classified Programs,Add,Y,0,U
+1105N,"Military Personnel, Marine Corps",N,,Less Reimbursables,,Less Reimbursables,Add,N,-14860,U
+1001N,"Medicare-Eligible Retiree Health Fund Contribution, Marine Corps",N,01,Health care contribution - Officers,300,Marine Corps,Add,Y,187705,U
+1001N,"Medicare-Eligible Retiree Health Fund Contribution, Marine Corps",N,01,Health care contribution - Officers,999,Classified Programs,Add,Y,0,U
+1001N,"Medicare-Eligible Retiree Health Fund Contribution, Marine Corps",N,01,Health care contribution - Officers,999,Undistributed,Add,Y,0,U
+1001N,"Medicare-Eligible Retiree Health Fund Contribution, Marine Corps",N,02,Health care contribution - Enlisted,300,Marine Corps,Add,Y,1304380,U
+1001N,"Medicare-Eligible Retiree Health Fund Contribution, Marine Corps",N,02,Health care contribution - Enlisted,999,Classified Programs,Add,Y,0,U
+1001N,"Medicare-Eligible Retiree Health Fund Contribution, Marine Corps",N,02,Health care contribution - Enlisted,999,Undistributed,Add,Y,0,U
+1001N,"Medicare-Eligible Retiree Health Fund Contribution, Marine Corps",N,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,010,Pay Group A Training  (15 Days & Drills 24/48),Add,Y,868209,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,020,Pay Group B Training  (Backfill For Active Duty),Add,Y,8421,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,030,Pay Group F Training  (Recruits),Add,Y,44174,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,060,Mobilization Training,Add,Y,18423,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,070,School Training,Add,Y,87046,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,080,Special Training,Add,Y,155676,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,090,Administration and Support,Add,Y,1535014,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,094,Thrift Savings Plan Matching Contributions,Add,Y,14859,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,100,Education Benefits,Add,Y,224,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,120,Health Profession Scholarship,Add,Y,65637,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,999,Undistributed,Add,Y,0,U
+1405N,"Reserve Personnel, Navy",N,01,Reserve Component Training and Support,999,Classified Programs,Add,Y,0,U
+1405N,"Reserve Personnel, Navy",N,20,Undistributed,020,Undistributed,Add,Y,0,U
+1405N,"Reserve Personnel, Navy",N,20,Undistributed,999,Classified Programs,Add,Y,0,U
+1002N,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., Navy",N,01,Health care contribution - Reserve component,300,"Reserve Personnel, Navy",Add,Y,241853,U
+1002N,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., Navy",N,01,Health care contribution - Reserve component,999,Undistributed,Add,Y,0,U
+1002N,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., Navy",N,01,Health care contribution - Reserve component,999,Classified Programs,Add,Y,0,U
+1002N,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., Navy",N,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,010,Pay Group A Training  (15 Days & Drills 24/48),Add,Y,343418,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,020,Pay Group B Training  (Backfill For Active Duty),Add,Y,58285,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,030,Pay Group F Training  (Recruits),Add,Y,155546,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,060,Mobilization Training,Add,Y,1238,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,070,School Training,Add,Y,32386,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,080,Special Training,Add,Y,72247,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,090,Administration and Support,Add,Y,378439,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,094,Thrift Savings Plan Matching Contributions,Add,Y,12629,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,095,Platoon Leader Class,Add,Y,9206,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,100,Education Benefits,Add,Y,2528,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,999,Undistributed,Add,Y,0,U
+1108N,"Reserve Personnel, Marine Corps",N,01,Reserve component training and support,999,Classified Programs,Add,Y,0,U
+1108N,"Reserve Personnel, Marine Corps",N,20,Undistributed,020,Undistributed,Add,Y,0,U
+1108N,"Reserve Personnel, Marine Corps",N,20,Undistributed,999,Classified Programs,Add,Y,0,U
+1003N,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., MC",N,01,Health care contribution - Reserve component,300,"Reserve Personnel, Marine Corps",Add,Y,122767,U
+1003N,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., MC",N,01,Health care contribution - Reserve component,999,Classified Programs,Add,Y,0,U
+1003N,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., MC",N,01,Health care contribution - Reserve component,999,Undistributed,Add,Y,0,U
+1003N,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., MC",N,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,005,Basic Pay,Add,Y,7252257,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,010,Retired Pay Accrual,Add,Y,1461000,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,011,Thrift Savings Plan Matching Contributions,Add,Y,116641,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,025,Basic Allowance for Housing,Add,Y,1945058,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,030,Basic Allowance for Subsistence,Add,Y,265685,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,035,Incentive Pays,Add,Y,439648,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,040,Special Pays,Add,Y,545610,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,045,Allowances,Add,Y,126144,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,050,Separation Pay,Add,Y,49991,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,055,Social Security Tax,Add,Y,554265,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,999,Undistributed,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,01,Pay and allowances of officers,999,Classified Programs,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,060,Basic Pay,Add,Y,14044209,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,065,Retired Pay Accrual,Add,Y,2829107,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,066,Thrift Savings Plan Matching Contributions,Add,Y,274594,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,080,Basic Allowance for Housing,Add,Y,5153110,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,085,Incentive Pays,Add,Y,55720,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,090,Special Pays,Add,Y,587386,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,095,Allowances,Add,Y,735610,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,100,Separation Pay,Add,Y,100681,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,105,Social Security Tax,Add,Y,1074382,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,115,Basic Allowance for Subsistence,Add,Y,1427135,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,120,Subsistence-In-Kind,Add,Y,324915,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,999,Undistributed,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,02,Pay and allowances of enlisted personnel,999,Classified Programs,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,03,Pay and allowances of cadets,110,Academy Cadets,Add,Y,111532,U
+3500F,"Military Personnel, Air Force",F,03,Pay and allowances of cadets,999,Undistributed,Add,Y,,U
+3500F,"Military Personnel, Air Force",F,04,Subsistence of enlisted personnel,115,Basic Allowance for Subsistence,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,04,Subsistence of enlisted personnel,120,Subsistence-In-Kind,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,04,Subsistence of enlisted personnel,999,Undistributed,Add,Y,,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,125,Accession Travel,Add,Y,176227,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,130,Training Travel,Add,Y,88279,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,135,Operational Travel,Add,Y,373930,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,140,Rotational Travel,Add,Y,732255,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,145,Separation Travel,Add,Y,251919,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,150,Travel of Organized Units,Add,Y,29382,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,155,Non-Temporary Storage,Add,Y,35962,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,160,Temporary Lodging Expense,Add,Y,114929,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,165,Other,Add,Y,14361,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,999,Undistributed,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,05,Permanent Change of Station Travel,999,Classified Programs,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,170,Apprehension of Military Deserters,Add,Y,27,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,175,Interest on Uniformed Services Savings,Add,Y,413,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,180,Death Gratuities,Add,Y,20700,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,185,Unemployment Benefits,Add,Y,25287,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,200,Adoption Expenses,Add,Y,202,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,210,Transportation Subsidy,Add,Y,2960,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,215,Partial Dislocation Allowance,Add,Y,13116,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,216,SGLI Extra Hazard Payments,Add,Y,4138,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,217,Reserve Officers Training Corps (ROTC),Add,Y,33880,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,218,Junior ROTC,Add,Y,22226,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,999,Undistributed,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,06,Other Military Personnel Costs,999,Classified Programs,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,20,Undistributed,020,Undistributed,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,20,Undistributed,999,Classified Programs,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,,Less Reimbursables,999,Classified Programs,Add,Y,0,U
+3500F,"Military Personnel, Air Force",F,,Less Reimbursables,,Less Reimbursables,Add,N,-529181,U
+1007F,"Medicare-Eligible Retiree Health Fund Contribution, Air Force",F,01,Health care contribution - Officers,300,Air Force,Add,Y,538930,U
+1007F,"Medicare-Eligible Retiree Health Fund Contribution, Air Force",F,01,Health care contribution - Officers,999,Undistributed,Add,Y,0,U
+1007F,"Medicare-Eligible Retiree Health Fund Contribution, Air Force",F,01,Health care contribution - Officers,999,Classified Programs,Add,Y,0,U
+1007F,"Medicare-Eligible Retiree Health Fund Contribution, Air Force",F,02,Health care contribution - Enlisted,300,Air Force,Add,Y,2267128,U
+1007F,"Medicare-Eligible Retiree Health Fund Contribution, Air Force",F,02,Health care contribution - Enlisted,999,Undistributed,Add,Y,0,U
+1007F,"Medicare-Eligible Retiree Health Fund Contribution, Air Force",F,02,Health care contribution - Enlisted,999,Classified Programs,Add,Y,0,U
+1007F,"Medicare-Eligible Retiree Health Fund Contribution, Air Force",F,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+1007F,"Medicare-Eligible Retiree Health Fund Contribution, Air Force",F,20,UNDISTRIBUTED,999,Undistributed,Add,Y,,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,005,Basic Pay,Add,Y,613655,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,010,Retired Pay Accrual,Add,Y,123390,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,011,Thrift Savings Plan Matching Contributions,Add,Y,9118,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,025,Basic Allowance for Housing,Add,Y,221381,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,030,Basic Allowance for Subsistence,Add,Y,23030,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,035,Incentive Pays,Add,Y,88,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,040,Special Pays,Add,Y,6254,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,045,Allowances,Add,Y,5927,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,050,Separation Pay,Add,Y,3704,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,055,Social Security Tax,Add,Y,46869,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,999,Undistributed,Add,Y,0,U
+3510F,"Military Personnel, Space Force",F,01,Pay and allowances of officers,999,Classified Programs,Add,Y,0,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,060,Basic Pay,Add,Y,338225,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,065,Retired Pay Accrual,Add,Y,68155,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,066,Thrift Savings Plan Matching Contributions,Add,Y,5161,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,080,Basic Allowance for Housing,Add,Y,144715,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,085,Incentive Pays,Add,Y,25,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,090,Special Pays,Add,Y,54426,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,095,Allowances,Add,Y,16808,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,100,Separation Pay,Add,Y,2972,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,105,Social Security Tax,Add,Y,25876,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,115,Basic Allowance for Subsistence,Add,Y,35461,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,999,Undistributed,Add,Y,0,U
+3510F,"Military Personnel, Space Force",F,02,Pay and allowances of enlisted personnel,999,Classified Programs,Add,Y,0,U
+3510F,"Military Personnel, Space Force",F,04,Subsistence of enlisted personnel,115,Basic Allowance for Subsistence,Add,Y,,U
+3510F,"Military Personnel, Space Force",F,04,Subsistence of enlisted personnel,999,Undistributed,Add,Y,,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,125,Accession Travel,Add,Y,20448,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,130,Training Travel,Add,Y,7602,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,135,Operational Travel,Add,Y,22280,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,140,Rotational Travel,Add,Y,13593,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,145,Separation Travel,Add,Y,7485,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,150,Travel of Organized Units,Add,Y,291,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,155,Non-Temporary Storage,Add,Y,1892,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,160,Temporary Lodging Expense,Add,Y,4351,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,999,Undistributed,Add,Y,0,U
+3510F,"Military Personnel, Space Force",F,05,Permanent change of station travel,999,Classified Programs,Add,Y,0,U
+3510F,"Military Personnel, Space Force",F,06,Other Military Personnel Costs,180,Death Gratuities,Add,Y,500,U
+3510F,"Military Personnel, Space Force",F,06,Other Military Personnel Costs,185,Unemployment Benefits,Add,Y,610,U
+3510F,"Military Personnel, Space Force",F,06,Other Military Personnel Costs,200,Adoption Expenses,Add,Y,17,U
+3510F,"Military Personnel, Space Force",F,06,Other Military Personnel Costs,210,Transportation Subsidy,Add,Y,506,U
+3510F,"Military Personnel, Space Force",F,06,Other Military Personnel Costs,215,Partial Dislocation Allowance,Add,Y,360,U
+3510F,"Military Personnel, Space Force",F,06,Other Military Personnel Costs,216,SGLI Extra Hazard Payments,Add,Y,53,U
+3510F,"Military Personnel, Space Force",F,06,Other Military Personnel Costs,999,Classified Programs,Add,Y,0,U
+3510F,"Military Personnel, Space Force",F,06,Other Military Personnel Costs,999,Undistributed,Add,Y,,U
+3510F,"Military Personnel, Space Force",F,20,Undistributed,999,Classified Programs,Add,Y,0,U
+3510F,"Military Personnel, Space Force",F,20,Undistributed,999,Undistributed,Add,Y,0,U
+3510F,"Military Personnel, Space Force",F,,Less Reimbursables,,Less Reimbursables,Add,N,-375,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,010,Pay Group A Training  (15 Days & Drills 24/48),Add,Y,827681,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,020,Pay Group B Training  (Backfill For Active Duty),Add,Y,117117,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,030,Pay Group F Training  (Recruits),Add,Y,93365,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,040,Pay Group P Training  (Pipeline Recruits),Add,Y,4408,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,060,Mobilization Training,Add,Y,548,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,070,School Training,Add,Y,242762,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,080,Special Training,Add,Y,399711,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,090,Administration and Support,Add,Y,1053576,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,094,Thrift Savings Plan Matching Contributions,Add,Y,13769,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,100,Education Benefits,Add,Y,15473,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,120,Health Profession Scholarship,Add,Y,73620,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,130,Other Programs (Admin & Support),Add,Y,2272,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,999,Classified Programs,Add,Y,0,U
+3700F,"Reserve Personnel, Air Force",F,01,Reserve component training and support,999,Undistributed,Add,Y,0,U
+3700F,"Reserve Personnel, Air Force",F,20,Undistributed,020,Undistributed,Add,Y,0,U
+3700F,"Reserve Personnel, Air Force",F,20,Undistributed,999,Classified Programs,Add,Y,0,U
+1008F,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., AF",F,01,Health care contribution - Reserve component,300,"Reserve Personnel, Air Force",Add,Y,247016,U
+1008F,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., AF",F,01,Health care contribution - Reserve component,999,Undistributed,Add,Y,0,U
+1008F,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., AF",F,01,Health care contribution - Reserve component,999,Classified Programs,Add,Y,0,U
+1008F,"Medicare-Eligible Retiree Health Fund Contribution, Reserve Pers., AF",F,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,010,Pay Group A Training  (15 Days & Drills 24/48),Add,Y,1134143,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,030,Pay Group F Training  (Recruits),Add,Y,121533,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,040,Pay Group P Training  (Pipeline Recruits),Add,Y,8087,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,070,School Training,Add,Y,468086,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,080,Special Training,Add,Y,375044,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,090,Administration and Support,Add,Y,3758649,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,094,Thrift Savings Plan Matching Contributions,Add,Y,29037,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,100,Education Benefits,Add,Y,23896,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,999,Undistributed,Add,Y,0,U
+3850F,"National Guard Personnel, Air Force",F,01,Reserve component training and support,999,Classified Programs,Add,Y,0,U
+3850F,"National Guard Personnel, Air Force",F,20,Undistributed,020,Undistributed,Add,Y,0,U
+3850F,"National Guard Personnel, Air Force",F,20,Undistributed,999,Classified Programs,Add,Y,0,U
+1009F,"Medicare-Eligible Retiree Health Fund Contribution, Guard Pers., AF",F,01,Health care contribution - Reserve component,300,"National Guard Personnel, Air Force",Add,Y,465097,U
+1009F,"Medicare-Eligible Retiree Health Fund Contribution, Guard Pers., AF",F,01,Health care contribution - Reserve component,999,Undistributed,Add,Y,0,U
+1009F,"Medicare-Eligible Retiree Health Fund Contribution, Guard Pers., AF",F,01,Health care contribution - Reserve component,999,Classified Programs,Add,Y,0,U
+1009F,"Medicare-Eligible Retiree Health Fund Contribution, Guard Pers., AF",F,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+1010F,"Medicare-Eligible Retiree Health Fund Contribution, Space Force",F,01,Health care contribution - Officers,300,Space Force,Add,Y,46904,U
+1010F,"Medicare-Eligible Retiree Health Fund Contribution, Space Force",F,01,Health care contribution - Officers,999,Classified Programs,Add,Y,0,U
+1010F,"Medicare-Eligible Retiree Health Fund Contribution, Space Force",F,01,Health care contribution - Officers,999,Undistributed,Add,Y,0,U
+1010F,"Medicare-Eligible Retiree Health Fund Contribution, Space Force",F,02,Health care contribution - Enlisted,300,Space Force,Add,Y,53414,U
+1010F,"Medicare-Eligible Retiree Health Fund Contribution, Space Force",F,02,Health care contribution - Enlisted,999,Undistributed,Add,Y,0,U
+1010F,"Medicare-Eligible Retiree Health Fund Contribution, Space Force",F,02,Health care contribution - Enlisted,999,Classified Programs,Add,Y,0,U
+1010F,"Medicare-Eligible Retiree Health Fund Contribution, Space Force",F,20,UNDISTRIBUTED,999,Classified Programs,Add,Y,0,U
+1010F,"Medicare-Eligible Retiree Health Fund Contribution, Space Force",F,20,UNDISTRIBUTED,999,Undistributed,Add,Y,,U

@@ -1,0 +1,5 @@
+*
+!.gitignore
+!raw/.gitkeep
+!processed/.gitkeep
+!final/.gitkeep

@@ -1,0 +1,13 @@
+Account,Account Title,Organization,Budget Activity,Budget Activity Title,AG/BSA,AG/Budget SubActivity (BSA) Title,Line Number,SAG/BLI,SAG/Budget Line Item (BLI) Title,Include In TOA,FY 2027 Total,Classification
+493001A,"Working Capital Fund, Army",A,01,Industrial Operations,08,-,010,R01,Industrial Operations,Y,20563,U
+493001A,"Working Capital Fund, Army",A,04,Supply Management - Army,08,-,020,R04,Supply Management - Army,Y,,U
+493002N,"Working Capital Fund, Navy",N,08,Research and Development Activities,08,-,010,0065,Naval Surface Warfare Centers,Y,266212,U
+493003F,"Working Capital Fund, Air Force",TRANS,01,Transportation,08,-,010,ES18,Transportation,Y,,U
+493003F,"Working Capital Fund, Air Force",F,02,CSAG Supply,08,-,020,102,Critical Spares,Y,4245563,U
+493003F,"Working Capital Fund, Air Force",F,03,Supply Management,08,-,030,110,Supplies and Materials,Y,194851,U
+4555D,National Defense Stockpile Transaction Fund,DLA,01,"ACQUISITION, UPGRADE, AND RELOCATION",08,-,010,DS1,Defense Stockpile,Y,18005700,U
+493005D,"Working Capital Fund, Defense-Wide",DFAS,04,Defense Finance Operations,08,-,010,04,Defense Finance Operations - Direct,Y,273760,U
+493005D,"Working Capital Fund, Defense-Wide",DLA,06,Energy Management - Defense,1N,Working Capital Fund Support,020,010,Energy Management - Def,Y,,U
+493005D,"Working Capital Fund, Defense-Wide",DLA,08,Supply Chain Management - Defense,08,-,030,R08,Supply Chain Management - Defense,Y,748000,U
+493005D,"Working Capital Fund, Defense-Wide",DLA,21,DOD MARKET FLUCTUATION ACCOUNT (FUEL),XX,Undistributed,040,999,Undistributed,Y,1000000,U
+493004D,"Working Capital Fund, Defense Commissary Agency",DECA,02,Commissary Operations,1N,Working Capital Fund Support,010,ES12,"Working Capital Fund, DECA",Y,1501344,U

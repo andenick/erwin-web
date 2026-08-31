@@ -1,0 +1,1139 @@
+col_0,col_1,col_2,col_3,col_4,col_5,col_6,col_7,col_8,col_9,Total of Displayed Rows,col_11,col_12,20252,434157822,col_15
+Account,Account Title,Organization,Budget Activity,Budget Activity Title,Line Number,BSA,Budget SubActivity (BSA) Title,Budget Line Item,Budget Line Item (BLI) Title,Cost Type,Cost Type Title,Add/Non-Add,FY 2027 Total Quantity,FY 2027 Total Amount,Classification
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,1,10,Fixed Wing,9670A00005,MQ-1 UAV,A,Weapon System Cost,Add,,,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,2,10,Fixed Wing,9672A00510,Future UAS Family,A,Weapon System Cost,Add,,,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,3,10,Fixed Wing,9678A12500,SMALL UNMANNED AIRCRAFT SYSTEMS,A,Weapon System Cost,Add,,291472,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,4,10,Fixed Wing,9681A14000,UNMANNED AIRCRAFT SYSTEMS (UAS),A,Weapon System Cost,Add,,52398,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,5,10,Fixed Wing,9697A12400,"HADES PLATFORM, PAYLOADS/PED, AND INTEGRATION",A,Weapon System Cost,Add,,227569,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,6,20,Rotary,4742A05001,UH-72 LAKOTA LIGHT UTILITY HELICOPTER,A,Weapon System Cost,Add,,,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,7,20,Rotary,5757A05111,AH-64 Apache Block IIIA Reman,A,Weapon System Cost,Add,,1552,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,7,20,Rotary,5757A05111,AH-64 Apache Block IIIA Reman,B,Less: Advance Procurement (PY),Add,,,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,9,20,Rotary,6761A12000,Future Vertical Lift Family of Systems,C,Advance Procurement (CY),Add,,127217,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,9,20,Rotary,6761A12000,Future Vertical Lift Family of Systems,C,C (FY 2027 for FY 2028) (M),Non-Add,,127217,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,10,20,Rotary,6771AA0005,UH-60 Blackhawk M Model (MYP),A,Weapon System Cost,Add,1,104257,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,10,20,Rotary,6771AA0005,UH-60 Blackhawk M Model (MYP),B,Less: Advance Procurement (PY),Add,,-65000,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,11,20,Rotary,6771AA0005,UH-60 Blackhawk M Model (MYP),C,Advance Procurement (CY),Add,,,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,11,20,Rotary,6771AA0005,UH-60 Blackhawk M Model (MYP),C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,11,20,Rotary,6771AA0005,UH-60 Blackhawk M Model (MYP),C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,12,20,Rotary,6775A05101,CH-47 Helicopter,A,Weapon System Cost,Add,5,272066,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,12,20,Rotary,6775A05101,CH-47 Helicopter,B,Less: Advance Procurement (PY),Add,,-61421,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,13,20,Rotary,6775A05101,CH-47 Helicopter,C,Advance Procurement (CY),Add,,,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,13,20,Rotary,6775A05101,CH-47 Helicopter,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+2031A,"Aircraft Procurement, Army",A,01,Aircraft,14,20,Rotary,9990A19900,Spectrum Army SUAS,A,Weapon System Cost,Add,,,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,15,10,Modification of Aircraft,0023A01001,MQ-1 PAYLOAD,A,Weapon System Cost,Add,,53190,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,16,10,Modification of Aircraft,0756AA6601,Gray Eagle Mods2,A,Weapon System Cost,Add,,2556,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,17,10,Modification of Aircraft,2706AA6605,AH-64 MODS,A,Weapon System Cost,Add,,251645,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,18,10,Modification of Aircraft,2724A12700,SCALABLE CONTROL INTERFACE (SCI),A,Weapon System Cost,Add,,2061,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,19,10,Modification of Aircraft,3264AA0252,CH-47 Cargo Helicopter Mods (MYP),A,Weapon System Cost,Add,,108408,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,20,10,Modification of Aircraft,6949AA0480,Utility Helicopter Mods,A,Weapon System Cost,Add,,120013,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,21,10,Modification of Aircraft,8658AA0712,Network And Mission Plan,A,Weapon System Cost,Add,,29235,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,22,10,Modification of Aircraft,8659AA0723,"Comms, Nav Surveillance",A,Weapon System Cost,Add,,14384,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,23,10,Modification of Aircraft,8660A00713,Degraded Visual Environment,A,Weapon System Cost,Add,,,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,24,10,Modification of Aircraft,8662A01006,Aviation ASSURED PNT,A,Weapon System Cost,Add,,55055,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,25,10,Modification of Aircraft,8859AA0711,GATM Rollup,A,Weapon System Cost,Add,,,U
+2031A,"Aircraft Procurement, Army",A,02,Modification of aircraft,26,10,Modification of Aircraft,9556A01002,UAS MODS,A,Weapon System Cost,Add,,,U
+2031A,"Aircraft Procurement, Army",A,04,Support equipment and facilities,27,10,Ground Support Avionics,3632AZ3504,Aircraft Survivability Equipment,A,Weapon System Cost,Add,,125050,U
+2031A,"Aircraft Procurement, Army",A,04,Support equipment and facilities,28,10,Ground Support Avionics,5397AZ3517,CMWS,A,Weapon System Cost,Add,,21511,U
+2031A,"Aircraft Procurement, Army",A,04,Support equipment and facilities,29,10,Ground Support Avionics,5399AZ3537,Common Infrared Countermeasures (CIRCM),A,Weapon System Cost,Add,36,140636,U
+2031A,"Aircraft Procurement, Army",A,04,Support equipment and facilities,30,30,Other Support,5212AZ3100,Common Ground Equipment,A,Weapon System Cost,Add,,29778,U
+2031A,"Aircraft Procurement, Army",A,04,Support equipment and facilities,31,30,Other Support,6380AZ3110,Aircrew Integrated Systems,A,Weapon System Cost,Add,,15229,U
+2031A,"Aircraft Procurement, Army",A,04,Support equipment and facilities,32,30,Other Support,6818AA0050,Air Traffic Control,A,Weapon System Cost,Add,,11044,U
+2031A,"Aircraft Procurement, Army",A,04,Support equipment and facilities,33,30,Other Support,9154A50100,"Launcher, 2.75 Rocket",A,Weapon System Cost,Add,,3864,U
+2031A,"Aircraft Procurement, Army",A,04,Support equipment and facilities,34,30,Other Support,9157J01200,Launcher Guided Missile: Longbow Hellfire XM2,A,Weapon System Cost,Add,,,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,1,10,Surface-to-Air Missile System,7265C12000,Lower Tier Air and Missile Defense (AMD)  Sen,A,Weapon System Cost,Add,,2036358,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,2,10,Surface-to-Air Missile System,8046C20200,TERMINAL HIGH ALTITUDE AREA DEFENSE (THAAD),A,Weapon System Cost,Add,857,11435205,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,3,10,Surface-to-Air Missile System,8082C14300,M-SHORAD - Procurement,A,Weapon System Cost,Add,14,712690,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,4,10,Surface-to-Air Missile System,8260C53101,MSE Missile,A,Weapon System Cost,Add,2798,12229447,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,4,10,Surface-to-Air Missile System,8260C53101,MSE Missile,B,Less: Advance Procurement (PY),Add,,,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,5,10,Surface-to-Air Missile System,8540C29600,PRECISION STRIKE MISSILE (PRSM),A,Weapon System Cost,Add,1134,1918526,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,6,10,Surface-to-Air Missile System,8930C61001,INDIRECT FIRE PROTECTION CAPABILITY INC 2-I,A,Weapon System Cost,Add,,1626004,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,7,10,Surface-to-Air Missile System,9214C81200,MID-RANGE CAPABILITY (MRC),A,Weapon System Cost,Add,,2701633,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,8,10,Surface-to-Air Missile System,9216C82200,COUNTER SMALL UNMANNED AERIAL SYSTEM INTERCEP,A,Weapon System Cost,Add,,,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,9,20,Air-To-Surface Missile System,2605C70302,Joint Air-to-Ground MSLS (JAGM),A,Weapon System Cost,Add,269,104059,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,11,20,Air-To-Surface Missile System,2611C72100,LONG-RANGE HYPERSONIC WEAPON,A,Weapon System Cost,Add,,301777,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,12,30,Anti-Tank/Assault Missile Sys,0648CC0007,Javelin (AAWS-M) System Summary,A,Weapon System Cost,Add,1316,417031,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,13,30,Anti-Tank/Assault Missile Sys,2104C59300,TOW 2 System Summary,A,Weapon System Cost,Add,,,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,14,30,Anti-Tank/Assault Missile Sys,6005C64400,Guided MLRS Rocket (GMLRS),A,Weapon System Cost,Add,0,1058093,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,14,30,Anti-Tank/Assault Missile Sys,6005C64400,Guided MLRS Rocket (GMLRS),B,Less: Advance Procurement (PY),Add,,-43156,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,15,30,Anti-Tank/Assault Missile Sys,6005C64400,Guided MLRS Rocket (GMLRS),C,Advance Procurement (CY),Add,,49106,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,15,30,Anti-Tank/Assault Missile Sys,6005C64400,Guided MLRS Rocket (GMLRS),C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,15,30,Anti-Tank/Assault Missile Sys,6005C64400,Guided MLRS Rocket (GMLRS),C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,15,30,Anti-Tank/Assault Missile Sys,6005C64400,Guided MLRS Rocket (GMLRS),C,C (FY 2027 for FY 2028) (M),Non-Add,,49106,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,16,30,Anti-Tank/Assault Missile Sys,6060C65405,MLRS Reduced Range Practice Rockets (RRPR),A,Weapon System Cost,Add,600,7412,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,17,30,Anti-Tank/Assault Missile Sys,6200C02901,High Mobility Artillery Rocket System (HIMARS,A,Weapon System Cost,Add,96,745682,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,18,30,Anti-Tank/Assault Missile Sys,6472C98510,ARMY TACTICAL MSL SYS (ATACMS) - SYS SUM,A,Weapon System Cost,Add,,,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,19,30,Anti-Tank/Assault Missile Sys,6870C88001,LETHAL MINIATURE AERIAL MISSILE SYSTEM (LMAMS,A,Weapon System Cost,Add,,,U
+2032A,"Missile Procurement, Army",A,02,Other missiles,20,30,Anti-Tank/Assault Missile Sys,6872C91500,FAMILY OF LOW ALTITUDE UNMANNED SYSTEMS,A,Weapon System Cost,Add,,139191,U
+2032A,"Missile Procurement, Army",A,03,Modification of missiles,21,10,Modifications,0962C50700,Patriot Mods,A,Weapon System Cost,Add,,796837,U
+2032A,"Missile Procurement, Army",A,03,Modification of missiles,22,10,Modifications,2684C20000,Stinger Mods,A,Weapon System Cost,Add,,10786,U
+2032A,"Missile Procurement, Army",A,03,Modification of missiles,23,10,Modifications,2690CE8710,AVENGER MODS,A,Weapon System Cost,Add,,6823,U
+2032A,"Missile Procurement, Army",A,03,Modification of missiles,24,10,Modifications,6552C67500,MLRS Mods,A,Weapon System Cost,Add,,289496,U
+2032A,"Missile Procurement, Army",A,03,Modification of missiles,25,10,Modifications,6580C67501,HIMARS Modifications,A,Weapon System Cost,Add,,54363,U
+2032A,"Missile Procurement, Army",A,04,Spares and repair parts,26,10,Spares and Repair Parts,1242CA0250,Spares And Repair Parts,A,Weapon System Cost,Add,,6698,U
+2032A,"Missile Procurement, Army",A,05,Support equipment and facilities,27,10,Support Equipment & Facilities,1242C93000,Air Defense Targets,A,Weapon System Cost,Add,,9613,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,1,10,Tracked Combat Vehicles,2944G80819,Armored Multi Purpose Vehicle (AMPV),A,Weapon System Cost,Add,196,1150759,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,3,10,Tracked Combat Vehicles,4872G84900,ASSAULT BREACHER VEHICLE (ABV),A,Weapon System Cost,Add,,17807,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,4,10,Tracked Combat Vehicles,7181G80820,M10 BOOKER,A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,5,10,Tracked Combat Vehicles,7241G86000,XM30 MECHANIZED INFANTRY COMBAT VEHICLE (MICV,A,Weapon System Cost,Add,19,546990,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,6,20,Modification of Tracked Combat Vehicles,0230GM0100,Stryker (Mod),A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,7,20,Modification of Tracked Combat Vehicles,0363G85200,Stryker Upgrade,A,Weapon System Cost,Add,,45725,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,8,20,Modification of Tracked Combat Vehicles,1382GZ3300,BRADLEY FIRE SUPPORT TEAM (BFIST) VEHICLE,A,Weapon System Cost,Add,,4863,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,9,20,Modification of Tracked Combat Vehicles,1678GZ2400,Bradley Program (MOD),A,Weapon System Cost,Add,,161979,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,10,20,Modification of Tracked Combat Vehicles,2072GA0400,M109 FOV Modifications,A,Weapon System Cost,Add,,74070,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,11,20,Modification of Tracked Combat Vehicles,2073GZ0410,Paladin Integrated Management (PIM),A,Weapon System Cost,Add,0,84193,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,12,20,Modification of Tracked Combat Vehicles,3700GA0570,IMPROVED RECOVERY VEHICLE (M88 HERCULES),A,Weapon System Cost,Add,10,106036,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,13,20,Modification of Tracked Combat Vehicles,5225GZ3001,Joint Assault Bridge,A,Weapon System Cost,Add,18,163354,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,14,20,Modification of Tracked Combat Vehicles,6500GA0750,Abrams Upgrade Program,A,Weapon System Cost,Add,22,654969,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,14,20,Modification of Tracked Combat Vehicles,6500GA0750,Abrams Upgrade Program,B,Less: Advance Procurement (PY),Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,01,Tracked combat vehicles,15,20,Modification of Tracked Combat Vehicles,6652GM1900,VEHICLE PROTECTION SYSTEMS (VPS),A,Weapon System Cost,Add,,16134,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,16,10,Weapons & Other Combat Vehicles,0418GN0003,Personal Defense Weapon (Roll),A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,17,10,Weapons & Other Combat Vehicles,2472G13000,M240 Medium Machine Gun (7.62mm),A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,18,10,Weapons & Other Combat Vehicles,5000GB2000,"Machine Gun, Cal .50 M2 Roll",A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,19,10,Weapons & Other Combat Vehicles,6580G02200,Mortar Systems,A,Weapon System Cost,Add,,3575,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,20,10,Weapons & Other Combat Vehicles,6659G08100,LOCATION & AZIMUTH DETERMINATION SYSTEM (LADS,A,Weapon System Cost,Add,,10420,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,21,10,Weapons & Other Combat Vehicles,8181G01501,XM320 Grenade Launcher Module (GLM),A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,22,10,Weapons & Other Combat Vehicles,8190G01506,Precision Sniper Rifle,A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,23,10,Weapons & Other Combat Vehicles,8201G13501,Carbine,A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,24,10,Weapons & Other Combat Vehicles,8205G14510,Next Generation Squad Weapon,A,Weapon System Cost,Add,,372641,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,25,10,Weapons & Other Combat Vehicles,8310G04700,Common Remotely Operated Weapons Station,A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,26,10,Weapons & Other Combat Vehicles,8635G15325,Handgun,A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,27,20,Mod of Weapons and Other Combat Veh,3000GB3000,MK-19 Grenade Machine Gun MODS,A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,28,20,Mod of Weapons and Other Combat Veh,3005GZ1700,M777 Mods,A,Weapon System Cost,Add,,1569,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,29,20,Mod of Weapons and Other Combat Veh,3181GZ1500,Sniper Rifles Modifications,A,Weapon System Cost,Add,,,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,30,20,Mod of Weapons and Other Combat Veh,3640GC0401,M119 Modifications,A,Weapon System Cost,Add,,4453,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,31,30,Support Equipment & Facilities,1862GL3200,Items Less Than $5.0m (WOCV-WTCV),A,Weapon System Cost,Add,,512,U
+2033A,"Procurement of Weapons and Tracked Combat Vehicles, Army",A,02,Weapons and other combat vehicles,32,30,Support Equipment & Facilities,3270GC0050,Production Base Support (WOCV-WTCV),A,Weapon System Cost,Add,,308110,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,1,30,Small/Medium Cal Ammunition,0132E00700,"CTG, 5.56MM, All Types",A,Weapon System Cost,Add,,114418,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,2,30,Small/Medium Cal Ammunition,0612E02000,"CTG, 7.62MM, All Types",A,Weapon System Cost,Add,,41356,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,3,30,Small/Medium Cal Ammunition,1065E06001,NEXT GENERATION SQUAD WEAPON AMMUNITION,A,Weapon System Cost,Add,,536695,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,4,30,Small/Medium Cal Ammunition,1450EA3000,"CTG, Handgun, All Types",A,Weapon System Cost,Add,,6719,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,5,30,Small/Medium Cal Ammunition,1722E08000,"CTG, .50 Cal, All Types",A,Weapon System Cost,Add,,50861,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,6,30,Small/Medium Cal Ammunition,2382E08900,"CTG, 20mm, All Types",A,Weapon System Cost,Add,,9427,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,7,30,Small/Medium Cal Ammunition,2650E08200,"CTG, 25mm, All Types",A,Weapon System Cost,Add,,34038,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,8,30,Small/Medium Cal Ammunition,2938ER8120,"CTG, 30mm, All Types",A,Weapon System Cost,Add,,164116,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,9,30,Small/Medium Cal Ammunition,3222ER8001,"CTG, 40mm, All Types",A,Weapon System Cost,Add,,146105,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,10,30,Small/Medium Cal Ammunition,8030E80010,"CTG, 50MM, All Types",A,Weapon System Cost,Add,,58221,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,11,33,Mortar Ammunition,0050E89600,"60MM Mortar, All Types",A,Weapon System Cost,Add,,67727,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,12,33,Mortar Ammunition,3584E76000,"81MM Mortar, All Types",A,Weapon System Cost,Add,,123745,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,13,33,Mortar Ammunition,6780E25500,"120MM Mortar, All Types",A,Weapon System Cost,Add,,192826,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,14,35,Tank Ammunition,1120E22203,"Cartridges, Tank, 105MM And 120MM, All Types",A,Weapon System Cost,Add,,421735,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,15,37,Artillery Ammunition,0530E15101,"Artillery Cartridges, 75MM & 105MM, All Types",A,Weapon System Cost,Add,,48841,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,16,37,Artillery Ammunition,3102E89500,"ARTILLERY PROJECTILE, 155MM, All Types",A,Weapon System Cost,Add,,120703,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,17,37,Artillery Ammunition,6635F90100,PRECISION ARTILLERY MUNITIONS,A,Weapon System Cost,Add,,,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,18,37,Artillery Ammunition,8750E27501,"Artillery Propellants, Fuzes and Primers, All",A,Weapon System Cost,Add,,431328,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,19,43,Mines,0442EA0800,"Mines & Clearing Charges, All Types",A,Weapon System Cost,Add,,47012,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,20,43,Mines,0612E76740,Close Terrain Shaping Obstacle,A,Weapon System Cost,Add,,,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,21,43,Mines,7920E72501,"MINE, AT, VOLCANO, All Types",A,Weapon System Cost,Add,,4026,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,22,45,Rockets,2348EA4000,"Shoulder Launched Munitions, All Types",A,Weapon System Cost,Add,,50235,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,23,45,Rockets,3246E37300,"Rocket, Hydra 70, All Types",A,Weapon System Cost,Add,,92772,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,24,47,Other Ammunition,2420E61000,"CAD/PAD, All Types",A,Weapon System Cost,Add,,11615,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,25,47,Other Ammunition,2790E55400,"Demolition Munitions, All Types",A,Weapon System Cost,Add,,21691,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,26,47,Other Ammunition,4582E34000,"Grenades, All Types",A,Weapon System Cost,Add,,66845,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,27,47,Other Ammunition,6038E46900,"Signals, All Types",A,Weapon System Cost,Add,,44927,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,28,47,Other Ammunition,8278E51200,"Simulators, All Types",A,Weapon System Cost,Add,,11508,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,29,47,Other Ammunition,9847E97900,REACTIVE ARMOR TILES,A,Weapon System Cost,Add,,,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,30,50,Miscellaneous,0684EB0016,"Ammo Components, All Types",A,Weapon System Cost,Add,,4109,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,31,50,Miscellaneous,2624EA0055,Items Less Than $5 Million (AMMO),A,Weapon System Cost,Add,,16290,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,32,50,Miscellaneous,4370EA0575,Ammunition Peculiar Equipment,A,Weapon System Cost,Add,,14007,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,33,50,Miscellaneous,4758EA0550,First Destination Transportation (AMMO),A,Weapon System Cost,Add,,18712,U
+2034A,"Procurement of Ammunition, Army",A,01,Ammunition,34,50,Miscellaneous,9615EA8500,Closeout Liabilities,A,Weapon System Cost,Add,,101,U
+2034A,"Procurement of Ammunition, Army",A,02,Ammunition production base support,35,10,Production Base Support,0572EP1000,Industrial Facilities,A,Weapon System Cost,Add,,2331763,U
+2034A,"Procurement of Ammunition, Army",A,02,Ammunition production base support,36,10,Production Base Support,4099EP1700,Conventional Munitions Demilitarization,A,Weapon System Cost,Add,,161179,U
+2034A,"Procurement of Ammunition, Army",A,02,Ammunition production base support,37,10,Production Base Support,4150EP2500,ARMS Initiative,A,Weapon System Cost,Add,,3935,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,1,10,Tactical Vehicles,0896D03900,FAMILY OF SEMITRAILERS,A,Weapon System Cost,Add,,129602,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,2,10,Tactical Vehicles,3446D15400,HI MOB MULTI-PURP WHLD VEH (HMMWV),A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,3,10,Tactical Vehicles,3484D15501,Ground Mobility Vehicles (GMV),A,Weapon System Cost,Add,,526796,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,4,10,Tactical Vehicles,3636D10000,ARNG HMMWV Modernization Program,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,5,10,Tactical Vehicles,5731D15610,JOINT LIGHT TACTICAL VEHICLE FAMILY OF VEHICL,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,6,10,Tactical Vehicles,5862D16001,"TRUCK, DUMP, 20T (CCE)",A,Weapon System Cost,Add,,17030,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,7,10,Tactical Vehicles,6866D15500,Family Of Medium Tactical Veh (FMTV),A,Weapon System Cost,Add,,283344,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,8,10,Tactical Vehicles,6880D15620,Family of Cold Weather All-Terrain Vehicle (C,A,Weapon System Cost,Add,,38294,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,9,10,Tactical Vehicles,7000D15800,Firetrucks & Associated Firefighting Equip,A,Weapon System Cost,Add,,40203,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,10,10,Tactical Vehicles,8309DA0500,Family Of Heavy Tactical Vehicles (FHTV),A,Weapon System Cost,Add,,169404,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,11,10,Tactical Vehicles,8330D17000,FAMILY OF COMMON TACTICAL TRUCKS,A,Weapon System Cost,Add,,80187,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,12,10,Tactical Vehicles,8980D04003,Tactical Wheeled Vehicle Protection Kits,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,13,10,Tactical Vehicles,8992DA0924,Modification Of In Svc Equip,A,Weapon System Cost,Add,,28583,U
+2035A,"Other Procurement, Army",A,01,Tactical and support vehicles,14,20,Non-Tactical Vehicles,2450D30000,"NonTactical Vehicles, Other",A,Weapon System Cost,Add,,12029,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,15,12,Comm - Joint Communications,1989B11200,TACTICAL NETWORK COMMUNICATION,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,16,12,Comm - Joint Communications,1992B11400,C2 INFRASTRUCTURE,A,Weapon System Cost,Add,,1293203,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,17,12,Comm - Joint Communications,1996B11500,C2 TRANSPORT,A,Weapon System Cost,Add,,1581863,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,18,12,Comm - Joint Communications,2930BB5777,JCSE Equipment (USRDECOM),A,Weapon System Cost,Add,,39,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,19,18,Comm - Satellite Communications,2912B56000,SATELLITE COMMUNICATIONS,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,20,18,Comm - Satellite Communications,2936B09800,Spectrum METSAT,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,21,18,Comm - Satellite Communications,2948BB8500,Defense Enterprise Wideband Satcom Systems,A,Weapon System Cost,Add,,73959,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,22,18,Comm - Satellite Communications,9897K49000,"Assured Positioning, Navigation and Timing",A,Weapon System Cost,Add,,243303,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,23,18,Comm - Satellite Communications,9915BC4120,Global Brdcst Svc - GBS,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,24,24,Comm - C3 System,8151B70000,COE Tactical Server Infrastructure (TSI),A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,25,32,Comm - Combat Communications,6458B95004,Handheld Manpack Small Form Fit (HMS),A,Weapon System Cost,Add,,516045,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,26,32,Comm - Combat Communications,7264B24400,ARMY LINK 16 SYSTEMS,A,Weapon System Cost,Add,,33711,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,27,32,Comm - Combat Communications,8563B58601,Unified Command Suite,A,Weapon System Cost,Add,,20187,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,28,32,Comm - Combat Communications,9164BU8100,COTS Communications Equipment,A,Weapon System Cost,Add,,5188,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,29,32,Comm - Combat Communications,9885MA8000,Family of Med Comm for Combat Casualty Care,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,30,32,Comm - Combat Communications,9887B88810,Army Communications & Electronics,A,Weapon System Cost,Add,,54428,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,31,36,Comm - Intelligence Comm,0250BK5284,CI AUTOMATION ARCHITECTURE-INTEL,A,Weapon System Cost,Add,,16382,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,32,36,Comm - Intelligence Comm,0287BZ6100,MULTI-DOMAIN INTELLIGENCE,A,Weapon System Cost,Add,,243732,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,33,64,Information Security,0122TA0600,Information System Security Program-ISSP,A,Weapon System Cost,Add,,853,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,34,64,Information Security,0125B96000,Communications Security (COMSEC),A,Weapon System Cost,Add,,145507,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,35,64,Information Security,0152B13000,BIOMETRIC ENABLING CAPABILITY (BEC),A,Weapon System Cost,Add,,65,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,36,73,Comm - Base Communications,9200BB8650,Information Systems,A,Weapon System Cost,Add,,133046,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,37,73,Comm - Base Communications,9668B74000,BASE EMERGENCY COMMUNICATION,A,Weapon System Cost,Add,,50644,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,38,73,Comm - Base Communications,9700BU0500,Installation Info Infrastructure Mod Program,A,Weapon System Cost,Add,,335050,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,42,80,Elect Equip - Tact Int Rel Act (TIARA),9398K57300,TITAN,A,Weapon System Cost,Add,,368672,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,43,80,Elect Equip - Tact Int Rel Act (TIARA),9546B97600,TERRESTRIAL LAYER SYSTEMS (TLS),A,Weapon System Cost,Add,,172558,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,44,80,Elect Equip - Tact Int Rel Act (TIARA),9556B87000,COLLECTION CAPABILITY,A,Weapon System Cost,Add,,5914,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,45,80,Elect Equip - Tact Int Rel Act (TIARA),9654BU4050,DRUG INTERDICTION PROGRAM (DIP) (TIARA),A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,46,80,Elect Equip - Tact Int Rel Act (TIARA),9690BZ7316,DCGS-A-INTEL,A,Weapon System Cost,Add,,1075,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,47,80,Elect Equip - Tact Int Rel Act (TIARA),9704BA0326,TROJAN,A,Weapon System Cost,Add,,48885,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,48,80,Elect Equip - Tact Int Rel Act (TIARA),9912BZ9750,MOD OF IN-SVC EQUIP (INTEL SPT),A,Weapon System Cost,Add,,12441,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,49,83,Elect Equip - Electronic Warfare (EW),8488K00002,EW Planning & Management Tools (EWPMT),A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,50,83,Elect Equip - Electronic Warfare (EW),8489W60001,AIR VIGILANCE (AV),A,Weapon System Cost,Add,,106497,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,51,83,Elect Equip - Electronic Warfare (EW),8491B05000,Multi-Function Electronic Warfare (MFEW) Syst,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,52,83,Elect Equip - Electronic Warfare (EW),8499K10000,ELECTRONIC WARFARE PLANNING & MGMT TOOLS (EWP,A,Weapon System Cost,Add,,46570,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,53,83,Elect Equip - Electronic Warfare (EW),9926BL5287,FAMILY OF PERSISTENT SURVEILLANCE CAP.,A,Weapon System Cost,Add,,163,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,54,83,Elect Equip - Electronic Warfare (EW),9996BL5283,COUNTERINTELLIGENCE/SECURITY COUNTERMEASURES,A,Weapon System Cost,Add,,8427,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,55,83,Elect Equip - Electronic Warfare (EW),9997BL5285,CI MODERNIZATION,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,56,86,Elect Equip - Tactical Surv. (Tac Surv),0125WK5057,Sentinel Mods,A,Weapon System Cost,Add,,485840,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,57,86,Elect Equip - Tactical Surv. (Tac Surv),0140KA3500,Night Vision Devices,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,58,86,Elect Equip - Tactical Surv. (Tac Surv),0155K35110,Small Tactical Optical Rifle Mounted MLRF,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,59,86,Elect Equip - Tactical Surv. (Tac Surv),0169BZ6501,Base Expeditiary Targeting and Surv Sys,A,Weapon System Cost,Add,,1818,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,60,86,Elect Equip - Tactical Surv. (Tac Surv),0173BZ0501,Indirect Fire Protection Family Of Systems,A,Weapon System Cost,Add,,18000,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,61,86,Elect Equip - Tactical Surv. (Tac Surv),0177K22001,FAMILY OF WEAPON SIGHTS (FWS),A,Weapon System Cost,Add,,15340,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,62,86,Elect Equip - Tactical Surv. (Tac Surv),0187AD3260,ENHANCED PORTABLE INDUCTIVE ARTILLERY FUZE SE,A,Weapon System Cost,Add,,13228,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,63,86,Elect Equip - Tactical Surv. (Tac Surv),0203H37700,Surveillance Systems,A,Weapon System Cost,Add,0,9848,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,64,86,Elect Equip - Tactical Surv. (Tac Surv),0214KA4510,Forward Looking Infrared (IFLIR),A,Weapon System Cost,Add,,84134,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,65,86,Elect Equip - Tactical Surv. (Tac Surv),0219AD0500,COUNTER SMALL UNMANNED AERIAL SYSTEM (C-SUAS),A,Weapon System Cost,Add,,994127,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,66,86,Elect Equip - Tactical Surv. (Tac Surv),0245W61990,JOINT BATTLE COMMAND - PLATFORM (JBC-P),A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,67,86,Elect Equip - Tactical Surv. (Tac Surv),0254K32101,JOINT EFFECTS TARGETING SYSTEM (JETS),A,Weapon System Cost,Add,,7663,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,68,86,Elect Equip - Tactical Surv. (Tac Surv),5726K99200,Computer Ballistics:  LHMBC XM32,A,Weapon System Cost,Add,,6382,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,69,86,Elect Equip - Tactical Surv. (Tac Surv),7500K99300,Mortar Fire Control System,A,Weapon System Cost,Add,,2391,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,70,86,Elect Equip - Tactical Surv. (Tac Surv),7563AD9300,Mortar Fire Control Systems Modifications,A,Weapon System Cost,Add,,7139,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,71,86,Elect Equip - Tactical Surv. (Tac Surv),8386BA5500,Counterfire Radars,A,Weapon System Cost,Add,,196522,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,72,86,Elect Equip - Tactical Surv. (Tac Surv),9997K81500,ADVANCED SITUATIONAL AWARENESS SYSTEMS,A,Weapon System Cost,Add,,397286,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,73,89,Elect Equip - Tactical C2 Systems,9042B29810,Army Command Post Integrated Infrastructure (,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,74,89,Elect Equip - Tactical C2 Systems,9060B28501,Fire Support C2 Family,A,Weapon System Cost,Add,,3559,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,75,89,Elect Equip - Tactical C2 Systems,9266AD5070,AIR & MSL Defense Planning & Control Sys,A,Weapon System Cost,Add,,61127,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,76,89,Elect Equip - Tactical C2 Systems,9280BZ5075,IAMD Battle Command System,A,Weapon System Cost,Add,,1052868,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,77,89,Elect Equip - Tactical C2 Systems,9301H37300,AIAMD FAMILY OF SYSTEMS (FOS) COMPONENTS,A,Weapon System Cost,Add,0,16446,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,78,89,Elect Equip - Tactical C2 Systems,9442BD3955,Life Cycle Software Support (LCSS),A,Weapon System Cost,Add,,5265,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,79,89,Elect Equip - Tactical C2 Systems,9705BA9301,Network Management Initialization and Service,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,80,89,Elect Equip - Tactical C2 Systems,9875W30001,Global Combat Support System-Army (GCSS-A),A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,81,89,Elect Equip - Tactical C2 Systems,9921B66701,Integrated Personnel and Pay System-Army (IPP,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,82,89,Elect Equip - Tactical C2 Systems,9971B99901,MOD of In-Svc Equipment (ENFIRE),A,Weapon System Cost,Add,,16673,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,83,92,Elect Equip - Automation,3001BE4169,Army Training Modernization,A,Weapon System Cost,Add,,4303,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,84,92,Elect Equip - Automation,3002BD3000,Automated Data Processing Equip,A,Weapon System Cost,Add,,99039,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,85,92,Elect Equip - Automation,3003B45000,ACCESSIONS INFORMATION ENVIRONMENT (AIE),A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,86,92,Elect Equip - Automation,3005B66501,High Perf Computing Mod Pgm (HPCMP),A,Weapon System Cost,Add,,75004,U
+2035A,"Other Procurement, Army",A,02,Communications and electronics equipment,87,92,Elect Equip - Automation,3009B66001,Contract Writing System,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",,02,,999,99,Classified Programs,9999999999,Classified Programs,,,Add,,1577,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,88,10,Chemical Defensive Equipment,2300M90101,Base Defense Systems (BDS),A,Weapon System Cost,Add,,143,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,89,10,Chemical Defensive Equipment,4516M01001,CBRN Defense,A,Weapon System Cost,Add,,65020,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,90,15,Bridging Equipment,3542MA8890,"Tactical Bridge, Float-Ribbon",A,Weapon System Cost,Add,,35806,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,91,20,Engineer (Non-Construction) Equipment,2876R68200,Handheld Standoff Minefield Detection Sys-HST,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,92,20,Engineer (Non-Construction) Equipment,4868W12002,Robotics and Applique Systems,A,Weapon System Cost,Add,,84303,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,93,20,Engineer (Non-Construction) Equipment,5913R63610,Render Safe Sets kits Outfits,A,Weapon System Cost,Add,,12461,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,94,20,Engineer (Non-Construction) Equipment,8500R12001,Family of Boats and Motors,A,Weapon System Cost,Add,,8028,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,95,25,Combat Service Support Equipment,0100MF9000,Heaters and ECU's,A,Weapon System Cost,Add,,15021,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,96,25,Combat Service Support Equipment,8822G01101,Personnel Recovery Support System (PRSS),A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,97,25,Combat Service Support Equipment,8825R80501,Ground Soldier System,A,Weapon System Cost,Add,,193491,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,98,25,Combat Service Support Equipment,8827R80800,Mobile Soldier Power,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,99,25,Combat Service Support Equipment,8860M80200,Force Provider,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,100,25,Combat Service Support Equipment,9120M65800,Field Feeding Equipment,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,101,25,Combat Service Support Equipment,9140MA7804,Cargo Aerial Del & Personnel Parachute System,A,Weapon System Cost,Add,,39505,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,102,25,Combat Service Support Equipment,9462R70001,Family Of Engr Combat and Construction Sets,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,103,25,Combat Service Support Equipment,9530ML5301,Items Less Than $5M (Eng Spt),A,Weapon System Cost,Add,,4129,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,104,30,Petroleum Equipment,4700MA6000,"Distribution Systems, Petroleum & Water",A,Weapon System Cost,Add,,133881,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,105,40,Medical Equipment,7500MN1000,Combat Support Medical,A,Weapon System Cost,Add,,93705,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,106,45,Maintenance Equipment,0639G05301,Mobile Maintenance Equipment Systems,A,Weapon System Cost,Add,,58997,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,107,50,Construction Equipment,0387R02700,CONSTRUCTION EQUIPMENT,A,Weapon System Cost,Add,,72582,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,108,55,Rail Float Containerization Equipment,3569M11101,Army Watercraft Esp,A,Weapon System Cost,Add,,75717,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,109,55,Rail Float Containerization Equipment,8211R01001,Maneuver Support Vessel (MSV),A,Weapon System Cost,Add,,104705,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,110,55,Rail Float Containerization Equipment,9552ML5355,Items Less Than $5.0M (Float/Rail),A,Weapon System Cost,Add,,22021,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,111,60,Generators,0426MA9800,Generators And Associated Equip,A,Weapon System Cost,Add,,79456,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,112,65,Material Handling Equipment,5558G41001,Family Of Forklifts,A,Weapon System Cost,Add,,6238,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,113,70,Training Equipment,1780MA6600,Combat Training Centers Support,A,Weapon System Cost,Add,,141848,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,114,70,Training Equipment,2062NA0100,"Training Devices, Nonsystem",A,Weapon System Cost,Add,,140860,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,115,70,Training Equipment,2079NA2000,Synthetic Training Environment (STE),A,Weapon System Cost,Add,,115535,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,116,70,Training Equipment,6860NA0176,Gaming Technology In Support of Army Training,A,Weapon System Cost,Add,,4180,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,117,80,Test Measure and Dig Equipment (TMD),0200MB4000,Integrated Family Of Test Equipment (IFTE),A,Weapon System Cost,Add,,18570,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,118,80,Test Measure and Dig Equipment (TMD),0605G02510,Test Equipment Modernization (TEMOD),A,Weapon System Cost,Add,,53597,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,119,90,Other Support Equipment,0050MA0780,Physical Security Systems (OPA3),A,Weapon System Cost,Add,,137271,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,120,90,Other Support Equipment,0312MB7000,Base Level Common Equipment,A,Weapon System Cost,Add,,19889,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,121,90,Other Support Equipment,1110MA4500,Modification Of In-Svc Equipment (OPA-3),A,Weapon System Cost,Add,,41358,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,122,90,Other Support Equipment,1220MA0450,Production Base Support (OTH),A,Weapon System Cost,Add,,362356,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,123,90,Other Support Equipment,1500MA9160,"BUILDING, PRE-FAB, RELOCATABLE",A,Weapon System Cost,Add,,10878,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,124,90,Other Support Equipment,1573MA6820,Special Equipment for Test and Evaluation,A,Weapon System Cost,Add,,88721,U
+2035A,"Other Procurement, Army",A,03,Other support equipment,125,90,Other Support Equipment,9900MA9999,Closed Account Adjustments,A,Weapon System Cost,Add,,,U
+2035A,"Other Procurement, Army",A,04,Spares and repair parts,126,20,OPA2,0200BS9100,INITIAL SPARES - C&E,A,Weapon System Cost,Add,,7323,U
+0390D,"Chemical Agents and Munitions Destruction, Defense",A,01,Operation and maintenance,1,01,Operation & Maintenance,O&M,Chem Demilitarization - O&M,A,Weapon System Cost,Add,,,U
+0390D,"Chemical Agents and Munitions Destruction, Defense",A,02,"Research, Development, Test, and Evaluation",2,01,RDT&E,RDT&E,Chem Demilitarization - RDT&E,A,Weapon System Cost,Add,,55972,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,1,01,Combat Aircraft,0145,F/A-18E/F (Fighter) Hornet,A,Weapon System Cost,Add,0,49088,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,2,01,Combat Aircraft,0147,Joint Strike Fighter CV,A,Weapon System Cost,Add,37,5298723,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,2,01,Combat Aircraft,0147,Joint Strike Fighter CV,B,Less: Advance Procurement (PY),Add,0,-376456,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,3,01,Combat Aircraft,0147,Joint Strike Fighter CV,C,Advance Procurement (CY),Add,0,651081,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,3,01,Combat Aircraft,0147,Joint Strike Fighter CV,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,3,01,Combat Aircraft,0147,Joint Strike Fighter CV,C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,3,01,Combat Aircraft,0147,Joint Strike Fighter CV,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,3,01,Combat Aircraft,0147,Joint Strike Fighter CV,C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,3,01,Combat Aircraft,0147,Joint Strike Fighter CV,C,C (FY 2027 for FY 2028) (M),Non-Add,0,598797,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,3,01,Combat Aircraft,0147,Joint Strike Fighter CV,C,C (FY 2027 for FY 2029) (M),Non-Add,0,52284,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,4,01,Combat Aircraft,0152,JSF STOVL,A,Weapon System Cost,Add,10,2116228,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,4,01,Combat Aircraft,0152,JSF STOVL,B,Less: Advance Procurement (PY),Add,0,-118485,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,5,01,Combat Aircraft,0152,JSF STOVL,C,Advance Procurement (CY),Add,0,77963,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,5,01,Combat Aircraft,0152,JSF STOVL,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,5,01,Combat Aircraft,0152,JSF STOVL,C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,5,01,Combat Aircraft,0152,JSF STOVL,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,5,01,Combat Aircraft,0152,JSF STOVL,C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,5,01,Combat Aircraft,0152,JSF STOVL,C,C (FY 2027 for FY 2028) (M),Non-Add,0,62278,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,5,01,Combat Aircraft,0152,JSF STOVL,C,C (FY 2027 for FY 2029) (M),Non-Add,0,15685,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,6,01,Combat Aircraft,0158,CH-53K (Heavy Lift),A,Weapon System Cost,Add,22,3398601,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,6,01,Combat Aircraft,0158,CH-53K (Heavy Lift),B,Less: Advance Procurement (PY),Add,0,-354151,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,7,01,Combat Aircraft,0158,CH-53K (Heavy Lift),C,Advance Procurement (CY),Add,0,429295,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,7,01,Combat Aircraft,0158,CH-53K (Heavy Lift),C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,7,01,Combat Aircraft,0158,CH-53K (Heavy Lift),C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,7,01,Combat Aircraft,0158,CH-53K (Heavy Lift),C,C (FY 2025 for FY 2028) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,7,01,Combat Aircraft,0158,CH-53K (Heavy Lift),C,C (FY 2025 for FY 2029) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,7,01,Combat Aircraft,0158,CH-53K (Heavy Lift),C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,7,01,Combat Aircraft,0158,CH-53K (Heavy Lift),C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,7,01,Combat Aircraft,0158,CH-53K (Heavy Lift),C,C (FY 2026 for FY 2029) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,7,01,Combat Aircraft,0158,CH-53K (Heavy Lift),C,C (FY 2027 for FY 2028) (M),Non-Add,0,429295,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,8,01,Combat Aircraft,0164,V-22 (Medium Lift),A,Weapon System Cost,Add,,,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,9,01,Combat Aircraft,0178,H-1 Upgrades (UH-1Y/AH-1Z),A,Weapon System Cost,Add,0,5974,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,10,01,Combat Aircraft,0193,P-8A Poseidon,A,Weapon System Cost,Add,12,4227350,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,11,01,Combat Aircraft,0195,E-2D Adv Hawkeye,A,Weapon System Cost,Add,6,2075025,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,12,01,Combat Aircraft,0195,E-2D Adv Hawkeye,C,Advance Procurement (CY),Add,0,550000,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,12,01,Combat Aircraft,0195,E-2D Adv Hawkeye,C,C (FY 2027 for FY 2028) (M),Non-Add,0,300000,U
+1506N,"Aircraft Procurement, Navy",N,01,Combat aircraft,12,01,Combat Aircraft,0195,E-2D Adv Hawkeye,C,C (FY 2027 for FY 2029) (M),Non-Add,0,250000,U
+1506N,"Aircraft Procurement, Navy",N,03,Trainer aircraft,14,01,Trainer Aircraft,0343,Multi-Engine Training System (METS),A,Weapon System Cost,Add,,,U
+1506N,"Aircraft Procurement, Navy",N,04,Other aircraft,15,01,Other Aircraft,0416,KC-130J,A,Weapon System Cost,Add,18,2791906,U
+1506N,"Aircraft Procurement, Navy",N,04,Other aircraft,16,01,Other Aircraft,0442,MQ-4 Triton,A,Weapon System Cost,Add,0,104326,U
+1506N,"Aircraft Procurement, Navy",N,04,Other aircraft,17,01,Other Aircraft,0449,MQ-25,A,Weapon System Cost,Add,3,823368,U
+1506N,"Aircraft Procurement, Navy",N,04,Other aircraft,17,01,Other Aircraft,0449,MQ-25,B,Less: Advance Procurement (PY),Add,0,-52191,U
+1506N,"Aircraft Procurement, Navy",N,04,Other aircraft,18,01,Other Aircraft,0449,MQ-25,C,Advance Procurement (CY),Add,0,80965,U
+1506N,"Aircraft Procurement, Navy",N,04,Other aircraft,18,01,Other Aircraft,0449,MQ-25,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1506N,"Aircraft Procurement, Navy",N,04,Other aircraft,18,01,Other Aircraft,0449,MQ-25,C,C (FY 2027 for FY 2028) (M),Non-Add,0,80965,U
+1506N,"Aircraft Procurement, Navy",N,04,Other aircraft,19,01,Other Aircraft,0452,Marine Group 5 UAS,A,Weapon System Cost,Add,5,118600,U
+1506N,"Aircraft Procurement, Navy",N,04,Other aircraft,20,01,Other Aircraft,0465,Other Support Aircraft,A,Weapon System Cost,Add,10,204476,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,21,01,Modification of Aircraft,0502,F-18 A-D Unique,A,Weapon System Cost,Add,0,36951,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,22,01,Modification of Aircraft,0505,F-18E/F and EA-18G Modernization and Sustainm,A,Weapon System Cost,Add,0,563832,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,23,01,Modification of Aircraft,0507,Marine Group 5 UAS Series,A,Weapon System Cost,Add,0,179603,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,24,01,Modification of Aircraft,0513,AEA Systems,A,Weapon System Cost,Add,0,37125,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,25,01,Modification of Aircraft,0514,AV-8 Series,A,Weapon System Cost,Add,,,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,26,01,Modification of Aircraft,0515,Infrared Search and Track (IRST),A,Weapon System Cost,Add,0,171345,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,27,01,Modification of Aircraft,0522,Adversary,A,Weapon System Cost,Add,0,24732,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,28,01,Modification of Aircraft,0525,F-18 Series,A,Weapon System Cost,Add,0,858716,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,29,01,Modification of Aircraft,0528,H-53 Series,A,Weapon System Cost,Add,0,91903,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,30,01,Modification of Aircraft,0530,MH-60 Series,A,Weapon System Cost,Add,0,236555,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,31,01,Modification of Aircraft,0532,H-1 Series,A,Weapon System Cost,Add,0,304267,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,32,01,Modification of Aircraft,0544,E-2 Series,A,Weapon System Cost,Add,0,96428,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,33,01,Modification of Aircraft,0549,Trainer A/C Series,A,Weapon System Cost,Add,0,12359,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,34,01,Modification of Aircraft,0560,C-130 Series,A,Weapon System Cost,Add,0,185266,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,35,01,Modification of Aircraft,0561,FEWSG,A,Weapon System Cost,Add,,,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,36,01,Modification of Aircraft,0562,Cargo/Transport A/C Series,A,Weapon System Cost,Add,0,20100,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,37,01,Modification of Aircraft,0564,E-6 Series,A,Weapon System Cost,Add,0,270832,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,38,01,Modification of Aircraft,0566,Executive Helicopters Series,A,Weapon System Cost,Add,0,57319,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,39,01,Modification of Aircraft,0569,T-45 Series,A,Weapon System Cost,Add,0,191139,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,40,01,Modification of Aircraft,0570,Power Plant Changes,A,Weapon System Cost,Add,0,23765,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,41,01,Modification of Aircraft,0571,JPATS Series,A,Weapon System Cost,Add,0,28059,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,42,01,Modification of Aircraft,0575,Aviation Life Support Mods,A,Weapon System Cost,Add,,,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,43,01,Modification of Aircraft,0576,Common ECM Equipment,A,Weapon System Cost,Add,0,365990,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,44,01,Modification of Aircraft,0577,Common Avionics Changes,A,Weapon System Cost,Add,0,246728,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,45,01,Modification of Aircraft,0581,Common Defensive Weapon System,A,Weapon System Cost,Add,0,11028,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,46,01,Modification of Aircraft,0582,ID Systems,A,Weapon System Cost,Add,0,3199,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,47,01,Modification of Aircraft,0586,P-8 Series,A,Weapon System Cost,Add,0,381014,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,48,01,Modification of Aircraft,0587,MAGTF EW for Aviation,A,Weapon System Cost,Add,0,20686,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,49,01,Modification of Aircraft,0590,V-22 (Tilt/Rotor  ACFT) Osprey,A,Weapon System Cost,Add,0,641715,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,50,01,Modification of Aircraft,0591,Next Generation Jammer (NGJ),A,Weapon System Cost,Add,0,458658,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,51,01,Modification of Aircraft,0592,F-35 STOVL Series,A,Weapon System Cost,Add,0,509881,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,52,01,Modification of Aircraft,0593,F-35 CV Series,A,Weapon System Cost,Add,0,216612,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,53,01,Modification of Aircraft,0595,QRC,A,Weapon System Cost,Add,0,27686,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,54,01,Modification of Aircraft,0596,MQ-4 Series,A,Weapon System Cost,Add,0,157849,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,55,01,Modification of Aircraft,5S41,DON Other 3 (TTNT),A,Weapon System Cost,Add,,,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,56,01,Modification of Aircraft,5S42,DON Other 4 (TTNT),A,Weapon System Cost,Add,,,U
+1506N,"Aircraft Procurement, Navy",N,05,Modification of aircraft,57,01,Modification of Aircraft,5S61,DON Other 6 (TTNT),A,Weapon System Cost,Add,,,U
+1506N,"Aircraft Procurement, Navy",N,06,Aircraft spares and repair parts,58,01,Aircraft Spares and Repair Parts,0605,Spares and Repair Parts,A,Weapon System Cost,Add,0,4751207,U
+1506N,"Aircraft Procurement, Navy",N,07,Aircraft support equipment and facilities,59,01,Aircraft Support Equip & Facilities,0705,Common Ground Equipment,A,Weapon System Cost,Add,0,666140,U
+1506N,"Aircraft Procurement, Navy",N,07,Aircraft support equipment and facilities,60,01,Aircraft Support Equip & Facilities,0715,Aircraft Industrial Facilities,A,Weapon System Cost,Add,0,113513,U
+1506N,"Aircraft Procurement, Navy",N,07,Aircraft support equipment and facilities,61,01,Aircraft Support Equip & Facilities,0720,War Consumables,A,Weapon System Cost,Add,0,56577,U
+1506N,"Aircraft Procurement, Navy",N,07,Aircraft support equipment and facilities,62,01,Aircraft Support Equip & Facilities,0725,Other Production Charges,A,Weapon System Cost,Add,0,61970,U
+1506N,"Aircraft Procurement, Navy",N,07,Aircraft support equipment and facilities,63,01,Aircraft Support Equip & Facilities,0735,Special Support Equipment,A,Weapon System Cost,Add,0,218318,U
+1506N,"Aircraft Procurement, Navy",N,07,Aircraft support equipment and facilities,64,01,Aircraft Support Equip & Facilities,0790,Cancelled Account Adjustments,A,Weapon System Cost,Add,,,U
+1507N,"Weapons Procurement, Navy",N,01,Ballistic missiles,1,01,Ballistic Missiles,1160,Conventional Prompt Strike,A,Weapon System Cost,Add,12,750387,U
+1507N,"Weapons Procurement, Navy",N,01,Ballistic missiles,2,02,Modification of Missiles,1250,Trident II Mods,A,Weapon System Cost,Add,0,3912267,U
+1507N,"Weapons Procurement, Navy",N,01,Ballistic missiles,3,03,Support Equipment & Facilities,1350,Missile Industrial Facilities,A,Weapon System Cost,Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,4,01,Strategic Missiles,2101,Tomahawk,A,Weapon System Cost,Add,785,3008909,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,5,02,Tactical Missiles,2206,AMRAAM,A,Weapon System Cost,Add,494,804285,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,6,02,Tactical Missiles,2209,Sidewinder,A,Weapon System Cost,Add,306,174750,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,7,02,Tactical Missiles,2210,Joint Advance Tactical Missile (JATM),A,Weapon System Cost,Add,0,1274081,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,8,02,Tactical Missiles,2234,Standard Missile,A,Weapon System Cost,Add,540,4332380,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,8,02,Tactical Missiles,2234,Standard Missile,B,Less: Advance Procurement (PY),Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,9,02,Tactical Missiles,2234,Standard Missile,C,Advance Procurement (CY),Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,9,02,Tactical Missiles,2234,Standard Missile,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,10,02,Tactical Missiles,2238,Small Diameter Bomb II,A,Weapon System Cost,Add,512,166688,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,11,02,Tactical Missiles,2242,Ram,A,Weapon System Cost,Add,116,119166,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,12,02,Tactical Missiles,2247,MSE Missile,A,Weapon System Cost,Add,405,1730823,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,13,02,Tactical Missiles,2248,Joint Air Ground Missile (JAGM),A,Weapon System Cost,Add,282,73226,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,15,02,Tactical Missiles,2280,Aerial Targets,A,Weapon System Cost,Add,0,179931,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,16,02,Tactical Missiles,2290,Other Missile Support,A,Weapon System Cost,Add,0,3877,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,17,02,Tactical Missiles,2291,LRASM,A,Weapon System Cost,Add,177,906845,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,18,02,Tactical Missiles,2292,Naval Strike Missile (NSM),A,Weapon System Cost,Add,32,79801,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,18,02,Tactical Missiles,2292,Naval Strike Missile (NSM),B,Less: Advance Procurement (PY),Add,0,-3829,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,19,02,Tactical Missiles,2292,Naval Strike Missile (NSM),C,Advance Procurement (CY),Add,0,2103,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,19,02,Tactical Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,19,02,Tactical Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,19,02,Tactical Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2025 for FY 2028) (M),Non-Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,19,02,Tactical Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,19,02,Tactical Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,19,02,Tactical Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2027 for FY 2028) (M),Non-Add,0,2103,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,20,02,Tactical Missiles,2294,Multi-mission Affordable Capacity Effector (MACE),A,Weapon System Cost,Add,353,156000,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,21,02,Tactical Missiles,2295,Precision Attack Strike Munition (PASM),A,Weapon System Cost,Add,4,4019,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,22,03,Modification of Missiles,2301,Tomahawk Mods,A,Weapon System Cost,Add,0,1523814,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,23,03,Modification of Missiles,2307,ESSM,A,Weapon System Cost,Add,290,521006,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,24,03,Modification of Missiles,2327,AARGM-ER,A,Weapon System Cost,Add,0,24304,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,24,03,Modification of Missiles,2327,AARGM-ER,B,Less: Advance Procurement (PY),Add,0,-24284,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,25,03,Modification of Missiles,2327,AARGM-ER,C,Advance Procurement (CY),Add,0,5210,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,25,03,Modification of Missiles,2327,AARGM-ER,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,25,03,Modification of Missiles,2327,AARGM-ER,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,25,03,Modification of Missiles,2327,AARGM-ER,C,C (FY 2027 for FY 2028) (M),Non-Add,0,5210,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,26,03,Modification of Missiles,2356,Standard Missiles Mods,A,Weapon System Cost,Add,0,69579,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,27,04,Support Equipment & Facilities,2420,Weapons Industrial Facilities,A,Weapon System Cost,Add,0,62403,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,28,04,Support Equipment & Facilities,2421,Industrial Preparedness,A,Weapon System Cost,Add,0,1154647,U
+1507N,"Weapons Procurement, Navy",N,02,Other missiles,29,05,Ordnance Support Equipment,2500,Ordnance Support Equipment,A,Weapon System Cost,Add,0,43261,U
+1507N,"Weapons Procurement, Navy",N,03,Torpedoes and related equipment,30,01,Torpedoes and Related Equip,3113,SSTD,A,Weapon System Cost,Add,0,3969,U
+1507N,"Weapons Procurement, Navy",N,03,Torpedoes and related equipment,31,01,Torpedoes and Related Equip,3117,MK-48 Torpedo,A,Weapon System Cost,Add,141,571274,U
+1507N,"Weapons Procurement, Navy",N,03,Torpedoes and related equipment,32,01,Torpedoes and Related Equip,3141,ASW Targets,A,Weapon System Cost,Add,0,47277,U
+1507N,"Weapons Procurement, Navy",N,03,Torpedoes and related equipment,33,02,Mod of Torpedoes and Related Equip,3215,MK-54 Torpedo Mods,A,Weapon System Cost,Add,0,112126,U
+1507N,"Weapons Procurement, Navy",N,03,Torpedoes and related equipment,34,02,Mod of Torpedoes and Related Equip,3225,MK-48 Torpedo ADCAP Mods,A,Weapon System Cost,Add,0,67279,U
+1507N,"Weapons Procurement, Navy",N,03,Torpedoes and related equipment,35,02,Mod of Torpedoes and Related Equip,3231,Maritime Mines,A,Weapon System Cost,Add,0,251724,U
+1507N,"Weapons Procurement, Navy",N,03,Torpedoes and related equipment,36,03,Support Equipment,3301,Torpedo Support Equipment,A,Weapon System Cost,Add,0,160445,U
+1507N,"Weapons Procurement, Navy",N,03,Torpedoes and related equipment,37,03,Support Equipment,3302,ASW Range Support,A,Weapon System Cost,Add,0,4438,U
+1507N,"Weapons Procurement, Navy",N,03,Torpedoes and related equipment,38,04,Destination Transportation,2410,First Destination Transportation,A,Weapon System Cost,Add,0,6011,U
+1507N,"Weapons Procurement, Navy",N,04,Other weapons,39,01,Guns and Gun Mounts,4129,Small Arms and Weapons,A,Weapon System Cost,Add,0,13946,U
+1507N,"Weapons Procurement, Navy",N,04,Other weapons,40,02,Modification of Guns and Gun Mounts,4205,CIWS Mods,A,Weapon System Cost,Add,0,7939,U
+1507N,"Weapons Procurement, Navy",N,04,Other weapons,41,02,Modification of Guns and Gun Mounts,4206,Coast Guard Weapons,A,Weapon System Cost,Add,0,49537,U
+1507N,"Weapons Procurement, Navy",N,04,Other weapons,42,02,Modification of Guns and Gun Mounts,4217,Gun Mount Mods,A,Weapon System Cost,Add,0,84004,U
+1507N,"Weapons Procurement, Navy",N,04,Other weapons,43,02,Modification of Guns and Gun Mounts,4221,LCS Module Weapons,A,Weapon System Cost,Add,10,2190,U
+1507N,"Weapons Procurement, Navy",N,04,Other weapons,44,02,Modification of Guns and Gun Mounts,4225,Airborne Mine Neutralization Systems,A,Weapon System Cost,Add,0,14265,U
+1507N,"Weapons Procurement, Navy",N,04,Other weapons,45,04,Other,4500,Cancelled Account Adjustments,A,Weapon System Cost,Add,,,U
+1507N,"Weapons Procurement, Navy",N,06,Spares and repair parts,46,01,Spares and Repair Parts,6120,Spares and Repair Parts,A,Weapon System Cost,Add,0,167242,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",1,01,Navy Ammunition,0145,General Purpose Bombs,A,Weapon System Cost,Add,0,45607,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",2,01,Navy Ammunition,0148,JDAM,A,Weapon System Cost,Add,1292,96935,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",3,01,Navy Ammunition,0151,"Airborne Rockets, All Types",A,Weapon System Cost,Add,0,92145,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",4,01,Navy Ammunition,0155,Machine Gun Ammunition,A,Weapon System Cost,Add,0,14832,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",5,01,Navy Ammunition,0160,Practice Bombs,A,Weapon System Cost,Add,0,46782,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",6,01,Navy Ammunition,0180,Cartridges & Cart Actuated Devices,A,Weapon System Cost,Add,0,63064,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",7,01,Navy Ammunition,0182,Air Expendable Countermeasures,A,Weapon System Cost,Add,0,121059,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",8,01,Navy Ammunition,0194,JATOS,A,Weapon System Cost,Add,0,8179,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",9,01,Navy Ammunition,0250,5 Inch/54 Gun Ammunition,A,Weapon System Cost,Add,0,44136,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",10,01,Navy Ammunition,0266,Intermediate Caliber Gun Ammunition,A,Weapon System Cost,Add,0,40095,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",11,01,Navy Ammunition,0270,Other Ship Gun Ammunition,A,Weapon System Cost,Add,0,43106,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",12,01,Navy Ammunition,0335,Small Arms & Landing Party Ammo,A,Weapon System Cost,Add,0,48801,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",13,01,Navy Ammunition,0340,Pyrotechnic and Demolition,A,Weapon System Cost,Add,0,9510,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",14,01,Navy Ammunition,0370,Cancelled Account Adjustments (87),A,Weapon System Cost,Add,,,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",15,01,Navy Ammunition,0400,Ammunition Less Than $5 Million,A,Weapon System Cost,Add,0,1692,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,01,"Procurement of Ammunition, Navy",16,01,Navy Ammunition,1776,Expeditionary Loitering Munitions,A,Weapon System Cost,Add,0,165662,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,02,"Ammunition, Marine Corps",17,01,Marine Corps Ammunition,1085,Mortars,A,Weapon System Cost,Add,0,181464,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,02,"Ammunition, Marine Corps",18,01,Marine Corps Ammunition,1125,Direct Support Munitions,A,Weapon System Cost,Add,0,29715,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,02,"Ammunition, Marine Corps",19,01,Marine Corps Ammunition,1350,Infantry Weapons Ammunition,A,Weapon System Cost,Add,0,142179,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,02,"Ammunition, Marine Corps",20,01,Marine Corps Ammunition,1550,Combat Support Munitions,A,Weapon System Cost,Add,0,12510,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,02,"Ammunition, Marine Corps",21,01,Marine Corps Ammunition,1630,Ammo Modernization,A,Weapon System Cost,Add,0,19009,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,02,"Ammunition, Marine Corps",22,01,Marine Corps Ammunition,1650,Artillery Munitions,A,Weapon System Cost,Add,0,723278,U
+1508N,"Procurement of Ammunition, Navy and Marine Corps",N,02,"Ammunition, Marine Corps",23,01,Marine Corps Ammunition,1660,Items Less Than $5 Million,A,Weapon System Cost,Add,0,8837,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,1,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,A,Weapon System Cost,Add,1,10486369,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,1,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,B,Less: Advance Procurement (PY),Add,0,-3581584,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,1,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,E,Less: Subsequent Full Funding (FY),Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,1,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,L,Subsequent Full Funding for FY 2026,Add,0,3329047,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,Advance Procurement (CY),Add,0,4969042,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2026 for FY 2029) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2026 for FY 2030) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2026 for FY 2031) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2026 for FY 2032) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2026 for FY 2033) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2026 for FY 2034) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2026 for FY 2035) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2027 for FY 2028) (M),Non-Add,0,955301,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2027 for FY 2029) (M),Non-Add,0,1455979,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2027 for FY 2030) (M),Non-Add,0,1202901,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2027 for FY 2031) (M),Non-Add,0,112759,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2027 for FY 2032) (M),Non-Add,0,55890,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2027 for FY 2033) (M),Non-Add,0,8099,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2027 for FY 2034) (M),Non-Add,0,11199,U
+1611N,"Shipbuilding and Conversion, Navy",N,01,Fleet ballistic missile ships,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2027 for FY 2035) (M),Non-Add,0,1166914,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,3,01,Other Warships,2001,Carrier Replacement Program,L,Subsequent Full Funding for FY 2018,Add,0,678907,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,3,01,Other Warships,2001,Carrier Replacement Program,N,Completion PY Shipbuild for FY 2013,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,4,01,Other Warships,2001,Carrier Replacement Program,C,Advance Procurement (CY),Add,0,1940566,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,4,01,Other Warships,2001,Carrier Replacement Program,C,C (FY 2026 for FY 2030) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,4,01,Other Warships,2001,Carrier Replacement Program,C,C (FY 2027 for FY 2029) (M),Non-Add,0,1940566,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,5,01,Other Warships,2004,CVN-81,L,Subsequent Full Funding for FY 2020,Add,0,1447882,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,6,01,Other Warships,2013,Virginia Class Submarine,A,Weapon System Cost,Add,2,11437036,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,6,01,Other Warships,2013,Virginia Class Submarine,B,Less: Advance Procurement (PY),Add,0,-3034720,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,6,01,Other Warships,2013,Virginia Class Submarine,L,Subsequent Full Funding for FY 2024,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,6,01,Other Warships,2013,Virginia Class Submarine,N,Completion PY Shipbuild for FY 2016,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,6,01,Other Warships,2013,Virginia Class Submarine,N,Completion PY Shipbuild for FY 2017,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,6,01,Other Warships,2013,Virginia Class Submarine,N,Completion PY Shipbuild for FY 2018,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,Advance Procurement (CY),Add,0,5583618,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2025 for FY 2028) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2025 for FY 2029) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2026 for FY 2029) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2026 for FY 2034) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2027 for FY 2028) (M),Non-Add,0,698102,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2027 for FY 2029) (M),Non-Add,0,1677346,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,7,01,Other Warships,2013,Virginia Class Submarine,C,C (FY 2027 for FY 2034) (M),Non-Add,0,3208170,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,8,01,Other Warships,2044,Surface Ship Industrial Base,A,Weapon System Cost,Add,0,93380,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,9,01,Other Warships,2056,BBG(X),C,Advance Procurement (CY),Add,0,1000000,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,9,01,Other Warships,2056,BBG(X),C,C (FY 2027 for FY 2028) (M),Non-Add,0,1000000,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,10,01,Other Warships,2086,CVN Refueling Overhauls,A,Weapon System Cost,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,10,01,Other Warships,2086,CVN Refueling Overhauls,B,Less: Advance Procurement (PY),Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,10,01,Other Warships,2086,CVN Refueling Overhauls,E,Less: Subsequent Full Funding (FY),Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,10,01,Other Warships,2086,CVN Refueling Overhauls,L,Subsequent Full Funding for FY 2025,Add,0,4448902,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,10,01,Other Warships,2086,CVN Refueling Overhauls,N,Completion PY Shipbuild for FY 2020,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,11,01,Other Warships,2086,CVN Refueling Overhauls,C,Advance Procurement (CY),Add,0,53070,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,11,01,Other Warships,2086,CVN Refueling Overhauls,C,C (FY 2027 for FY 2031) (M),Non-Add,0,53070,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,12,01,Other Warships,2119,DDG 1000,A,Weapon System Cost,Add,0,66516,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,13,01,Other Warships,2122,DDG-51,A,Weapon System Cost,Add,1,4570914,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,13,01,Other Warships,2122,DDG-51,B,Less: Advance Procurement (PY),Add,0,-1302676,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,13,01,Other Warships,2122,DDG-51,L,Subsequent Full Funding for FY 2023,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,13,01,Other Warships,2122,DDG-51,L,Subsequent Full Funding for FY 2024,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,13,01,Other Warships,2122,DDG-51,N,Completion PY Shipbuild for FY 2016,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,13,01,Other Warships,2122,DDG-51,N,Completion PY Shipbuild for FY 2017,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,13,01,Other Warships,2122,DDG-51,N,Completion PY Shipbuild for FY 2018,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,14,01,Other Warships,2122,DDG-51,C,Advance Procurement (CY),Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,14,01,Other Warships,2122,DDG-51,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,14,01,Other Warships,2122,DDG-51,C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,14,01,Other Warships,2122,DDG-51,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,14,01,Other Warships,2122,DDG-51,C,C (FY 2026 for FY 2034) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,15,01,Other Warships,2127,Littoral Combat Ship,N,Completion PY Shipbuild for FY 2017,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,15,01,Other Warships,2127,Littoral Combat Ship,N,Completion PY Shipbuild for FY 2018,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,15,01,Other Warships,2127,Littoral Combat Ship,N,Completion PY Shipbuild for FY 2019,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,16,01,Other Warships,2128,FFG-Frigate,A,Weapon System Cost,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,16,01,Other Warships,2128,FFG-Frigate,L,Subsequent Full Funding for FY 2024,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,16,01,Other Warships,2128,FFG-Frigate,N,Completion PY Shipbuild for FY 2020,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,16,01,Other Warships,2128,FFG-Frigate,N,Completion PY Shipbuild for FY 2021,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,16,01,Other Warships,2128,FFG-Frigate,N,Completion PY Shipbuild for FY 2022,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,16,01,Other Warships,2128,FFG-Frigate,N,Completion PY Shipbuild for FY 2023,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,16,01,Other Warships,2128,FFG-Frigate,N,Completion PY Shipbuild for FY 2024,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,02,Other warships,17,01,Other Warships,2133,FF(X),A,Weapon System Cost,Add,1,1429000,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,18,01,Amphibious Ships,3010,LPD Flight II,A,Weapon System Cost,Add,1,2531700,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,18,01,Amphibious Ships,3010,LPD Flight II,B,Less: Advance Procurement (PY),Add,0,-339000,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,18,01,Amphibious Ships,3010,LPD Flight II,E,Less: Subsequent Full Funding (FY),Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,18,01,Amphibious Ships,3010,LPD Flight II,L,Subsequent Full Funding for FY 2025,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,18,01,Amphibious Ships,3010,LPD Flight II,N,Completion PY Shipbuild for FY 2018,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,19,01,Amphibious Ships,3010,LPD Flight II,C,Advance Procurement (CY),Add,0,355950,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,19,01,Amphibious Ships,3010,LPD Flight II,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,19,01,Amphibious Ships,3010,LPD Flight II,C,C (FY 2026 for FY 2029) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,19,01,Amphibious Ships,3010,LPD Flight II,C,C (FY 2027 for FY 2028) (M),Non-Add,0,355950,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,20,01,Amphibious Ships,3039,Expeditionary Sea Base (ESB),N,Completion PY Shipbuild for FY 2022,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,21,01,Amphibious Ships,3041,LHA Replacement,A,Weapon System Cost,Add,1,4794500,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,21,01,Amphibious Ships,3041,LHA Replacement,B,Less: Advance Procurement (PY),Add,0,-940081,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,21,01,Amphibious Ships,3041,LHA Replacement,E,Less: Subsequent Full Funding (FY),Add,0,-2100,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,21,01,Amphibious Ships,3041,LHA Replacement,N,Completion PY Shipbuild for FY 2017,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,22,01,Amphibious Ships,3041,LHA Replacement,C,Advance Procurement (CY),Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,22,01,Amphibious Ships,3041,LHA Replacement,C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,22,01,Amphibious Ships,3041,LHA Replacement,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,23,01,Amphibious Ships,3043,Expeditionary Fast Transport (EPF),N,Completion PY Shipbuild for FY 2022,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,24,01,Amphibious Ships,3050,Medium Landing Ship,A,Weapon System Cost,Add,6,1887500,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,24,01,Amphibious Ships,3050,Medium Landing Ship,B,Less: Advance Procurement (PY),Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,25,01,Amphibious Ships,3050,Medium Landing Ship,C,Advance Procurement (CY),Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,03,Amphibious ships,25,01,Amphibious Ships,3050,Medium Landing Ship,C,C (FY 2026 for FY 2026) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",26,01,"Auxiliaries, Craft and Prior Yr Program Cost",5010,As Submarine Tender,A,Weapon System Cost,Add,2,4444000,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",27,01,"Auxiliaries, Craft and Prior Yr Program Cost",5018,SMS-Special Mission Ship,A,Weapon System Cost,Add,1,200000,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",28,01,"Auxiliaries, Craft and Prior Yr Program Cost",5025,TAO Fleet Oiler,A,Weapon System Cost,Add,2,2228883,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",28,01,"Auxiliaries, Craft and Prior Yr Program Cost",5025,TAO Fleet Oiler,N,Completion PY Shipbuild for FY 2019,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",28,01,"Auxiliaries, Craft and Prior Yr Program Cost",5025,TAO Fleet Oiler,N,Completion PY Shipbuild for FY 2020,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",28,01,"Auxiliaries, Craft and Prior Yr Program Cost",5025,TAO Fleet Oiler,N,Completion PY Shipbuild for FY 2022,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",28,01,"Auxiliaries, Craft and Prior Yr Program Cost",5025,TAO Fleet Oiler,N,Completion PY Shipbuild for FY 2023,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",28,01,"Auxiliaries, Craft and Prior Yr Program Cost",5025,TAO Fleet Oiler,N,Completion PY Shipbuild for FY 2024,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",30,01,"Auxiliaries, Craft and Prior Yr Program Cost",5028,Next Generation Logistics Ship,C,Advance Procurement (CY),Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",30,01,"Auxiliaries, Craft and Prior Yr Program Cost",5028,Next Generation Logistics Ship,C,C (FY 2026 for FY 2031) (M),Non-Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",31,01,"Auxiliaries, Craft and Prior Yr Program Cost",5030,Tagos Surtass Ships,A,Weapon System Cost,Add,1,710664,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",32,01,"Auxiliaries, Craft and Prior Yr Program Cost",5035,"Towing, Salvage, and Rescue Ship (ATS)",A,Weapon System Cost,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",32,01,"Auxiliaries, Craft and Prior Yr Program Cost",5035,"Towing, Salvage, and Rescue Ship (ATS)",N,Completion PY Shipbuild for FY 2016,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",32,01,"Auxiliaries, Craft and Prior Yr Program Cost",5035,"Towing, Salvage, and Rescue Ship (ATS)",N,Completion PY Shipbuild for FY 2018,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",32,01,"Auxiliaries, Craft and Prior Yr Program Cost",5035,"Towing, Salvage, and Rescue Ship (ATS)",N,Completion PY Shipbuild for FY 2020,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",32,01,"Auxiliaries, Craft and Prior Yr Program Cost",5035,"Towing, Salvage, and Rescue Ship (ATS)",N,Completion PY Shipbuild for FY 2021,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",32,01,"Auxiliaries, Craft and Prior Yr Program Cost",5035,"Towing, Salvage, and Rescue Ship (ATS)",N,Completion PY Shipbuild for FY 2022,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",32,01,"Auxiliaries, Craft and Prior Yr Program Cost",5035,"Towing, Salvage, and Rescue Ship (ATS)",N,Completion PY Shipbuild for FY 2023,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",33,01,"Auxiliaries, Craft and Prior Yr Program Cost",5087,Oceanographic Ships,N,Completion PY Shipbuild for FY 2018,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",34,01,"Auxiliaries, Craft and Prior Yr Program Cost",5100,LCU 1700,A,Weapon System Cost,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",35,01,"Auxiliaries, Craft and Prior Yr Program Cost",5104,Strategic Sealift,A,Weapon System Cost,Add,1,450000,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",36,01,"Auxiliaries, Craft and Prior Yr Program Cost",5110,Outfitting,A,Weapon System Cost,Add,0,741270,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",37,01,"Auxiliaries, Craft and Prior Yr Program Cost",5112,Ship to Shore Connector,A,Weapon System Cost,Add,4,733895,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",37,01,"Auxiliaries, Craft and Prior Yr Program Cost",5112,Ship to Shore Connector,N,Completion PY Shipbuild for FY 2018,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",37,01,"Auxiliaries, Craft and Prior Yr Program Cost",5112,Ship to Shore Connector,N,Completion PY Shipbuild for FY 2019,Add,,,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",38,01,"Auxiliaries, Craft and Prior Yr Program Cost",5113,Service Craft,A,Weapon System Cost,Add,0,177079,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",39,01,"Auxiliaries, Craft and Prior Yr Program Cost",5114,Auxiliary Personnel Lighter,A,Weapon System Cost,Add,0,83000,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",40,01,"Auxiliaries, Craft and Prior Yr Program Cost",5118,Bulk Fuel Vessel,A,Weapon System Cost,Add,1,450000,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",41,01,"Auxiliaries, Craft and Prior Yr Program Cost",5123,T-AH(X),A,Weapon System Cost,Add,1,650000,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",42,01,"Auxiliaries, Craft and Prior Yr Program Cost",5128,Fireboats,A,Weapon System Cost,Add,5,272500,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",43,01,"Auxiliaries, Craft and Prior Yr Program Cost",5139,LCAC SLEP,A,Weapon System Cost,Add,2,37998,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",44,01,"Auxiliaries, Craft and Prior Yr Program Cost",5201,Auxiliary Vessels (Used Sealift),A,Weapon System Cost,Add,1,130000,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,A,Weapon System Cost,Add,0,2611990,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,H,AUX (MEMO NON ADD),Non-Add,0,241501,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,W,LHA R (MEMO NON ADD),Non-Add,0,164300,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,X,CVN (MEMO NON ADD),Non-Add,0,324000,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,Y,SSN-774 (MEMO NON ADD),Non-Add,0,605375,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,Z,CVN RCOH (MEMO NON ADD),Non-Add,0,379200,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,KL,Columbia Class Submarine (MEMO NON ADD),Non-Add,0,585928,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,S,LCS (MEMO NON ADD),Non-Add,0,9450,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,U,JHSV (MEMO NON ADD),Non-Add,0,8423,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,2,DDG (MEMO NON ADD),Non-Add,0,178224,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,5,LPD 17 (MEMO NON ADD),Non-Add,0,103489,U
+1611N,"Shipbuilding and Conversion, Navy",N,05,"Auxiliaries, craft, and prior-year program costs",45,01,"Auxiliaries, Craft and Prior Yr Program Cost",5300,Completion of PY Shipbuilding Programs,6,AFSB (MEMO NON ADD),Non-Add,0,12100,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,1,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,L,Subsequent Full Funding for FY 2024,Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,Advance Procurement (CY),Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2028) (M),Non-Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2029) (M),Non-Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2030) (M),Non-Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2031) (M),Non-Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2032) (M),Non-Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2033) (M),Non-Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2034) (M),Non-Add,,,U
+1612N,National Sea-Based Det Fd,N,01,Fleet Ballistic Missile SHIPS,2,01,Fleet Ballistic Missile Ships,1045,COLUMBIA Class Submarine,C,C (FY 2025 for FY 2035) (M),Non-Add,,,U
+1613N,Maritime Industrial Base Fund,N,01,INDUSTRIAL BASE ACTIVITIES,1,01,Industrial Base Activities,1010,Submarine Industrial Base,A,Weapon System Cost,Add,,,U
+1613N,Maritime Industrial Base Fund,N,01,INDUSTRIAL BASE ACTIVITIES,2,01,Industrial Base Activities,1020,Surface Ship Industrial Base,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,1,01,Ship Propulsion Equipment,0131,Surface Power Equipment,A,Weapon System Cost,Add,0,22668,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,2,02,Generators,0200,Surface Combatant HM&E,A,Weapon System Cost,Add,0,103871,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,3,06,Navigation Equipment,0670,Other Navigation Equipment,A,Weapon System Cost,Add,0,83510,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,4,09,Other Shipboard Equipment,0840,"Sub Periscope, Imaging and Supt Equip Prog",A,Weapon System Cost,Add,0,344885,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,5,09,Other Shipboard Equipment,0900,DDG Mod,A,Weapon System Cost,Add,0,1000278,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,6,09,Other Shipboard Equipment,0910,Firefighting Equipment,A,Weapon System Cost,Add,0,177708,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,7,09,Other Shipboard Equipment,0925,Command and Control Switchboard,A,Weapon System Cost,Add,0,2259,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,8,09,Other Shipboard Equipment,0933,LHA/LHD Midlife,A,Weapon System Cost,Add,0,131315,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,9,09,Other Shipboard Equipment,0934,LCC 19/20 Extended Service Life Program,A,Weapon System Cost,Add,0,766,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,10,09,Other Shipboard Equipment,0935,Pollution Control Equipment,A,Weapon System Cost,Add,0,22506,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,11,09,Other Shipboard Equipment,0941,Submarine Support Equipment,A,Weapon System Cost,Add,0,330951,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,12,09,Other Shipboard Equipment,0942,Virginia Class Support Equipment,A,Weapon System Cost,Add,0,83297,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,13,09,Other Shipboard Equipment,0944,LCS Class Support Equipment,A,Weapon System Cost,Add,0,15815,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,14,09,Other Shipboard Equipment,0945,Submarine Batteries,A,Weapon System Cost,Add,0,26211,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,15,09,Other Shipboard Equipment,0946,LPD Class Support Equipment,A,Weapon System Cost,Add,0,213723,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,16,09,Other Shipboard Equipment,0947,DDG 1000 Class Support Equipment,A,Weapon System Cost,Add,0,58284,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,17,09,Other Shipboard Equipment,0950,Strategic Platform Support Equip,A,Weapon System Cost,Add,0,72163,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,18,09,Other Shipboard Equipment,0955,DSSP Equipment,A,Weapon System Cost,Add,0,7440,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,19,09,Other Shipboard Equipment,0956,Small Unmanned Surface Vehicles,A,Weapon System Cost,Add,0,585,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,20,09,Other Shipboard Equipment,0970,LCAC,A,Weapon System Cost,Add,0,22515,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,21,09,Other Shipboard Equipment,0977,Underwater EOD Equipment,A,Weapon System Cost,Add,0,20575,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,22,09,Other Shipboard Equipment,0981,Items Less Than $5 Million,A,Weapon System Cost,Add,0,69425,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,23,09,Other Shipboard Equipment,0989,Chemical Warfare Detectors,A,Weapon System Cost,Add,0,2425,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,24,10,Reactor Plant Equipment,1000,"Ship Maintenance, Repair and Modernization",A,Weapon System Cost,Add,0,2737140,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,25,10,Reactor Plant Equipment,1020,Reactor Components,A,Weapon System Cost,Add,0,519821,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,26,11,Ocean Engineering,1130,Diving and Salvage Equipment,A,Weapon System Cost,Add,0,33013,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,27,12,Small Boats,0954,Medium Unmanned Surface Vehicle (MUSVs),A,Weapon System Cost,Add,0,171130,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,28,12,Small Boats,1210,Standard Boats,A,Weapon System Cost,Add,0,97746,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,29,14,Production Facilities Equipment,1445,Operating Forces Ipe,A,Weapon System Cost,Add,0,492100,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,30,15,Other Ship Support,1600,LCS Common Mission Modules Equipment,A,Weapon System Cost,Add,0,30565,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,31,15,Other Ship Support,1601,LCS MCM Mission Modules,A,Weapon System Cost,Add,0,65113,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,32,15,Other Ship Support,1603,LCS SUW Mission Modules,A,Weapon System Cost,Add,0,1719,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,33,15,Other Ship Support,1604,LCS In-Service Modernization,A,Weapon System Cost,Add,0,315272,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,34,15,Other Ship Support,1611,Small & Medium UUV,A,Weapon System Cost,Add,0,110955,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,35,15,Other Ship Support,1612,Large UUV,A,Weapon System Cost,Add,0,222998,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,36,15,Other Ship Support,1613,Extra Large UUV,A,Weapon System Cost,Add,0,135802,U
+1810N,"Other Procurement, Navy",N,01,Ships support equipment,37,16,Logistic Support,1610,LSD Midlife & Modernization,A,Weapon System Cost,Add,0,240,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,38,02,Ship Sonars,2026,SPQ-9B Radar,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,39,02,Ship Sonars,2136,AN/SQQ-89 Surf ASW Combat System,A,Weapon System Cost,Add,0,142355,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,40,02,Ship Sonars,2150,SSN Acoustic Equipment,A,Weapon System Cost,Add,0,454161,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,41,02,Ship Sonars,2176,Undersea Warfare Support Equipment,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,42,03,ASW Electronic Equipment,2210,Submarine Acoustic Warfare System,A,Weapon System Cost,Add,0,68881,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,43,03,ASW Electronic Equipment,2213,SSTD,A,Weapon System Cost,Add,0,14857,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,44,03,ASW Electronic Equipment,2225,Fixed Surveillance System,A,Weapon System Cost,Add,0,490548,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,45,03,ASW Electronic Equipment,2237,SURTASS,A,Weapon System Cost,Add,0,72190,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,46,04,Electronic Warfare Equipment,2312,AN/SLQ-32,A,Weapon System Cost,Add,0,653483,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,47,05,Reconnaissance Equipment,2360,Shipboard IW Exploit,A,Weapon System Cost,Add,0,701667,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,48,05,Reconnaissance Equipment,2361,Maritime Battlespace Awareness,A,Weapon System Cost,Add,0,8652,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,49,07,Other Ship Electronic Equipment,2606,Cooperative Engagement Capability,A,Weapon System Cost,Add,0,33932,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,50,07,Other Ship Electronic Equipment,2611,Naval Tactical Command Support System (NTCSS),A,Weapon System Cost,Add,0,10108,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,51,07,Other Ship Electronic Equipment,2614,ATDLS,A,Weapon System Cost,Add,0,52758,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,52,07,Other Ship Electronic Equipment,2618,Navy Command and Control System (NCCS),A,Weapon System Cost,Add,0,16167,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,53,07,Other Ship Electronic Equipment,2622,Minesweeping System Replacement,A,Weapon System Cost,Add,0,14879,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,54,07,Other Ship Electronic Equipment,2657,Navstar GPS Receivers (SPACE),A,Weapon System Cost,Add,0,43097,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,55,07,Other Ship Electronic Equipment,2666,American Forces Radio and TV Service,A,Weapon System Cost,Add,0,289,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,56,09,Aviation Electronic Equipment,2820,Ashore ATC Equipment,A,Weapon System Cost,Add,0,83057,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,57,09,Aviation Electronic Equipment,2830,Afloat ATC Equipment,A,Weapon System Cost,Add,0,62581,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,58,09,Aviation Electronic Equipment,2851,ID Systems,A,Weapon System Cost,Add,0,35620,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,59,09,Aviation Electronic Equipment,2867,Joint Precision Approach And Landing System (,A,Weapon System Cost,Add,0,2976,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,60,09,Aviation Electronic Equipment,2876,Naval Mission Planning Systems,A,Weapon System Cost,Add,0,54487,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,61,10,Other Shore Electronic Equipment,2900,Maritime Integrated Broadcast System,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,62,10,Other Shore Electronic Equipment,2906,Tactical/Mobile C4I Systems,A,Weapon System Cost,Add,0,48262,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,63,10,Other Shore Electronic Equipment,2914,Intelligence Surveillance and Reconnaissance (ISR),A,Weapon System Cost,Add,0,11824,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,64,10,Other Shore Electronic Equipment,2915,CANES,A,Weapon System Cost,Add,0,493046,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,65,10,Other Shore Electronic Equipment,2920,RADIAC,A,Weapon System Cost,Add,0,38000,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,66,10,Other Shore Electronic Equipment,2925,CANES-Intell,A,Weapon System Cost,Add,0,43028,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,67,10,Other Shore Electronic Equipment,2940,GPETE,A,Weapon System Cost,Add,0,31462,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,68,10,Other Shore Electronic Equipment,2950,MASF,A,Weapon System Cost,Add,0,5822,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,69,10,Other Shore Electronic Equipment,2960,Integ Combat System Test Facility,A,Weapon System Cost,Add,0,6454,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,70,10,Other Shore Electronic Equipment,2970,EMI Control Instrumentation,A,Weapon System Cost,Add,0,3435,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,71,10,Other Shore Electronic Equipment,2981,In-Service Radars and Sensors,A,Weapon System Cost,Add,0,338946,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,72,11,Shipboard Communications,2437,Battle Force Tactical Network,A,Weapon System Cost,Add,0,125661,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,73,11,Shipboard Communications,3010,Shipboard Tactical Communications,A,Weapon System Cost,Add,0,50350,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,74,11,Shipboard Communications,3050,Ship Communications Automation,A,Weapon System Cost,Add,0,156605,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,75,11,Shipboard Communications,3057,Communications Items Under $5M,A,Weapon System Cost,Add,0,15097,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,76,12,Submarine Communications,3107,Submarine Broadcast Support,A,Weapon System Cost,Add,0,173069,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,77,12,Submarine Communications,3130,Submarine Communication Equipment,A,Weapon System Cost,Add,0,88071,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,78,13,Satellite Communications,3215,Satellite Communications Systems,A,Weapon System Cost,Add,0,57961,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,79,13,Satellite Communications,3216,Navy Multiband Terminal (NMT),A,Weapon System Cost,Add,0,57768,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,80,13,Satellite Communications,3222,Mobile Advanced EHF Terminal (MAT),A,Weapon System Cost,Add,0,202305,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,81,14,Shore Communications,3302,Joint Communications Support Element (JCSE),A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,82,15,Cryptographic Equipment,3415,Info Systems Security Program (ISSP),A,Weapon System Cost,Add,0,349099,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,83,15,Cryptographic Equipment,3417,MIO Intel Exploitation Team,A,Weapon System Cost,Add,0,1063,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,84,16,Cryptologic Equipment,3501,Cryptologic Communications Equip,A,Weapon System Cost,Add,0,7419,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,85,17,Other Electronic Support,2S52,DON TRR-1 (Afloat),A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,86,17,Other Electronic Support,2S60,DON UAS Video 5 (Afloat),A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,87,17,Other Electronic Support,2S62,USN Ashore/Shipboard CONOPS Verification and,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,88,17,Other Electronic Support,2S74,USN Training Ranges - Codify CONOPS/TTPs,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,89,17,Other Electronic Support,2S75,USN Training Ranges - Spectrum Sensing,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,90,17,Other Electronic Support,2S82,USN EME Sensing and Monitoring,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,91,17,Other Electronic Support,3620,Coast Guard Equipment,A,Weapon System Cost,Add,0,67106,U
+1810N,"Other Procurement, Navy",N,02,Communications and electronics equipment,92,19,Drug Interdiction Support,3820,Other Drug Interdiction Support,A,Weapon System Cost,Add,0,57568,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,93,01,Sonobuoys,4048,Sonobuoys - All Types,A,Weapon System Cost,Add,0,300151,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,94,03,Aircraft Support Equipment,3640,Minotaur,A,Weapon System Cost,Add,0,4831,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,95,03,Aircraft Support Equipment,4204,Weapons Range Support Equipment,A,Weapon System Cost,Add,0,119900,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,96,03,Aircraft Support Equipment,4213,Aircraft Support Equipment,A,Weapon System Cost,Add,0,69065,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,97,03,Aircraft Support Equipment,4217,Advanced Arresting Gear (AAG),A,Weapon System Cost,Add,0,23551,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,98,03,Aircraft Support Equipment,4219,Electromagnetic Aircraft Launch System (EMALS,A,Weapon System Cost,Add,0,36908,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,99,03,Aircraft Support Equipment,4226,Meteorological Equipment,A,Weapon System Cost,Add,0,7477,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,100,03,Aircraft Support Equipment,4248,Airborne MCM,A,Weapon System Cost,Add,0,9507,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,101,03,Aircraft Support Equipment,4268,Aviation Support Equipment,A,Weapon System Cost,Add,0,116873,U
+1810N,"Other Procurement, Navy",N,03,Aviation support equipment,102,03,Aircraft Support Equipment,4269,UMCS-Unman Carrier Aviation(UCA)Mission Cntrl,A,Weapon System Cost,Add,0,211216,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,103,02,Ship Gun System Equipment,5111,Ship Gun Systems Equipment,A,Weapon System Cost,Add,0,6962,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,104,03,Ship Missile Systems Equipment,5227,Harpoon Support Equipment,A,Weapon System Cost,Add,0,195,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,105,03,Ship Missile Systems Equipment,5231,Ship Missile Support Equipment,A,Weapon System Cost,Add,0,431069,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,106,03,Ship Missile Systems Equipment,5253,Tomahawk Support Equipment,A,Weapon System Cost,Add,0,116208,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,107,04,FBM Support Equipment,5353,CPS Support Equipment,A,Weapon System Cost,Add,0,188430,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,108,04,FBM Support Equipment,5358,Strategic Missile Systems Equip,A,Weapon System Cost,Add,0,327941,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,109,05,ASW Support Equipment,5420,SSN Combat Control Systems,A,Weapon System Cost,Add,0,165416,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,110,05,ASW Support Equipment,5429,ASW Support Equipment,A,Weapon System Cost,Add,0,25105,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,111,06,Other Ordnance Support Equipment,5509,Explosive Ordnance Disposal Equip,A,Weapon System Cost,Add,0,48252,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,112,06,Other Ordnance Support Equipment,5510,Directed Energy Systems,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,113,06,Other Ordnance Support Equipment,5543,Items Less Than $5 Million,A,Weapon System Cost,Add,0,2592,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,114,07,Other Expendable Ordnance,5530,Anti-Ship Missile Decoy System,A,Weapon System Cost,Add,0,606241,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,115,07,Other Expendable Ordnance,5661,Submarine Training Device Mods,A,Weapon System Cost,Add,0,73681,U
+1810N,"Other Procurement, Navy",N,04,Ordnance support equipment,116,07,Other Expendable Ordnance,5664,Surface Training Equipment,A,Weapon System Cost,Add,0,218181,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,117,01,Civil Engineering Support Equipment,6003,Passenger Carrying Vehicles,A,Weapon System Cost,Add,0,3567,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,118,01,Civil Engineering Support Equipment,6007,General Purpose Trucks,A,Weapon System Cost,Add,0,4801,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,119,01,Civil Engineering Support Equipment,6009,Trailers,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,120,01,Civil Engineering Support Equipment,6024,Construction & Maintenance Equip,A,Weapon System Cost,Add,0,91269,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,121,01,Civil Engineering Support Equipment,6027,Fire Fighting Equipment,A,Weapon System Cost,Add,0,17107,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,122,01,Civil Engineering Support Equipment,6028,Tactical Vehicles,A,Weapon System Cost,Add,0,46796,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,123,01,Civil Engineering Support Equipment,6033,Amphibious Equipment,A,Weapon System Cost,Add,0,53916,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,124,01,Civil Engineering Support Equipment,6058,Pollution Control Equipment,A,Weapon System Cost,Add,0,3586,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,125,01,Civil Engineering Support Equipment,6060,Items less than $5 Million,A,Weapon System Cost,Add,0,131449,U
+1810N,"Other Procurement, Navy",N,05,Civil engineering support equipment,126,01,Civil Engineering Support Equipment,6075,Physical Security Vehicles,A,Weapon System Cost,Add,0,998,U
+1810N,"Other Procurement, Navy",N,06,Supply support equipment,127,01,Supply Support Equipment,7025,Supply Equipment,A,Weapon System Cost,Add,0,67828,U
+1810N,"Other Procurement, Navy",N,06,Supply support equipment,128,01,Supply Support Equipment,7066,First Destination Transportation,A,Weapon System Cost,Add,0,4732,U
+1810N,"Other Procurement, Navy",N,06,Supply support equipment,129,01,Supply Support Equipment,7069,Special Purpose Supply Systems,A,Weapon System Cost,Add,0,323644,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,130,01,Training Devices,8081,Training Support Equipment,A,Weapon System Cost,Add,0,10608,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,131,01,Training Devices,8101,Training and Education Equipment,A,Weapon System Cost,Add,0,331016,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,132,02,Command Support Equipment,8106,Command Support Equipment,A,Weapon System Cost,Add,0,55202,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,133,02,Command Support Equipment,8109,Medical Support Equipment,A,Weapon System Cost,Add,0,54862,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,135,02,Command Support Equipment,8114,Naval MIP Support Equipment,A,Weapon System Cost,Add,0,5213,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,136,02,Command Support Equipment,8118,Operating Forces Support Equipment,A,Weapon System Cost,Add,0,15107,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,137,02,Command Support Equipment,8120,C4ISR Equipment,A,Weapon System Cost,Add,0,33975,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,138,02,Command Support Equipment,8126,Environmental Support Equipment,A,Weapon System Cost,Add,0,60467,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,139,02,Command Support Equipment,8128,Physical Security Equipment,A,Weapon System Cost,Add,0,218037,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,140,02,Command Support Equipment,8161,Enterprise Information Technology,A,Weapon System Cost,Add,0,40490,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,141,05,Other,8150,Cancelled Account Adjustments,A,Weapon System Cost,Add,,,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,142,05,Other,8164,Next Generation Enterprise Service,A,Weapon System Cost,Add,0,223647,U
+1810N,"Other Procurement, Navy",N,07,Personnel and command support equipment,143,05,Other,8645,Cyberspace Activities,A,Weapon System Cost,Add,0,7131,U
+1810N,"Other Procurement, Navy",,07,,999,99,Classified Programs,9999999999,Classified Programs,,,Add,0,42813,U
+1810N,"Other Procurement, Navy",N,08,Spares and repair parts,144,01,Spares and Repair Parts,9020,Spares and Repair Parts,A,Weapon System Cost,Add,0,765711,U
+1109N,"Procurement, Marine Corps",N,02,Weapons and combat vehicles,1,01,Tracked Combat Vehicles,2021,AAV7A1 PIP,A,Weapon System Cost,Add,,,U
+1109N,"Procurement, Marine Corps",N,02,Weapons and combat vehicles,2,01,Tracked Combat Vehicles,2025,Amphibious Combat Vehicle Family of Vehicles,A,Weapon System Cost,Add,0,237336,U
+1109N,"Procurement, Marine Corps",N,02,Weapons and combat vehicles,3,01,Tracked Combat Vehicles,2038,LAV PIP,A,Weapon System Cost,Add,0,68825,U
+1109N,"Procurement, Marine Corps",N,02,Weapons and combat vehicles,4,02,Artillery and Other Weapons,2185,155mm Lightweight Towed Howitzer,A,Weapon System Cost,Add,0,5709,U
+1109N,"Procurement, Marine Corps",N,02,Weapons and combat vehicles,5,02,Artillery and Other Weapons,2212,Artillery Weapons System,A,Weapon System Cost,Add,0,341085,U
+1109N,"Procurement, Marine Corps",N,02,Weapons and combat vehicles,6,02,Artillery and Other Weapons,2220,Weapons and Combat Vehicles Under $5 Million,A,Weapon System Cost,Add,0,50299,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,7,01,Guided Missiles,2101,Tomahawk,A,Weapon System Cost,Add,,,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,8,01,Guided Missiles,2292,Naval Strike Missile (NSM),A,Weapon System Cost,Add,103,230802,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,8,01,Guided Missiles,2292,Naval Strike Missile (NSM),B,Less: Advance Procurement (PY),Add,0,-26163,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,9,01,Guided Missiles,2292,Naval Strike Missile (NSM),C,Advance Procurement (CY),Add,0,14391,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,9,01,Guided Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,9,01,Guided Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,9,01,Guided Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2025 for FY 2028) (M),Non-Add,,,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,9,01,Guided Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,9,01,Guided Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,9,01,Guided Missiles,2292,Naval Strike Missile (NSM),C,C (FY 2027 for FY 2028) (M),Non-Add,0,14391,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,10,01,Guided Missiles,3006,Ground Based Air Defense,A,Weapon System Cost,Add,0,1274446,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,11,01,Guided Missiles,3011,Anti-Armor Missile-Javelin,A,Weapon System Cost,Add,193,63020,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,12,01,Guided Missiles,3016,Family Anti-Armor Weapon Systems (FOAAWS),A,Weapon System Cost,Add,0,808,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,13,01,Guided Missiles,3017,Anti-Armor Missile-TOW,A,Weapon System Cost,Add,0,1265,U
+1109N,"Procurement, Marine Corps",N,03,Guided missiles and equipment,14,01,Guided Missiles,3025,Guided MLRS Rocket (GMLRS),A,Weapon System Cost,Add,0,76355,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,15,04,Command and Control Systems,4644,Common Aviation Command and Control System (C,A,Weapon System Cost,Add,,,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,16,07,Repair and Test Equipment,4181,Repair and Test Equipment,A,Weapon System Cost,Add,0,65665,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,17,09,Other Support (Tel),4652,Modification Kits,A,Weapon System Cost,Add,0,1047,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,18,14,Command and Control System (Non-Tel),4620,Items Under $5 Million (Comm & Elec),A,Weapon System Cost,Add,0,140929,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,19,14,Command and Control System (Non-Tel),4640,Air Operations C2 Systems,A,Weapon System Cost,Add,,,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,20,15,Radar + Equipment (Non-Tel),4655,Ground/Air Task Oriented Radar (G/ATOR),A,Weapon System Cost,Add,0,55622,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,21,16,Intell/Comm Equipment (Non-Tel),4367,Electro Magnetic Spectrum Operations (EMSO),A,Weapon System Cost,Add,0,79269,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,22,16,Intell/Comm Equipment (Non-Tel),4616,GCSS-MC,A,Weapon System Cost,Add,0,3435,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,23,16,Intell/Comm Equipment (Non-Tel),4733,Fire Support System,A,Weapon System Cost,Add,0,136070,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,24,16,Intell/Comm Equipment (Non-Tel),4747,Intelligence Support Equipment,A,Weapon System Cost,Add,0,395854,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,26,16,Intell/Comm Equipment (Non-Tel),4757,Unmanned Air Systems (Intel),A,Weapon System Cost,Add,0,262815,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,27,16,Intell/Comm Equipment (Non-Tel),4767,DCGS-MC,A,Weapon System Cost,Add,,,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,28,16,Intell/Comm Equipment (Non-Tel),4787,UAS Payloads,A,Weapon System Cost,Add,0,14834,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,29,19,Other Support (Non-Tel),4625,Marine Corps Enterprise Network (MCEN),A,Weapon System Cost,Add,0,190282,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,30,19,Other Support (Non-Tel),4630,Common Computer Resources,A,Weapon System Cost,Add,0,15950,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,31,19,Other Support (Non-Tel),4631,Command Post Systems,A,Weapon System Cost,Add,0,442308,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,32,19,Other Support (Non-Tel),4633,Radio Systems,A,Weapon System Cost,Add,0,764001,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,33,19,Other Support (Non-Tel),4634,Comm Switching & Control Systems,A,Weapon System Cost,Add,,,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,34,19,Other Support (Non-Tel),4635,Comm & Elec Infrastructure Support,A,Weapon System Cost,Add,0,37640,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,35,19,Other Support (Non-Tel),4645,Cyberspace Activities,A,Weapon System Cost,Add,0,19854,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,36,19,Other Support (Non-Tel),4758,Unmanned Expeditionary Systems,A,Weapon System Cost,Add,0,1001,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,37,19,Other Support (Non-Tel),4S36,DON UAS Video 5,A,Weapon System Cost,Add,,,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,38,19,Other Support (Non-Tel),4S53,DON TRR (Ashore),A,Weapon System Cost,Add,,,U
+1109N,"Procurement, Marine Corps",N,04,Communications and electronics equipment,39,19,Other Support (Non-Tel),4S69,USMC G/ATOR System Modifications,A,Weapon System Cost,Add,,,U
+1109N,"Procurement, Marine Corps",,04,,999,99,Classified Programs,9999999999,Classified Programs,,,Add,,2029,U
+1109N,"Procurement, Marine Corps",N,05,Support vehicles,40,01,Administrative Vehicles,5006,Commercial Cargo Vehicles,A,Weapon System Cost,Add,0,27582,U
+1109N,"Procurement, Marine Corps",N,05,Support vehicles,41,02,Tactical Vehicles,5050,Motor Transport Modifications,A,Weapon System Cost,Add,0,22460,U
+1109N,"Procurement, Marine Corps",N,05,Support vehicles,42,02,Tactical Vehicles,5095,Joint Light Tactical Vehicle,A,Weapon System Cost,Add,341,244941,U
+1109N,"Procurement, Marine Corps",N,05,Support vehicles,43,02,Tactical Vehicles,5132,Trailers,A,Weapon System Cost,Add,0,136438,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,44,01,Engineer and Other Equipment,6277,Tactical Fuel Systems,A,Weapon System Cost,Add,0,112197,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,45,01,Engineer and Other Equipment,6366,Power Equipment Assorted,A,Weapon System Cost,Add,0,34219,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,46,01,Engineer and Other Equipment,6518,Amphibious Support Equipment,A,Weapon System Cost,Add,0,29042,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,47,01,Engineer and Other Equipment,6520,EOD Systems,A,Weapon System Cost,Add,0,24297,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,48,02,Materials Handling Equipment,6438,Physical Security Equipment,A,Weapon System Cost,Add,0,151740,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,49,03,General Property,6522,Field Medical Equipment,A,Weapon System Cost,Add,0,227761,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,50,03,General Property,6532,Training Devices,A,Weapon System Cost,Add,0,136639,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,51,03,General Property,6544,Family of Construction Equipment,A,Weapon System Cost,Add,0,115681,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,52,03,General Property,6545,Ultra-Light Tactical Vehicle (ULTV),A,Weapon System Cost,Add,0,972,U
+1109N,"Procurement, Marine Corps",N,06,Engineer and other equipment,53,04,Other Support,6670,Items Less Than $5 Million,A,Weapon System Cost,Add,0,54228,U
+1109N,"Procurement, Marine Corps",N,07,Spares and repair parts,54,01,Spares and Repair Parts,7000,Spares and Repair Parts,A,Weapon System Cost,Add,0,18925,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,1,01,Strategic Offensive,B02100,B-21 Raider,A,Weapon System Cost,Add,,3092615,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,1,01,Strategic Offensive,B02100,B-21 Raider,B,Less: Advance Procurement (PY),Add,,-862000,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,2,01,Strategic Offensive,B02100,B-21 Raider,C,Advance Procurement (CY),Add,,1005667,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,2,01,Strategic Offensive,B02100,B-21 Raider,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,2,01,Strategic Offensive,B02100,B-21 Raider,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,2,01,Strategic Offensive,B02100,B-21 Raider,C,C (FY 2027 for FY 2028) (M),Non-Add,,1005667,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,3,03,Tactical Forces,ATA000,F-35,A,Weapon System Cost,Add,38,5280737,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,3,03,Tactical Forces,ATA000,F-35,B,Less: Advance Procurement (PY),Add,0,-548956,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,4,03,Tactical Forces,ATA000,F-35,C,Advance Procurement (CY),Add,,738103,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,4,03,Tactical Forces,ATA000,F-35,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,4,03,Tactical Forces,ATA000,F-35,C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,4,03,Tactical Forces,ATA000,F-35,C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,4,03,Tactical Forces,ATA000,F-35,C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,4,03,Tactical Forces,ATA000,F-35,C,C (FY 2027 for FY 2028) (M),Non-Add,,657934,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,4,03,Tactical Forces,ATA000,F-35,C,C (FY 2027 for FY 2029) (M),Non-Add,,80169,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,5,03,Tactical Forces,CCA000,Collaborative Combat Aircraft,A,Weapon System Cost,Add,,996528,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,6,03,Tactical Forces,CCA000,Collaborative Combat Aircraft,C,Advance Procurement (CY),Add,,150500,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,6,03,Tactical Forces,CCA000,Collaborative Combat Aircraft,C,C (FY 2027 for FY 2028) (M),Non-Add,,150500,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,7,03,Tactical Forces,F015EX,F-15EX,A,Weapon System Cost,Add,24,2656716,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,7,03,Tactical Forces,F015EX,F-15EX,B,Less: Advance Procurement (PY),Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,01,Combat aircraft,9,03,Tactical Forces,JSE000,Joint Simulation Environment,A,Weapon System Cost,Add,,52695,U
+3010F,"Aircraft Procurement, Air Force",F,02,Airlift aircraft,10,02,Tactical Airlift,KC046A,KC-46A MDAP,A,Weapon System Cost,Add,15,3520530,U
+3010F,"Aircraft Procurement, Air Force",F,02,Airlift aircraft,11,03,Other Airlift,C130J0,C-130J,A,Weapon System Cost,Add,,636680,U
+3010F,"Aircraft Procurement, Air Force",F,03,Trainer aircraft,12,01,UPT Trainers,APT000,Advanced Pilot Training T-7A,A,Weapon System Cost,Add,23,529464,U
+3010F,"Aircraft Procurement, Air Force",F,03,Trainer aircraft,13,01,UPT Trainers,APT000,Advanced Pilot Training T-7A,C,Advance Procurement (CY),Add,,69690,U
+3010F,"Aircraft Procurement, Air Force",F,03,Trainer aircraft,13,01,UPT Trainers,APT000,Advanced Pilot Training T-7A,C,C (FY 2027 for FY 2028) (M),Non-Add,,69690,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,14,01,Helicopters,H0106O,MH-139A,A,Weapon System Cost,Add,4,252949,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,15,01,Helicopters,H060WH,Combat Rescue Helicopter,A,Weapon System Cost,Add,,69395,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,16,04,Mission Support Aircraft,C03700,C-37A,A,Weapon System Cost,Add,1,208000,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,17,04,Mission Support Aircraft,C0400D,C-40 Fleet Expansion,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,18,04,Mission Support Aircraft,CAPAC0,Civil Air Patrol A/C,A,Weapon System Cost,Add,,3219,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,19,05,Other Aircraft,10PALE,Pale Ale,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,20,05,Other Aircraft,10TRGT,Target Drones,A,Weapon System Cost,Add,10,31912,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,21,05,Other Aircraft,CALL00,Compass Call,A,Weapon System Cost,Add,3,660000,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,22,05,Other Aircraft,E00700,E-7,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,22,05,Other Aircraft,E00700,E-7,B,Less: Advance Procurement (PY),Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,23,05,Other Aircraft,E00700,E-7,C,Advance Procurement (CY),Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,23,05,Other Aircraft,E00700,E-7,C,C (FY 2025 for FY 2026) (M),Non-Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,04,Other aircraft,24,05,Other Aircraft,Q020BR,RQ-20B Puma,A,Weapon System Cost,Add,6,15513,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,25,01,Strategic Aircraft,B00200,B-2A,A,Weapon System Cost,Add,,178668,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,26,01,Strategic Aircraft,B01B00,B-1B,A,Weapon System Cost,Add,,146862,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,27,01,Strategic Aircraft,B05200,B-52,A,Weapon System Cost,Add,,445999,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,28,01,Strategic Aircraft,LAIRCM,Large Aircraft Infrared Countermeasures,A,Weapon System Cost,Add,,66638,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,29,02,Tactical Aircraft,CCA00M,Collaborative Combat Aircraft Mods,A,Weapon System Cost,Add,,822,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,30,02,Tactical Aircraft,E011A0,E-11 BACN/HAG,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,31,02,Tactical Aircraft,F01500,F-15,A,Weapon System Cost,Add,,140204,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,32,02,Tactical Aircraft,F015EX,F-15EX,A,Weapon System Cost,Add,,214176,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,33,02,Tactical Aircraft,F01600,F-16 Modifications,A,Weapon System Cost,Add,,946747,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,34,02,Tactical Aircraft,F02200,F-22A,A,Weapon System Cost,Add,,1052088,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,35,02,Tactical Aircraft,F03500,F-35 Modifications,A,Weapon System Cost,Add,,497973,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,36,02,Tactical Aircraft,F15EWS,F-15 EPAW,A,Weapon System Cost,Add,0,141233,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,37,02,Tactical Aircraft,KC046A,KC-46A MDAP,A,Weapon System Cost,Add,,85515,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,38,03,Airlift Aircraft,C00500,C-5,A,Weapon System Cost,Add,,10308,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,39,03,Airlift Aircraft,C01700,C-17A,A,Weapon System Cost,Add,,59867,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,40,03,Airlift Aircraft,C03200,C-32A,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,41,03,Airlift Aircraft,C03700,C-37A,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,42,03,Airlift Aircraft,OSAEA0,OSA-EA Modifications,A,Weapon System Cost,Add,,136786,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,43,04,Trainer Aircraft,GLID00,Glider Mods,A,Weapon System Cost,Add,,164,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,44,04,Trainer Aircraft,JPAT00,T-6,A,Weapon System Cost,Add,,131747,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,45,04,Trainer Aircraft,T00100,T-1,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,46,04,Trainer Aircraft,T03800,T-38,A,Weapon System Cost,Add,,84452,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,47,05,Other Aircraft,11U200,U-2 Mods,A,Weapon System Cost,Add,,297,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,48,05,Other Aircraft,C02500,VC-25A Mod,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,49,05,Other Aircraft,C04000,C-40,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,50,05,Other Aircraft,C13000,C-130,A,Weapon System Cost,Add,,23546,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,51,05,Other Aircraft,C1300J,C-130J Mods,A,Weapon System Cost,Add,,315308,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,52,05,Other Aircraft,C13500,C-135,A,Weapon System Cost,Add,,158715,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,53,05,Other Aircraft,CALL00,Compass Call,A,Weapon System Cost,Add,,506265,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,54,05,Other Aircraft,CVR000,CVR (Connon ULF Receiver) Inc 2,A,Weapon System Cost,Add,,18,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,55,05,Other Aircraft,DARP01,RC-135,A,Weapon System Cost,Add,,252846,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,56,05,Other Aircraft,E00300,E-3,A,Weapon System Cost,Add,,841,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,57,05,Other Aircraft,E00400,E-4,A,Weapon System Cost,Add,,30779,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,58,05,Other Aircraft,H00100,H-1,A,Weapon System Cost,Add,,17872,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,59,05,Other Aircraft,H01061,MH-139A Mod,A,Weapon System Cost,Add,,5021,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,60,05,Other Aircraft,H06000,H-60,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,61,05,Other Aircraft,H060WM,HH60W Modifications,A,Weapon System Cost,Add,,46662,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,62,05,Other Aircraft,HCMC00,HC/MC-130 Modifications,A,Weapon System Cost,Add,,257742,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,63,05,Other Aircraft,OTHACF,Other Aircraft,A,Weapon System Cost,Add,,102052,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,64,05,Other Aircraft,PRDTB2,MQ-9 Mods,A,Weapon System Cost,Add,,105966,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,65,05,Other Aircraft,SDUE00,Software Defined User Equipment,A,Weapon System Cost,Add,,25847,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,66,05,Other Aircraft,SLC3SA,Senior Leader C3 System - Aircraft,A,Weapon System Cost,Add,,32654,U
+3010F,"Aircraft Procurement, Air Force",F,05,Modification of inservice aircraft,67,05,Other Aircraft,V02200,CV-22 Mods,A,Weapon System Cost,Add,,168042,U
+3010F,"Aircraft Procurement, Air Force",F,06,Aircraft spares and repair parts,68,10,Aircraft Spares and Repair Parts,000999,Initial Spares/Repair Parts,A,Weapon System Cost,Add,,2573345,U
+3010F,"Aircraft Procurement, Air Force",F,06,Aircraft spares and repair parts,69,10,Aircraft Spares and Repair Parts,ATA000,F-35,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,06,Aircraft spares and repair parts,70,10,Aircraft Spares and Repair Parts,F01600,F-16,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,71,01,Common Support Equipment,000071,Aircraft Replacement Support Equip,A,Weapon System Cost,Add,,252808,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,72,02,Post Production Support,B00200,B-2A,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,73,02,Post Production Support,B002B0,B-2B,A,Weapon System Cost,Add,,95457,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,74,02,Post Production Support,B05200,B-52,A,Weapon System Cost,Add,,114,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,75,02,Post Production Support,C01700,C-17A,A,Weapon System Cost,Add,,3027,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,76,02,Post Production Support,C0V220,CV-22 Post Production Support,A,Weapon System Cost,Add,,5088,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,77,02,Post Production Support,CALL00,Compass Call Post Prod,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,78,02,Post Production Support,F01500,F-15,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,79,02,Post Production Support,F015EX,F-15EX,A,Weapon System Cost,Add,,16930,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,80,02,Post Production Support,F0160P,F-16 Post Production Support,A,Weapon System Cost,Add,,57781,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,81,02,Post Production Support,HCMC00,HC/MC-130 Post Prod,A,Weapon System Cost,Add,,20415,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,82,02,Post Production Support,JSE000,Joint Simulation Environment Post Production Support,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,83,02,Post Production Support,PRDTB5,MQ-9 Post Prod,A,Weapon System Cost,Add,,15365,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,84,03,Industrial Preparedness,000073,Industrial Responsiveness,A,Weapon System Cost,Add,,20590,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,85,04,War Consumables,000074,War Consumables,A,Weapon System Cost,Add,,85387,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,86,05,Other Production Charges,000075,Other Production Charges,A,Weapon System Cost,Add,,2528401,U
+3010F,"Aircraft Procurement, Air Force",F,07,Aircraft support equipment and facilities,88,05,Other Production Charges,000079,Cancelled Acct Adjustments,A,Weapon System Cost,Add,,,U
+3010F,"Aircraft Procurement, Air Force",,07,,999,99,Classified Programs,9999999999,Classified Programs,,,Add,,15800,U
+3020F,"Missile Procurement, Air Force",F,01,Ballistic missiles,1,03,Missile Replacement Equipment - Ballistic,00099L,Missile Replacement Eq-Ballistic,A,Weapon System Cost,Add,,27006,U
+3020F,"Missile Procurement, Air Force",F,01,Ballistic missiles,2,03,Missile Replacement Equipment - Ballistic,00099L,Missile Replacement Eq-Ballistic,C,Advance Procurement (CY),Add,,,U
+3020F,"Missile Procurement, Air Force",F,01,Ballistic missiles,2,03,Missile Replacement Equipment - Ballistic,00099L,Missile Replacement Eq-Ballistic,C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+3020F,"Missile Procurement, Air Force",F,01,Ballistic missiles,3,04,Ballistic Missiles,MGBSD0,Ground Based Strategic Deterrent,A,Weapon System Cost,Add,0,110822,U
+3020F,"Missile Procurement, Air Force",F,01,Ballistic missiles,3,04,Ballistic Missiles,MGBSD0,Ground Based Strategic Deterrent,B,Less: Advance Procurement (PY),Add,,-3220,U
+3020F,"Missile Procurement, Air Force",F,01,Ballistic missiles,4,04,Ballistic Missiles,MK21A0,Mk21A Reentry Vehicle,A,Weapon System Cost,Add,,,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,5,01,Strategic,MLRSO1,Long Range Stand-Off Weapon,A,Weapon System Cost,Add,,646047,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,5,01,Strategic,MLRSO1,Long Range Stand-Off Weapon,B,Less: Advance Procurement (PY),Add,,-140000,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,6,01,Strategic,MLRSO1,Long Range Stand-Off Weapon,C,Advance Procurement (CY),Add,,456810,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,6,01,Strategic,MLRSO1,Long Range Stand-Off Weapon,C,C (FY 2025 for FY 2027) (M),Non-Add,,,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,6,01,Strategic,MLRSO1,Long Range Stand-Off Weapon,C,C (FY 2026 for FY 2028) (M),Non-Add,,,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,6,01,Strategic,MLRSO1,Long Range Stand-Off Weapon,C,C (FY 2027 for FY 2029) (M),Non-Add,,456810,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,7,02,Tactical,222000,Replac Equip & War Consumables,A,Weapon System Cost,Add,,23575,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,8,02,Tactical,APKWS0,Advanced Precision Kill Weapon System (APKWS) Missile,A,Weapon System Cost,Add,,,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,9,02,Tactical,ARRW00,AGM-183A Air-Launched Rapid Response Weapon,A,Weapon System Cost,Add,,452035,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,10,02,Tactical,FAMM00,Family of Affordable Mass Missile (FAMM),A,Weapon System Cost,Add,1000,355000,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,11,02,Tactical,HACM00,Hypersonic Attack Cruise Missile,A,Weapon System Cost,Add,0,403974,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,12,02,Tactical,JASSM0,Joint Air-Surface Standoff Missile,A,Weapon System Cost,Add,821,2179732,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,12,02,Tactical,JASSM0,Joint Air-Surface Standoff Missile,B,Less: Advance Procurement (PY),Add,,-182418,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,13,02,Tactical,JATM00,Joint Advanced Tactical Missile,A,Weapon System Cost,Add,,1664619,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,14,02,Tactical,JSM000,Joint Strike Missile,A,Weapon System Cost,Add,100,384607,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,15,02,Tactical,LRASM0,LRASM0,A,Weapon System Cost,Add,156,762273,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,15,02,Tactical,LRASM0,LRASM0,B,Less: Advance Procurement (PY),Add,,-24968,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,16,02,Tactical,M09HAI,Sidewinder (AIM-9X),A,Weapon System Cost,Add,648,419238,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,17,02,Tactical,MAMRA0,AMRAAM,A,Weapon System Cost,Add,1317,2060812,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,17,02,Tactical,MAMRA0,AMRAAM,B,Less: Advance Procurement (PY),Add,,,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,18,02,Tactical,PRDTA2,Predator Hellfire Missile,A,Weapon System Cost,Add,,,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,19,02,Tactical,SDB000,Small Diameter Bomb,A,Weapon System Cost,Add,220,44596,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,20,02,Tactical,SDB002,SMALL DIAMETER BOMB II,A,Weapon System Cost,Add,373,194509,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,21,02,Tactical,SIAW24,Stand-In Attack Weapon (SIAW),A,Weapon System Cost,Add,155,401607,U
+3020F,"Missile Procurement, Air Force",F,02,Other missiles,22,05,Industrial Facilities,000042,Industrial Preparedness/Pol Prevention,A,Weapon System Cost,Add,,931,U
+3020F,"Missile Procurement, Air Force",F,03,Modification of inservice missiles,23,01,Class IV,M30FLH,ICBM FUZE MOD,A,Weapon System Cost,Add,,197847,U
+3020F,"Missile Procurement, Air Force",F,03,Modification of inservice missiles,23,01,Class IV,M30FLH,ICBM FUZE MOD,B,Less: Advance Procurement (PY),Add,,-28100,U
+3020F,"Missile Procurement, Air Force",F,03,Modification of inservice missiles,24,01,Class IV,M30FLH,ICBM FUZE MOD,C,Advance Procurement (CY),Add,,,U
+3020F,"Missile Procurement, Air Force",F,03,Modification of inservice missiles,24,01,Class IV,M30FLH,ICBM FUZE MOD,C,C (FY 2025 for FY 2028) (M),Non-Add,,,U
+3020F,"Missile Procurement, Air Force",F,03,Modification of inservice missiles,25,01,Class IV,M30MLG,MM III Modifications,A,Weapon System Cost,Add,,9865,U
+3020F,"Missile Procurement, Air Force",F,03,Modification of inservice missiles,26,01,Class IV,MALCBG,Air Launch Cruise Missile (ALCM),A,Weapon System Cost,Add,,30407,U
+3020F,"Missile Procurement, Air Force",F,04,Spares and repair parts,27,10,Missile Spares and Repair Parts,00098A,Msl Sprs/Repair Parts (Initial),A,Weapon System Cost,Add,,15621,U
+3020F,"Missile Procurement, Air Force",F,04,Spares and repair parts,28,10,Missile Spares and Repair Parts,00098K,Msl Sprs/Repair Parts (Replen),A,Weapon System Cost,Add,,123224,U
+3020F,"Missile Procurement, Air Force",F,05,Other support,30,04,Special Programs,MSPPRG,Special Update Programs,A,Weapon System Cost,Add,,168578,U
+3020F,"Missile Procurement, Air Force",,05,,999,99,Classified Programs,9999999999,Classified Programs,,,Add,,622814,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,1,11,Rockets,351010,Rockets,A,Weapon System Cost,Add,,102059,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,2,12,Cartridges,352010,Cartridges,A,Weapon System Cost,Add,,157508,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,3,13,Bombs,353020,General Purpose Bombs,A,Weapon System Cost,Add,,168469,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,4,13,Bombs,353190,Massive Ordnance Penetrator (MOP),A,Weapon System Cost,Add,,755,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,5,13,Bombs,353620,Joint Direct Attack Munition,A,Weapon System Cost,Add,1150,129568,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,6,13,Bombs,354050,B61-12 Trainer,A,Weapon System Cost,Add,,24226,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,7,15,Other Items,355100,Cad/Pad,A,Weapon System Cost,Add,,45448,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,8,15,Other Items,355450,Explosive Ordnance Disposal (EOD),A,Weapon System Cost,Add,,7168,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,9,15,Other Items,355900,Spares And Repair Parts,A,Weapon System Cost,Add,,626,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,10,15,Other Items,355980,First Destination Transportation,A,Weapon System Cost,Add,,2873,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,11,15,Other Items,355990,"Items Less Than $5,000,000",A,Weapon System Cost,Add,,5468,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,12,15,Other Items,35UPAD,Cancelled Account Adjustment,A,Weapon System Cost,Add,,,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,13,16,Flares,356010,Expendable Countermeasures,A,Weapon System Cost,Add,,99180,U
+3011F,"Procurement of Ammunition, Air Force",F,01,Ammunition,14,18,Fuzes,356120,Fuzes,A,Weapon System Cost,Add,,141149,U
+3011F,"Procurement of Ammunition, Air Force",F,02,Weapons,15,01,Small Arms,357010,Small Arms,A,Weapon System Cost,Add,,25619,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",1,10,"Space Procurement, SF",AFSCOM,AF Satellite Comm System,A,Weapon System Cost,Add,,54391,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",2,10,"Space Procurement, SF",AMTI00,Space Based Air Moving Target Indicator,A,Weapon System Cost,Add,,7056000,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",3,10,"Space Procurement, SF",AUX000,Auxiliary Payloads,A,Weapon System Cost,Add,,241076,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",5,10,"Space Procurement, SF",CTRSPC,Counterspace Systems,A,Weapon System Cost,Add,,459466,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",7,10,"Space Procurement, SF",ESS000,Evolved Strategic SATCOM (ESS),C,Advance Procurement (CY),Add,,139700,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",7,10,"Space Procurement, SF",ESS000,Evolved Strategic SATCOM (ESS),C,C (FY 2027 for FY 2028) (M),Non-Add,,60000,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",7,10,"Space Procurement, SF",ESS000,Evolved Strategic SATCOM (ESS),C,C (FY 2027 for FY 2029) (M),Non-Add,,79700,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",8,10,"Space Procurement, SF",FBLOST,Family of Beyond Line-of-Sight Terminals,A,Weapon System Cost,Add,,,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",9,10,"Space Procurement, SF",FET000,FABT FORCE ELEMENT TERMINAL,A,Weapon System Cost,Add,,,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",10,10,"Space Procurement, SF",GAP000,Wideband Gapfiller Satellites(Space),A,Weapon System Cost,Add,,,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",11,10,"Space Procurement, SF",GMTI00,Ground Moving Target Indicator (GMTI),A,Weapon System Cost,Add,,1051612,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",11,10,"Space Procurement, SF",GMTI00,Ground Moving Target Indicator (GMTI),B,Less: Advance Procurement (PY),Add,,-35000,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",12,10,"Space Procurement, SF",GMTI00,Ground Moving Target Indicator (GMTI),C,Advance Procurement (CY),Add,,,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",12,10,"Space Procurement, SF",GMTI00,Ground Moving Target Indicator (GMTI),C,C (FY 2026 for FY 2027) (M),Non-Add,,,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",13,10,"Space Procurement, SF",GNRLIT,General Information Tech - Space,A,Weapon System Cost,Add,,14895,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",14,10,"Space Procurement, SF",GPS03C,GPSIII Follow On,A,Weapon System Cost,Add,2,680875,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",15,10,"Space Procurement, SF",GPSIII,GPS III Space Segment,A,Weapon System Cost,Add,,,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",16,10,"Space Procurement, SF",GPSSPC,Global Postioning (Space),A,Weapon System Cost,Add,,,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",17,10,"Space Procurement, SF",MC0MSE,Spaceborne Equip (Comsec),A,Weapon System Cost,Add,,95061,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",18,10,"Space Procurement, SF",MILSAT,MILSATCOM,A,Weapon System Cost,Add,,38067,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",19,10,"Space Procurement, SF",MSSBIR,SBIR High (Space),A,Weapon System Cost,Add,,,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",20,10,"Space Procurement, SF",MSSPAC,Special Space Activities,A,Weapon System Cost,Add,,2021299,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",21,10,"Space Procurement, SF",MUOS00,Mobile User Objective System,A,Weapon System Cost,Add,,50640,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",22,10,"Space Procurement, SF",NSSL00,National Security Space Launch,A,Weapon System Cost,Add,22,4189958,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",23,10,"Space Procurement, SF",PLEO00,Proliferated Low Earth Orbit SATCOM,A,Weapon System Cost,Add,,1561600,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",24,10,"Space Procurement, SF",PTES00,PTES HUB,A,Weapon System Cost,Add,,12046,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",25,10,"Space Procurement, SF",SDALCH,Space Development Agency Launch,A,Weapon System Cost,Add,9,835197,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",26,10,"Space Procurement, SF",SDN000,Space Digital Integrated Network (SDIN),A,Weapon System Cost,Add,,5119,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",27,10,"Space Procurement, SF",SPCMOD,Space Mods,A,Weapon System Cost,Add,,448674,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",28,10,"Space Procurement, SF",SPRNGE,Spacelift Range System Space,A,Weapon System Cost,Add,,64885,U
+3022F,"Procurement, Space Force",F,01,"SPACE PROCUREMENT, SF",29,10,"Space Procurement, SF",WSOMS0,Wideband SATCOM Operational Management Systems,A,Weapon System Cost,Add,,81483,U
+3022F,"Procurement, Space Force",F,02,SPARES,30,20,Spares,SSPARE,Spares and Repair Parts,A,Weapon System Cost,Add,,971,U
+3022F,"Procurement, Space Force",F,03,Ground Vehicular Equipment,31,30,Non-Tactical Vehicles,SFV000,USSF Vehicles,A,Weapon System Cost,Add,,6032,U
+3022F,"Procurement, Space Force",F,03,Ground Vehicular Equipment,32,31,Passenger Carrying Vehicles,SFV000,USSF Replacement Vehicles,A,Weapon System Cost,Add,,,U
+3022F,"Procurement, Space Force",F,04,Other Base Maintenance and Support Equipment,33,41,Support Equipment,POWCON,Power Conditioning Equipment,A,Weapon System Cost,Add,,7906,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,1,01,Passenger Carrying Vehicles,821800,Passenger Carrying Vehicles,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,2,02,Cargo and Utility Vehicles,822230,Medium Tactical Vehicle,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,3,02,Cargo and Utility Vehicles,822910,Cap Vehicles,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,4,02,Cargo and Utility Vehicles,822990,Cargo and Utility Vehicles,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,5,03,Special Purpose Vehicles,823210,Joint Light Tactical Vehicle,A,Weapon System Cost,Add,,103304,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,6,03,Special Purpose Vehicles,823230,Security And Tactical Vehicles,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,7,03,Special Purpose Vehicles,823990,Special Purpose Vehicles,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,8,04,Fire Fighting Equipment,824010,Fire Fighting/Crash Rescue Vehicles,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,9,05,Materials Handling Equipment,825990,Materials Handling Vehicles,A,Weapon System Cost,Add,,2132,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,10,06,Base Maintenance Support,826210,Runway Snow Remov And Cleaning Equ,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,11,06,Base Maintenance Support,826990,Base Maintenance Support Vehicles,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,12,07,Mission Support Vehicles,827000,Mission Support Vehicles,A,Weapon System Cost,Add,,439892,U
+3080F,"Other Procurement, Air Force",F,02,Vehicular equipment,13,09,Cancelled Account Adjustments,829100,Cancelled Account Adjustments (Bpa,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,14,01,Comm Security Equipment(Comsec),831010,Comsec Equipment,A,Weapon System Cost,Add,,374613,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,15,01,Comm Security Equipment(Comsec),831020,STRATEGIC MICROELECTRONIC SUPPLY SYSTEM,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,16,02,Intelligence Programs,832050,International Intel Tech & Architectures,A,Weapon System Cost,Add,,19060,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,17,02,Intelligence Programs,832060,Intelligence Training Equipment,A,Weapon System Cost,Add,,5531,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,18,02,Intelligence Programs,832070,Intelligence Comm Equipment,A,Weapon System Cost,Add,,37717,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,19,03,Electronics Programs,833010,Air Traffic Control & Landing Sys,A,Weapon System Cost,Add,,58313,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,20,03,Electronics Programs,833020,National Airspace System,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,21,03,Electronics Programs,833030,Battle Control System - Fixed,A,Weapon System Cost,Add,,3391,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,22,03,Electronics Programs,833040,Theater Air Control Sys Improvemen,A,Weapon System Cost,Add,,11640,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,23,03,Electronics Programs,833060,3D Expeditionary Long-Range Radar,A,Weapon System Cost,Add,,430607,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,24,03,Electronics Programs,833070,Weather Observation Forecast,A,Weapon System Cost,Add,,33111,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,25,03,Electronics Programs,833140,Strategic Command And Control,A,Weapon System Cost,Add,,89931,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,26,03,Electronics Programs,833160,Cheyenne Mountain Complex,A,Weapon System Cost,Add,,7434,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,27,03,Electronics Programs,833170,Mission Planning Systems,A,Weapon System Cost,Add,,23927,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,28,03,Electronics Programs,833570,Strategic Mission Planning & Execution System,A,Weapon System Cost,Add,,9435,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,29,04,Spcl Comm-Electronics Projects,834010,General Information Technology,A,Weapon System Cost,Add,,234417,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,30,04,Spcl Comm-Electronics Projects,834040,Af Global Command & Control Sys,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,31,04,Spcl Comm-Electronics Projects,834050,Battlefield Airborne Control Node (BACN),A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,32,04,Spcl Comm-Electronics Projects,834070,Mobility Command And Control,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,33,04,Spcl Comm-Electronics Projects,834130,Air Force Physical Security System,A,Weapon System Cost,Add,,1770698,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,34,04,Spcl Comm-Electronics Projects,834180,Samtec Communications,A,Weapon System Cost,Add,,17641,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,35,04,Spcl Comm-Electronics Projects,834190,Combat Training Ranges,A,Weapon System Cost,Add,,94378,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,36,04,Spcl Comm-Electronics Projects,834210,Minimum Essential Emergency Comm N,A,Weapon System Cost,Add,,279516,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,37,04,Spcl Comm-Electronics Projects,834240,Wide Area Surveillance (WAS),A,Weapon System Cost,Add,,17000,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,38,04,Spcl Comm-Electronics Projects,834320,C3 Countermeasures,A,Weapon System Cost,Add,,163127,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,39,04,Spcl Comm-Electronics Projects,834470,Defense Enterprise Accounting & Mgt Sys,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,40,04,Spcl Comm-Electronics Projects,834520,Theater Battle Mgt C2 System,A,Weapon System Cost,Add,,460,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,41,04,Spcl Comm-Electronics Projects,834530,Air & Space Operations Center (AOC),A,Weapon System Cost,Add,,23778,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,42,05,Air Force Communications,835060,Base Information Transpt Infrast (BITI) Wired,A,Weapon System Cost,Add,,125702,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,43,05,Air Force Communications,835080,AFNET,A,Weapon System Cost,Add,,325839,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,44,05,Air Force Communications,835110,Joint Communications Support Element (JCSE),A,Weapon System Cost,Add,,16267,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,45,05,Air Force Communications,835140,USCENTCOM,A,Weapon System Cost,Add,,15328,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,46,05,Air Force Communications,835160,USSTRATCOM,A,Weapon System Cost,Add,,5013,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,47,05,Air Force Communications,835210,USSPACECOM,A,Weapon System Cost,Add,,195370,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,48,07,Organization and Base,837100,Tactical C-E Equipment,A,Weapon System Cost,Add,,162835,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,49,07,Organization and Base,837140,Next Generation Survival Radio (NGSR),A,Weapon System Cost,Add,,80321,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,50,07,Organization and Base,837170,Combat Survivor Evader Locater,A,Weapon System Cost,Add,,,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,51,07,Organization and Base,837190,Radio Equipment,A,Weapon System Cost,Add,,36874,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,52,07,Organization and Base,837300,Base Comm Infrastructure,A,Weapon System Cost,Add,,158113,U
+3080F,"Other Procurement, Air Force",F,03,Electronics and telecommunications equipment,53,08,Modifications,838010,Comm Elect Mods,A,Weapon System Cost,Add,,220855,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,54,02,Personal Safety & Rescue Equip,842990,Personal Safety and Rescue Equipment,A,Weapon System Cost,Add,,87994,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,55,03,Depot Plant+Mtrls Handling Eq,843040,POWER CONDITIONING EQUIPMENT,A,Weapon System Cost,Add,,14444,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,56,03,Depot Plant+Mtrls Handling Eq,843050,Mechanized Material Handling Equip,A,Weapon System Cost,Add,,24594,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,57,05,Base Support Equipment,845010,Base Procured Equipment,A,Weapon System Cost,Add,,81686,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,58,05,Base Support Equipment,845100,Engineering and EOD Equipment,A,Weapon System Cost,Add,,247989,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,59,05,Base Support Equipment,845420,Mobility Equipment,A,Weapon System Cost,Add,,288930,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,60,05,Base Support Equipment,845550,Fuels Support Equipment (FSE),A,Weapon System Cost,Add,,81066,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,61,05,Base Support Equipment,845990,Base Maintenance and Support Equipment,A,Weapon System Cost,Add,,68127,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,63,06,Special Support Projects,846070,DARP RC135,A,Weapon System Cost,Add,,31496,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,64,06,Special Support Projects,846080,DCGS-AF,A,Weapon System Cost,Add,,316157,U
+3080F,"Other Procurement, Air Force",F,04,Other base maintenance and support equipment,66,06,Special Support Projects,846510,Special Update Program,A,Weapon System Cost,Add,,5099420,U
+3080F,"Other Procurement, Air Force",,04,,999,99,Classified Programs,9999999999,Classified Programs,,,Add,,27241704,U
+3080F,"Other Procurement, Air Force",F,05,Spare and repair parts,67,01,Spares and Repair Parts,861350,Spares and Repair Parts (Cyber),A,Weapon System Cost,Add,,8657,U
+3080F,"Other Procurement, Air Force",F,05,Spare and repair parts,68,01,Spares and Repair Parts,861900,Spares And Repair Parts,A,Weapon System Cost,Add,,14129,U
+0300D,"Procurement, Defense-Wide",DPAA,01,Major equipment,1,01,"Major Equipment, DPAA",22,"Major Equipment, DPAA",A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",OSD,01,Major equipment,2,01,"Major Equipment, OSD",30,"Major Equipment, OSD",A,Weapon System Cost,Add,,30713031,U
+0300D,"Procurement, Defense-Wide",WHS,01,Major equipment,6,04,"Major Equipment, WHS",31,"Major Equipment, WHS",A,Weapon System Cost,Add,,453,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,7,05,"Major Equipment, DISA",09,Information Systems Security,A,Weapon System Cost,Add,,27652,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,8,05,"Major Equipment, DISA",14,Teleport Program,A,Weapon System Cost,Add,,93512,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,9,05,"Major Equipment, DISA",16,Items Less Than $5 Million,A,Weapon System Cost,Add,,24013,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,10,05,"Major Equipment, DISA",18,Defense Information System Network,A,Weapon System Cost,Add,,392650,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,11,05,"Major Equipment, DISA",21,Sovereign Artificial Intelligence (AI) Infrastructure,A,Weapon System Cost,Add,,4200000,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,12,05,"Major Equipment, DISA",90,White House Communication Agency,A,Weapon System Cost,Add,,611216,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,13,05,"Major Equipment, DISA",92,Senior Leadership Enterprise,A,Weapon System Cost,Add,,81584,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,14,05,"Major Equipment, DISA",96,Joint Regional Security Stacks (JRSS),A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,15,05,"Major Equipment, DISA",97,Joint Service Provider,A,Weapon System Cost,Add,,53596,U
+0300D,"Procurement, Defense-Wide",DISA,01,Major equipment,16,05,"Major Equipment, DISA",98,Fourth Estate Network Optimization (4ENO),A,Weapon System Cost,Add,,60808,U
+0300D,"Procurement, Defense-Wide",DLA,01,Major equipment,22,07,"Major Equipment, DLA",500,Major Equipment,A,Weapon System Cost,Add,,24257,U
+0300D,"Procurement, Defense-Wide",DCSA,01,Major equipment,23,09,"Major Equipment, DCSA",20,Major Equipment,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",TJS,01,Major equipment,24,15,"Major Equipment, TJS",10,"Major Equipment, TJS",A,Weapon System Cost,Add,,11689,U
+0300D,"Procurement, Defense-Wide",TJS,01,Major equipment,25,15,"Major Equipment, TJS",30,Counter-Small Unmanned Aircraft Systems,A,Weapon System Cost,Add,,800000,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,26,17,"Major Equipment, Missile Defense Agency",MD07,THAAD,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,27,17,"Major Equipment, Missile Defense Agency",MD08,Ground Based Midcourse,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,28,17,"Major Equipment, Missile Defense Agency",MD09,Aegis BMD,A,Weapon System Cost,Add,78,1245759,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,29,17,"Major Equipment, Missile Defense Agency",MD11,BMDS AN/TPY-2 Radars,A,Weapon System Cost,Add,,17840,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,30,17,"Major Equipment, Missile Defense Agency",MD14,SM-3 IIAs,A,Weapon System Cost,Add,136,4218604,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,31,17,"Major Equipment, Missile Defense Agency",MD26,Arrow 3 Upper Tier Systems,A,Weapon System Cost,Add,1,150000,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,32,17,"Major Equipment, Missile Defense Agency",MD34,Short Range Ballistic Missile Defense (SRBMD),A,Weapon System Cost,Add,1,30000,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,33,17,"Major Equipment, Missile Defense Agency",MD65,Defense of Guam Procurement,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,35,17,"Major Equipment, Missile Defense Agency",MD83,Iron Dome,A,Weapon System Cost,Add,1,20000,U
+0300D,"Procurement, Defense-Wide",MDA,01,Major equipment,36,17,"Major Equipment, Missile Defense Agency",MD90,Aegis BMD Hardware and Software,A,Weapon System Cost,Add,0,39256,U
+0300D,"Procurement, Defense-Wide",DHRA,01,Major equipment,37,20,"Major Equipment, DHRA",500,Personnel Administration,A,Weapon System Cost,Add,,82438,U
+0300D,"Procurement, Defense-Wide",DTRA,01,Major equipment,40,23,"Major Equipment, Defense Threat Reduction Agency",20,Vehicles,A,Weapon System Cost,Add,,99,U
+0300D,"Procurement, Defense-Wide",DTRA,01,Major equipment,41,23,"Major Equipment, Defense Threat Reduction Agency",30,Other Major Equipment,A,Weapon System Cost,Add,,8963,U
+0300D,"Procurement, Defense-Wide",DTRA,01,Major equipment,42,23,"Major Equipment, Defense Threat Reduction Agency",50,DTRA Cyber Activities,A,Weapon System Cost,Add,,900,U
+0300D,"Procurement, Defense-Wide",DODEA,01,Major equipment,43,26,"Major Equipment, DODEA",30,Automation/Educational Support & Logistics,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",DMACT,01,Major equipment,44,55,"Major Equipment, DMACT",30,Major Equipment,A,Weapon System Cost,Add,,6854,U
+0300D,"Procurement, Defense-Wide",CYBER,01,Major equipment,45,56,"Major Equipment, USCYBERCOM",CY01,Cyberspace Operations,A,Weapon System Cost,Add,,103855,U
+0300D,"Procurement, Defense-Wide",,01,,999,99,Classified Programs,9999999999,Classified Programs,,,Add,,3587405,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,46,01,Aviation Programs,0201ARMOWT,Armed Overwatch/Targeting,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,47,01,Aviation Programs,0201MANISR,Manned ISR,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,48,01,Aviation Programs,0201MC12,MC-12,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,49,01,Aviation Programs,0201MH60,MH-60 Blackhawk,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,50,01,Aviation Programs,0201RWUPGR,Rotary Wing Upgrades and Sustainment,A,Weapon System Cost,Add,,185930,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,51,01,Aviation Programs,0201SKYRAI,SKYRAIDER II,A,Weapon System Cost,Add,2,59894,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,52,01,Aviation Programs,0201UMNISR,Unmanned ISR,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,53,01,Aviation Programs,0207NSAV,Non-Standard Aviation,A,Weapon System Cost,Add,,72650,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,54,01,Aviation Programs,0607U28,U-28,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,55,01,Aviation Programs,0610MH47,MH-47 Chinook,A,Weapon System Cost,Add,,168411,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,56,01,Aviation Programs,1000CV2200,CV-22 Modification,A,Weapon System Cost,Add,,9479,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,57,01,Aviation Programs,1108MQ9,MQ-9 Unmanned Aerial Vehicle,A,Weapon System Cost,Add,,75841,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,58,01,Aviation Programs,1202PSP,Precision Strike Package,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,59,01,Aviation Programs,2012C130J,AC/MC-130J,A,Weapon System Cost,Add,,366857,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,60,02,Shipbuilding,2010US,Underwater Systems,A,Weapon System Cost,Add,,76879,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,61,03,Ammunition Programs,0203ORD,ORDNANCE ITEMS <$5M,A,Weapon System Cost,Add,,237153,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,62,04,Other Procurement Programs,020400INTL,Intelligence Systems,A,Weapon System Cost,Add,,319241,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,63,04,Other Procurement Programs,020401INTL,Distributed Common Ground/Surface Systems,A,Weapon System Cost,Add,,,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,64,04,Other Procurement Programs,0204OTHER,Other Items <$5M,A,Weapon System Cost,Add,,119047,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,65,04,Other Procurement Programs,0204SCCS,Combatant Craft Systems,A,Weapon System Cost,Add,,33858,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,66,04,Other Procurement Programs,0204SPCPRG,Special Programs,A,Weapon System Cost,Add,,130462,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,67,04,Other Procurement Programs,0204TACVEH,Tactical Vehicles,A,Weapon System Cost,Add,,36983,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,68,04,Other Procurement Programs,0204WARSYS,Warrior Systems <$5M,A,Weapon System Cost,Add,,511016,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,69,04,Other Procurement Programs,0206CMR,Combat Mission Requirements,A,Weapon System Cost,Add,,4988,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,70,04,Other Procurement Programs,0607OEI,Operational Enhancements Intelligence,A,Weapon System Cost,Add,,28074,U
+0300D,"Procurement, Defense-Wide",SOCOM,02,Special Operations Command,71,04,Other Procurement Programs,2143369000,Operational Enhancements,A,Weapon System Cost,Add,,360595,U
+0300D,"Procurement, Defense-Wide",CBDP,03,Chemical/Biological Defense,72,01,CBDP,7001SA1000,Chemical Biological Situational Awareness,A,Weapon System Cost,Add,,223166,U
+0300D,"Procurement, Defense-Wide",CBDP,03,Chemical/Biological Defense,73,01,CBDP,8001PH1000,CB Protection & Hazard Mitigation,A,Weapon System Cost,Add,,117859,U
+0300D,"Procurement, Defense-Wide",DEFW,20,Undistributed,74,99,Undistributed,UNDISTRIB,Undistributed,A,Weapon System Cost,Add,,,U
+0350D,National Guard and Reserve Equipment,A,01,Reserve equipment,1,30,Army Reserve,013005,Misc Equipment - Army Reserve,A,Weapon System Cost,Add,,155000,U
+0350D,National Guard and Reserve Equipment,N,01,Reserve equipment,2,40,Navy Reserve,014005,Misc Equipment - Navy Reserve,A,Weapon System Cost,Add,,57000,U
+0350D,National Guard and Reserve Equipment,N,01,Reserve equipment,3,50,Marine Corps Reserve,015005,Misc Equipment - Marine Corps Reserve,A,Weapon System Cost,Add,,23000,U
+0350D,National Guard and Reserve Equipment,F,01,Reserve equipment,4,60,Air Force Reserve,016005,Misc Equipment - AF Reserve,A,Weapon System Cost,Add,,155000,U
+0350D,National Guard and Reserve Equipment,A,02,National Guard equipment,5,10,Army National Guard,021005,Misc Equipment - Army National Guard,A,Weapon System Cost,Add,,305000,U
+0350D,National Guard and Reserve Equipment,F,02,National Guard equipment,6,20,Air National Guard,022005,Misc Equipment - Air Force National Guard,A,Weapon System Cost,Add,,305000,U
+0360D,Defense Production Act Purchases,OSD,01,Defense Production Act Purchases,1,10,Defense Production Act Purchases,TITLE3,Defense Production Act Purchases,A,Weapon System Cost,Add,,30431425,U
+0362D,Defense Strategic Capital Credit Program,OSD,01,DIRECT LOAN SUBSIDY,1,10,Defense Strategic Capital Credit Program,OSCLOANS,Office of Strategic Capital Loan Program,A,Weapon System Cost,Add,,20216000,U
+0361D,Defense Production Act Program Account,OSD,01,DIRECT LOAN SUBSIDY,1,10,Direct Loan Subsidy,10,Direct Loan Subsidy,A,Weapon System Cost,Add,,,U

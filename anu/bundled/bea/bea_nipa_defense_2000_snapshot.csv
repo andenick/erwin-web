@@ -1,0 +1,81 @@
+TableName,SeriesCode,LineNumber,LineDescription,TimePeriod,METRIC_NAME,CL_UNIT,UNIT_MULT,DataValue,NoteRef,Frequency
+T10101,A824RL,24,National defense,2000Q1,Fisher Quantity Index,"Percent change, annual rate",0,-19.1,T10101,Q
+T10101,A824RL,24,National defense,2000Q2,Fisher Quantity Index,"Percent change, annual rate",0,15.6,T10101,Q
+T10101,A824RL,24,National defense,2000Q3,Fisher Quantity Index,"Percent change, annual rate",0,-9.9,T10101,Q
+T10101,A824RL,24,National defense,2000Q4,Fisher Quantity Index,"Percent change, annual rate",0,3.9,T10101,Q
+T10101,A825RL,25,Nondefense,2000Q1,Fisher Quantity Index,"Percent change, annual rate",0,-0.6,T10101,Q
+T10101,A825RL,25,Nondefense,2000Q2,Fisher Quantity Index,"Percent change, annual rate",0,9.1,T10101,Q
+T10101,A825RL,25,Nondefense,2000Q3,Fisher Quantity Index,"Percent change, annual rate",0,-3.1,T10101,Q
+T10101,A825RL,25,Nondefense,2000Q4,Fisher Quantity Index,"Percent change, annual rate",0,-3.2,T10101,Q
+T10102,A824RY,24,National defense,2000Q1,Quantity Contributions,Level,0,-0.83,T10102,Q
+T10102,A824RY,24,National defense,2000Q2,Quantity Contributions,Level,0,0.58,T10102,Q
+T10102,A824RY,24,National defense,2000Q3,Quantity Contributions,Level,0,-0.40,T10102,Q
+T10102,A824RY,24,National defense,2000Q4,Quantity Contributions,Level,0,0.15,T10102,Q
+T10102,A825RY,25,Nondefense,2000Q1,Quantity Contributions,Level,0,-0.02,T10102,Q
+T10102,A825RY,25,Nondefense,2000Q2,Quantity Contributions,Level,0,0.21,T10102,Q
+T10102,A825RY,25,Nondefense,2000Q3,Quantity Contributions,Level,0,-0.07,T10102,Q
+T10102,A825RY,25,Nondefense,2000Q4,Quantity Contributions,Level,0,-0.07,T10102,Q
+T10103,B824RA,24,National defense,2000Q1,Fisher Quantity Index,Level,0,74.717,T10103,Q
+T10103,B824RA,24,National defense,2000Q2,Fisher Quantity Index,Level,0,77.476,T10103,Q
+T10103,B824RA,24,National defense,2000Q3,Fisher Quantity Index,Level,0,75.483,T10103,Q
+T10103,B824RA,24,National defense,2000Q4,Fisher Quantity Index,Level,0,76.205,T10103,Q
+T10103,B825RA,25,Nondefense,2000Q1,Fisher Quantity Index,Level,0,66.299,T10103,Q
+T10103,B825RA,25,Nondefense,2000Q2,Fisher Quantity Index,Level,0,67.753,T10103,Q
+T10103,B825RA,25,Nondefense,2000Q3,Fisher Quantity Index,Level,0,67.228,T10103,Q
+T10103,B825RA,25,Nondefense,2000Q4,Fisher Quantity Index,Level,0,66.679,T10103,Q
+T10104,B824RG,24,National defense,2000Q1,Fisher Price Index,Level,0,68.513,T10104,Q
+T10104,B824RG,24,National defense,2000Q2,Fisher Price Index,Level,0,68.927,T10104,Q
+T10104,B824RG,24,National defense,2000Q3,Fisher Price Index,Level,0,69.227,T10104,Q
+T10104,B824RG,24,National defense,2000Q4,Fisher Price Index,Level,0,69.557,T10104,Q
+T10104,B825RG,25,Nondefense,2000Q1,Fisher Price Index,Level,0,68.851,T10104,Q
+T10104,B825RG,25,Nondefense,2000Q2,Fisher Price Index,Level,0,68.867,T10104,Q
+T10104,B825RG,25,Nondefense,2000Q3,Fisher Price Index,Level,0,69.676,T10104,Q
+T10104,B825RG,25,Nondefense,2000Q4,Fisher Price Index,Level,0,69.963,T10104,Q
+T10105,A824RC,24,National defense,2000Q1,Current Dollars,Level,6,"383,028",T10105,Q
+T10105,A824RC,24,National defense,2000Q2,Current Dollars,Level,6,"399,592",T10105,Q
+T10105,A824RC,24,National defense,2000Q3,Current Dollars,Level,6,"391,017",T10105,Q
+T10105,A824RC,24,National defense,2000Q4,Current Dollars,Level,6,"396,642",T10105,Q
+T10105,A825RC,25,Nondefense,2000Q1,Current Dollars,Level,6,"236,340",T10105,Q
+T10105,A825RC,25,Nondefense,2000Q2,Current Dollars,Level,6,"241,587",T10105,Q
+T10105,A825RC,25,Nondefense,2000Q3,Current Dollars,Level,6,"242,533",T10105,Q
+T10105,A825RC,25,Nondefense,2000Q4,Current Dollars,Level,6,"241,538",T10105,Q
+T10107,A824RV,24,National defense,2000Q1,Fisher Price Index,"Percent change, annual rate",0,4.6,T10107,Q
+T10107,A824RV,24,National defense,2000Q2,Fisher Price Index,"Percent change, annual rate",0,2.4,T10107,Q
+T10107,A824RV,24,National defense,2000Q3,Fisher Price Index,"Percent change, annual rate",0,1.8,T10107,Q
+T10107,A824RV,24,National defense,2000Q4,Fisher Price Index,"Percent change, annual rate",0,1.9,T10107,Q
+T10107,A825RV,25,Nondefense,2000Q1,Fisher Price Index,"Percent change, annual rate",0,2.8,T10107,Q
+T10107,A825RV,25,Nondefense,2000Q2,Fisher Price Index,"Percent change, annual rate",0,0.1,T10107,Q
+T10107,A825RV,25,Nondefense,2000Q3,Fisher Price Index,"Percent change, annual rate",0,4.8,T10107,Q
+T10107,A825RV,25,Nondefense,2000Q4,Fisher Price Index,"Percent change, annual rate",0,1.7,T10107,Q
+T10108,A824RJ,24,National defense,2000Q1,Price Contributions,Level,0,0.18,T10108,Q
+T10108,A824RJ,24,National defense,2000Q2,Price Contributions,Level,0,0.09,T10108,Q
+T10108,A824RJ,24,National defense,2000Q3,Price Contributions,Level,0,0.07,T10108,Q
+T10108,A824RJ,24,National defense,2000Q4,Price Contributions,Level,0,0.07,T10108,Q
+T10108,A825RJ,25,Nondefense,2000Q1,Price Contributions,Level,0,0.07,T10108,Q
+T10108,A825RJ,25,Nondefense,2000Q2,Price Contributions,Level,0,0.00,T10108,Q
+T10108,A825RJ,25,Nondefense,2000Q3,Price Contributions,Level,0,0.11,T10108,Q
+T10108,A825RJ,25,Nondefense,2000Q4,Price Contributions,Level,0,0.04,T10108,Q
+T10109,A824RD,24,National defense,2000Q1,Chained Dollar IPDs,Level,0,68.508,T10109,Q
+T10109,A824RD,24,National defense,2000Q2,Chained Dollar IPDs,Level,0,68.925,T10109,Q
+T10109,A824RD,24,National defense,2000Q3,Chained Dollar IPDs,Level,0,69.227,T10109,Q
+T10109,A824RD,24,National defense,2000Q4,Chained Dollar IPDs,Level,0,69.558,T10109,Q
+T10109,A825RD,25,Nondefense,2000Q1,Chained Dollar IPDs,Level,0,68.850,T10109,Q
+T10109,A825RD,25,Nondefense,2000Q2,Chained Dollar IPDs,Level,0,68.868,T10109,Q
+T10109,A825RD,25,Nondefense,2000Q3,Chained Dollar IPDs,Level,0,69.678,T10109,Q
+T10109,A825RD,25,Nondefense,2000Q4,Chained Dollar IPDs,Level,0,69.963,T10109,Q
+T10110,A824RE,24,National defense,2000Q1,Current Dollar Shares,Level,0,3.8,T10110,Q
+T10110,A824RE,24,National defense,2000Q2,Current Dollar Shares,Level,0,3.9,T10110,Q
+T10110,A824RE,24,National defense,2000Q3,Current Dollar Shares,Level,0,3.8,T10110,Q
+T10110,A824RE,24,National defense,2000Q4,Current Dollar Shares,Level,0,3.8,T10110,Q
+T10110,A825RE,25,Nondefense,2000Q1,Current Dollar Shares,Level,0,2.4,T10110,Q
+T10110,A825RE,25,Nondefense,2000Q2,Current Dollar Shares,Level,0,2.4,T10110,Q
+T10110,A825RE,25,Nondefense,2000Q3,Current Dollar Shares,Level,0,2.4,T10110,Q
+T10110,A825RE,25,Nondefense,2000Q4,Current Dollar Shares,Level,0,2.3,T10110,Q
+T10111,A824RO,24,National defense,2000Q1,Fisher Quantity Index,"Percent change, year ago",0,-1.0,T10111,Q
+T10111,A824RO,24,National defense,2000Q2,Fisher Quantity Index,"Percent change, year ago",0,2.9,T10111,Q
+T10111,A824RO,24,National defense,2000Q3,Fisher Quantity Index,"Percent change, year ago",0,-2.1,T10111,Q
+T10111,A824RO,24,National defense,2000Q4,Fisher Quantity Index,"Percent change, year ago",0,-3.3,T10111,Q
+T10111,A825RO,25,Nondefense,2000Q1,Fisher Quantity Index,"Percent change, year ago",0,1.8,T10111,Q
+T10111,A825RO,25,Nondefense,2000Q2,Fisher Quantity Index,"Percent change, year ago",0,4.1,T10111,Q
+T10111,A825RO,25,Nondefense,2000Q3,Fisher Quantity Index,"Percent change, year ago",0,3.1,T10111,Q
+T10111,A825RO,25,Nondefense,2000Q4,Fisher Quantity Index,"Percent change, year ago",0,0.4,T10111,Q
