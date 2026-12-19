@@ -68,6 +68,21 @@ the data, not the data.
 
 ---
 
+## Setup
+
+Run everything from the folder you cloned.
+
+1. Install the dependencies: `pip install -r app/requirements.txt`
+2. Copy `.env.example` to `.env` and set `ERWIN_DATA_DIR` to the folder holding the unpacked data package
+   (`ERWIN_WEB_PKG` is the same location when running the app without Docker).
+3. Check the setup: `python scripts/check_setup.py` prints `OK` or `MISSING <name>: <how to fix>` for each
+   variable and exits 1 if a required one is missing.
+4. Start the app (see "Running it" below).
+
+Host-side paths are resolved in one module, `paths.py` (command line, environment variable, `.env`,
+`portable_paths.toml`, then a default inside the repository); the app resolves its data root once, in
+`app/package.py`.
+
 ## Running it
 
 The application needs two things: Python dependencies, and a data package to point at.

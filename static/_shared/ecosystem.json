@@ -359,7 +359,7 @@
           "license": "CC-BY-4.0",
           "note": "catalog metadata, not observation values",
           "size_bytes": 4956553,
-          "_size_note": "Generated 2026-07-31 by deploy/vlad/app/build_bundle.py from the TOTAL row of app/data/bundles/BUNDLE_MANIFEST.csv, using check_cdf.py's decimal convention. NEVER typed. Was '3.4 MB' against a 3,415,377-byte bundle built from the 32,179-table slice; the slice was rebuilt 2026-07-31 against the grown Robert database (55,749 tables) and the bundle grew to 4,956,552 bytes. The bundle is byte-reproducible (three consecutive builds agree). Re-derived 2026-08-03 (F1.1): build_slice.py was re-run against the same Robert database and reproduced 55,749 tables / 175 concordances exactly, but exposed a non-deterministic modal-topic tie-break (set iteration under PYTHONHASHSEED) that flipped one concordance row run to run; the tie-break is now alphabetical, concordances_catalog.csv grew 30,023 → 30,028 B and the bundle 4,956,552 → 4,956,553 B, byte-identical across three consecutive builds (sha256 8ecfb604c4c52689c7878479200e171058a5efe7d757f1d1bf1b35fa9ef82389). Tree-verified, NOT live-verified — the box still serves the 32,179-table slice until the F1.1 queue entry ships."
+          "_size_note": "Generated 2026-07-31 by deploy/vlad/app/build_bundle.py from the TOTAL row of app/data/bundles/BUNDLE_MANIFEST.csv, using check_cdf.py's decimal convention. NEVER typed. Was '3.4 MB' against a 3,415,377-byte bundle; the source slice was rebuilt 2026-07-31 against a grown source database and the bundle grew to 4,956,552 bytes. The bundle is byte-reproducible (three consecutive builds agree). Re-derived 2026-08-03: the slice build was re-run against the same source database and reproduced the same table and concordance counts exactly, but exposed a non-deterministic modal-topic tie-break (set iteration under PYTHONHASHSEED) that flipped one concordance row run to run; the tie-break is now alphabetical, concordances_catalog.csv grew 30,023 → 30,028 B and the bundle 4,956,552 → 4,956,553 B, byte-identical across three consecutive builds (sha256 8ecfb604c4c52689c7878479200e171058a5efe7d757f1d1bf1b35fa9ef82389). Tree-verified, NOT live-verified — the live site still serves the earlier slice until the update ships."
         },
         "code": {
           "href": "/api/code/repro_bundle.zip",
@@ -991,7 +991,7 @@
           ],
           "size": "364.7 KB",
           "size_bytes": 364653,
-          "note": "A compact derived-artifact showcase, not the research corpus: the Study 12 series dictionary, Study 13 dimension coverage, classifier F1 and feature importance, plus four figures. The harmonised US panels, the international panel, the manuscript chapters and the extracted document knowledge base are deliberately NOT shipped.",
+          "note": "A compact derived-artifact showcase, not the research corpus: the series dictionary, dimension coverage, classifier F1 and feature importance, plus four figures. The harmonised US panels, the international panel, the manuscript chapters and the extracted document knowledge base are deliberately NOT shipped.",
           "page": "/data"
         },
         "code": {

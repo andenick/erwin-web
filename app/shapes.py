@@ -14,7 +14,7 @@ the 70 KB data dictionary and the 19k-row CSV on every one of them.
 THE RULE THIS MODULE ENFORCES: **a series that cannot be charted returns HTTP 200
 with ``chartable: false`` and a stated reason the frontend renders.** Never a 500.
 "Not chartable" is a fact about the data, not a failure of the server, and the
-reason is always named (the myrdal cross-section precedent).
+reason is always named (the cross-section precedent on a sibling site).
 
 THE SIX LAYOUTS IN THE ERWIN PACKAGE
 ------------------------------------
