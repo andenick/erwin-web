@@ -129,6 +129,19 @@ def test_an_unknown_sid_is_the_only_404(client):
 #: shared file under "Profit" and "Employment" titles. They are now publish:false, so
 #: they are correctly outside the catalogue and 404 like any unpublished sid.
 QUARANTINED_2026_07_30 = ("XS012", "XS013")
+# Registry update 2026-07-31. The USAspending inputs omitted the requested
+# agency and year filters. D297 is the separate, retired BEA 2000 panel.
+UNPUBLISHED = QUARANTINED_2026_07_30 + ("D294", "D295", "D296", "D297")
+
+
+def test_exclusions_match_the_research_registry():
+    import json
+    from pathlib import Path
+    registry = Path(__file__).resolve().parents[1] / "anu" / "series_registry.json"
+    records = json.loads(registry.read_text(encoding="utf-8"))["series"]
+    withheld = {r["series_id"] for r in records
+                if not r.get("publish", True) or r.get("status") == "data_unavailable"}
+    assert set(UNPUBLISHED) == withheld == set(package.meta()["counts"]["excluded_sids"])
 
 
 def test_previously_failing_series_now_chart(client):
@@ -137,7 +150,7 @@ def test_previously_failing_series_now_chart(client):
                + ["D%d" % n for n in range(288, 297)]
                + ["XS0%d" % n for n in range(10, 16)])
     for sid in failing:
-        if sid in QUARANTINED_2026_07_30:
+        if sid in UNPUBLISHED:
             continue
         d = client.get("/api/series/%s" % sid, headers=SYN).json()
         assert d["chartable"], "%s still not chartable: %s" % (sid, d.get("reason"))
@@ -150,7 +163,7 @@ def test_quarantined_series_are_not_served(client):
     catalogue at all — not charted, not listed, not downloadable."""
     listed = {s["sid"] for c in client.get("/api/series-list", headers=SYN).json()
               ["by_category"].values() for s in c}
-    for sid in QUARANTINED_2026_07_30:
+    for sid in UNPUBLISHED:
         assert sid not in listed, "%s is still in the catalogue" % sid
         assert client.get("/api/series/%s" % sid, headers=SYN).status_code == 404
         assert client.get("/downloads/series/%s.csv" % sid, headers=SYN).status_code == 404

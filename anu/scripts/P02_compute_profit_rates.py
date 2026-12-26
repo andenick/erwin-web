@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 P02: Compute D300 - profit share of value added for BEA industry 3364OT
-(aerospace products & parts + ships & boats; defense-ADJACENT manufacturing).
+(other transportation equipment, including civilian and military production).
 
     D300[t] = D298[t] / D299[t]
             = gross operating surplus / value added   (current dollars)
@@ -22,6 +22,7 @@ Serves: D300 (family: BEA profit rates)
 from __future__ import annotations
 
 import csv
+import math
 import sys
 from pathlib import Path
 
@@ -29,31 +30,40 @@ PKG = Path(__file__).resolve().parent.parent
 FINAL = PKG / "data" / "final"
 
 
-def load_component(sid: str, variable: str) -> dict[int, float]:
+def load_component(sid: str, variable: str) -> tuple[dict[int, float], str]:
     src = FINAL / f"{sid}.csv"
     if not src.exists():
         raise FileNotFoundError(f"{src} missing - run P01 (and the BEA "
                                 f"fetcher) first")
     out: dict[int, float] = {}
+    sources = set()
     with src.open(encoding="utf-8") as f:
         for row in csv.DictReader(f):
             if row.get("variable") != variable:
                 continue
             year = int(row["year"])
-            out[year] = float(row["value"])
+            value = float(row["value"])
+            if year in out or not math.isfinite(value):
+                raise ValueError(f"{sid}: duplicate year or invalid value in {year}")
+            if row.get("unit") != "billions_usd":
+                raise ValueError(f"{sid}: expected billions_usd")
+            sources.add(row["source"])
+            out[year] = value
     if not out:
         raise ValueError(f"{src}: no rows with variable={variable!r}")
-    return out
+    if len(sources) != 1 or not all(sources):
+        raise ValueError(f"{sid}: expected one identified data release")
+    return out, sources.pop()
 
 
 def main() -> int:
-    gos = load_component("D298", "gross_operating_surplus")
-    va = load_component("D299", "value_added")
-    years = sorted(set(gos) & set(va))
-    if not years:
-        print("P02: no overlapping years between D298 and D299")
-        return 1
-
+    gos, gos_source = load_component("D298", "gross_operating_surplus")
+    va, va_source = load_component("D299", "value_added")
+    if gos.keys() != va.keys() or gos_source != va_source:
+        raise ValueError("D298 and D299 must have matching years and release labels")
+    if min(va.values()) <= 0:
+        raise ValueError("D299 must be positive")
+    years = sorted(gos)
     rows = []
     bad = 0
     for y in years:
@@ -64,8 +74,7 @@ def main() -> int:
         rows.append({
             "year": y, "variable": "profit_share_of_value_added",
             "value": round(share, 4), "unit": "ratio",
-            "source": "BEA GDPbyIndustry 3364OT formula GOS/VA "
-                      "(recomputed from D298/D299)",
+            "source": f"{gos_source}, 3364OT GOS/VA from D298/D299",
         })
     if bad:
         return 1

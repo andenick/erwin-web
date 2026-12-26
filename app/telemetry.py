@@ -39,8 +39,8 @@ resulting service label survives.
 NOTE ON THE DEPENDENCY
 ----------------------
 ``carson-telemetry`` is a first-party package that is not published to PyPI and
-is not distributed with this repository. Without it this module cannot import.
-See the README for how to run the site.
+is not distributed with this repository. Default startup requires the package.
+For a local session, set ERWIN_TELEMETRY_DISABLE=1 before importing the app.
 """
 from __future__ import annotations
 
@@ -58,10 +58,17 @@ _VENDOR_SRC = Path(__file__).resolve().parent.parent / "vendor" / "carson-teleme
 if _VENDOR_SRC.is_dir() and str(_VENDOR_SRC) not in sys.path:
     sys.path.append(str(_VENDOR_SRC))
 
-# Hard import by design. If the telemetry package is missing, the site must fail
-# LOUDLY at startup rather than serve traffic that is silently uncounted —
-# silent no-telemetry is the defect this module exists to close.
-from carson_telemetry import telemetry  # noqa: E402 — must follow the vendor path setup
+
+def _disabled() -> bool:
+    return os.environ.get("ERWIN_TELEMETRY_DISABLE", "").strip().lower() in ("1", "true", "yes")
+
+
+# Only an explicit opt-out skips the private dependency. Keep the required
+# import for normal deployments so missing telemetry still fails at startup.
+if _disabled():
+    telemetry = None
+else:
+    from carson_telemetry import telemetry  # noqa: E402
 
 # Service names. Keep BOTH stable: aggregation groups by this column, and
 # renaming one orphans its history.
@@ -200,7 +207,7 @@ def install(app) -> bool:
     docstring. Set ``ERWIN_TELEMETRY_DISABLE=1`` to turn Layer-3 recording off
     without a code change.
     """
-    if os.environ.get("ERWIN_TELEMETRY_DISABLE", "").strip().lower() in ("1", "true", "yes"):
+    if telemetry is None or _disabled():
         return False
     try:
         app.add_middleware(UsageTelemetryMiddleware)

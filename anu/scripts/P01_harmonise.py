@@ -190,7 +190,7 @@ def emit_profit_component(sid: str, match_kw: str, variable: str) -> bool:
         out_rows.append({
             "year": r.get("Year", ""), "variable": variable,
             "value": value, "unit": "billions_usd",
-            "source": "BEA GDPbyIndustry 3364OT T6 (public replication fetch)",
+            "source": r.get("source") or "BEA GDPbyIndustry 3364OT T6 (public replication fetch)",
         })
     if not out_rows:
         return False

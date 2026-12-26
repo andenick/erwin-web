@@ -145,10 +145,13 @@
     var size = w < 480 ? 14 : (w < 640 ? 16 : 18);
     var wrapped = plain.length > perLine ? wrapText(plain, perLine) : plain;
     var t = div.layout.title;
-    var changed = (t.text || "") !== wrapped || !t.font || t.font.size !== size;
+    // Reserve the top row for Plotly's toolbar, which stays visible on touch screens.
+    var top = 60 + Math.ceil(1.4 * size * wrapped.split("<br>").length);
+    var y = 1 - 54 / Math.max(100, div.clientHeight);
+    var changed = (t.text || "") !== wrapped || !t.font || t.font.size !== size || t.y !== y;
     if (changed) {
       try { Plotly.relayout(div, { "title.text": wrapped, "title.font.size": size,
-        "margin.t": wrapped.indexOf("<br>") >= 0 ? 70 : 52 }); } catch (e) {}
+        "title.y": y, "title.yanchor": "top", "margin.t": top }); } catch (e) {}
     }
   }
   // Universal Graph Contract: the drawing must fit INSIDE its card, never spill over the
@@ -179,6 +182,15 @@
   function plot(id, traces, extra, opts) {
     var div = (typeof id === "string") ? DOC.getElementById(id) : id;
     if (!div || !window.Plotly) return Promise.resolve(div);
+    // The selector reuses this plot node. Start each chart with its own unwrapped title.
+    div._arkTitleText = null;
+    if (traces.length > 1) {
+      var narrow = div.clientWidth < 600;
+      if (narrow) div.style.minHeight = Math.max(520, 420 + 20 * traces.length) + "px";
+      extra = deepMerge(extra || {}, {
+        xaxis: { nticks: narrow ? 5 : 14 }, legend: { font: { size: narrow ? 10 : 13 }, y: -0.24 }
+      });
+    }
     return Plotly.newPlot(div, traces, layout(extra), config(opts)).then(function () {
       register(div, extra, opts);
       responsiveTitle(div);
@@ -197,14 +209,21 @@
   }
   function register(div, extra, opts) {
     if (!div) return;
-    if (!REG.some(function (r) { return r.div === div; })) REG.push({ div: div, extra: extra, opts: opts });
+    var current = REG.find(function (r) { return r.div === div; });
+    if (current) { current.extra = extra; current.opts = opts; }
+    else REG.push({ div: div, extra: extra, opts: opts });
   }
   function reThemeAll() {
     if (!window.Plotly) return;
     REG.forEach(function (r) {
       if (!DOC.body.contains(r.div)) return;
       // Plotly.react diffs against the current data — no ghost/phantom trace that relayout(full-layout) caused
-      try { Plotly.react(r.div, r.div.data, layout(r.extra), config(r.opts)); } catch (e) {}
+      try {
+        Plotly.react(r.div, r.div.data, layout(r.extra), config(r.opts)).then(function () {
+          responsiveTitle(r.div);
+          fitHeight(r.div);
+        });
+      } catch (e) {}
     });
   }
 

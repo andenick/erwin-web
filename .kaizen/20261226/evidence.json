@@ -1,0 +1,154 @@
+{
+  "repository": "erwin-web",
+  "branch": "kaizen/2026-12-26",
+  "base": "7fc0fd2a51dd3556fa870a67f4cf663451407a9e",
+  "reference": "main",
+  "mode": "branch",
+  "entry": {
+    "status": "PASS",
+    "command": "ERWIN_TELEMETRY_DISABLE=1 python -m pytest -q tests",
+    "result": "77 passed, 2 warnings in 22.27s. Use ERWIN_WEB_PKG pointing to the built package. The June and December BEA editions independently covered 325 eligible series including D276–D280 and D298–D300. Six IDs stay withheld. The ten coverage warnings and eight external unit discrepancies still need review. Data bundles are separate from this branch.",
+    "comparison": "Original web suite passed 65 of 66 against the rebuilt package. The failing expectation included quarantined identifiers."
+  },
+  "anchors": [
+    "README.md",
+    "LICENSE",
+    "anu/README.md",
+    "app/__init__.py",
+    "paths.py",
+    "scripts/check_setup.py",
+    "static/_shared/README.md"
+  ],
+  "product_paths": [
+    "anu/scripts/L06b_bulk_nipa.py",
+    "anu/scripts/L07b_bulk_industry.py",
+    "anu/scripts/P01_harmonise.py",
+    "anu/scripts/P02_compute_profit_rates.py",
+    "app/telemetry.py",
+    "static/_shared/ark-plotly.js",
+    "tests/test_downloads_and_api.py",
+    "tests/test_profit_inputs.py",
+    "tools/build_local_mount.py"
+  ],
+  "checkout": {
+    "status": "PASS",
+    "before": {
+      "inspected": 64,
+      "metrics": {
+        "badJson": 0,
+        "caseAliases": 0,
+        "conflictEntries": 0,
+        "duplicateJsonKeys": 0,
+        "lfsPointers": 0,
+        "missingAnchors": 0,
+        "missingInputs": 0,
+        "missingLocalLinks": 0,
+        "nonPortablePaths": 0,
+        "syntaxErrors": 0
+      },
+      "tracked": 101
+    },
+    "after": {
+      "inspected": 68,
+      "metrics": {
+        "badJson": 0,
+        "caseAliases": 0,
+        "conflictEntries": 0,
+        "duplicateJsonKeys": 0,
+        "lfsPointers": 0,
+        "missingAnchors": 0,
+        "missingInputs": 0,
+        "missingLocalLinks": 0,
+        "nonPortablePaths": 0,
+        "syntaxErrors": 0
+      },
+      "tracked": 105
+    }
+  },
+  "next": "Compare the ten date coverage warnings with the original edition before revising the eight affected contracts.",
+  "gate": "325 chartable series, 650 matching downloads and six withheld IDs absent from all surfaces",
+  "decision": "ADR-001",
+  "work": [
+    {
+      "id": "CIR-001",
+      "domain": "Reproduction",
+      "defect": "Eight series lacked public loader inputs. Six further identifiers are deliberately unavailable.",
+      "spec": "Record the original behavior with the smallest discriminating input.",
+      "rail": "RAIL-11",
+      "wave": "W2",
+      "gate": "1 expected failure and 1 unaffected control, or document the unavailable prerequisite."
+    },
+    {
+      "id": "CIR-002",
+      "domain": "Contract",
+      "defect": "A green checkout cannot establish domain correctness.",
+      "spec": "Compare the ten date coverage warnings with the original edition before revising the eight affected contracts.",
+      "rail": "RAIL-11",
+      "wave": "W2",
+      "gate": "325 chartable series, 650 matching downloads and six withheld IDs absent from all surfaces"
+    },
+    {
+      "id": "CIR-003",
+      "domain": "Negative control",
+      "defect": "A test can ignore the wrong output.",
+      "spec": "Mutate the specific value or condition under test. Check its reason for rejection.",
+      "rail": "RAIL-12",
+      "wave": "W2",
+      "gate": "1 targeted rejection, 0 changed protected files."
+    },
+    {
+      "id": "CIR-004",
+      "domain": "Preservation",
+      "defect": "Source or state drift could mask a regression.",
+      "spec": "Require the actual mounted package and run V01 independently. Do not reinstate mismatched USAspending scopes or unavailable SIPRI fields.",
+      "rail": "RAIL-13",
+      "wave": "W2",
+      "gate": "0 unauthorized changes against pinned inputs."
+    },
+    {
+      "id": "CIR-005",
+      "domain": "Repeatability",
+      "defect": "A cached run may hide a missing dependency.",
+      "spec": "Repeat the entry check in two fresh roots and compare output identity and counts.",
+      "rail": "RAIL-14",
+      "wave": "W3",
+      "gate": "2 equal semantic results, 0 unexplained differences."
+    },
+    {
+      "id": "CIR-006",
+      "domain": "Performance",
+      "defect": "Runtime and working set need a reference.",
+      "spec": "Record cold cost, then five identical warm runs on one host. Log elapsed time, peak RSS, workload and versions.",
+      "rail": "RAIL-15",
+      "wave": "W3",
+      "gate": "5 samples per candidate. Triage median time or memory growth over 10% before accepting."
+    },
+    {
+      "id": "CIR-007",
+      "domain": "Independent review",
+      "defect": "Shared implementation can reproduce the same error twice.",
+      "spec": "Have a second reviewer derive the expected result from source or a scalar oracle.",
+      "rail": "RAIL-16",
+      "wave": "W3",
+      "gate": "2 independent results, 0 unresolved disagreements."
+    },
+    {
+      "id": "CIR-008",
+      "domain": "Recovery",
+      "defect": "A failed rebuild could replace the last accepted result.",
+      "spec": "Interrupt one run on a copy and rerun from the recorded parent.",
+      "rail": "RAIL-17",
+      "wave": "W3",
+      "gate": "1 forced failure, 0 changed accepted outputs, 1 clean recovery."
+    },
+    {
+      "id": "CIR-009",
+      "domain": "Handoff",
+      "defect": "A report can omit a skip, a build or its revision.",
+      "spec": "Record exact SHA, commands, dependency versions, input digests, counts and exceptions.",
+      "rail": "RAIL-18",
+      "wave": "W4",
+      "gate": "100% of claimed checks traceable, 0 unreported skips."
+    }
+  ]
+}

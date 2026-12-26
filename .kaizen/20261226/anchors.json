@@ -1,0 +1,9 @@
+[
+  "README.md",
+  "LICENSE",
+  "anu/README.md",
+  "app/__init__.py",
+  "paths.py",
+  "scripts/check_setup.py",
+  "static/_shared/README.md"
+]
